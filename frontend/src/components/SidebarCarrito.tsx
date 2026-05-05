@@ -19,7 +19,7 @@ export function SidebarCarrito({
   onActualizarCantidad,
 }: SidebarCarritoProps) {
   return (
-    <div className="col-span-12 lg:col-span-4 xl:col-span-5 flex flex-col bg-slate-50 rounded-xl shadow-sm border border-gray-200 p-6">
+    <aside className="col-span-12 lg:col-span-4 xl:col-span-5 flex flex-col bg-slate-50 rounded-xl shadow-sm border border-gray-200 p-6">
       <h2 className="text-center font-bold text-gray-800 mb-4 text-lg uppercase tracking-wide">
         Resumen del Pedido
       </h2>
@@ -59,13 +59,15 @@ export function SidebarCarrito({
                       +
                     </button>
                     <div className="ml-2 text-xs text-gray-600">
-                      x {item.precioUnitario.toFixed(2)}€
+                      x {new Intl.NumberFormat('es-ES', { style: 'currency', currency: 'EUR' }).format(item.precioUnitario)}
                     </div>
                   </div>
                 </div>
 
                 <div className="flex flex-col items-end gap-2">
-                  <div className="font-bold text-lg">{item.precioTotal.toFixed(2)}€</div>
+                  <div className="font-bold text-lg">
+                    {new Intl.NumberFormat('es-ES', { style: 'currency', currency: 'EUR' }).format(item.precioTotal)}
+                  </div>
                   <button
                     type="button"
                     onClick={() => onEliminar(item.id)}
@@ -85,12 +87,14 @@ export function SidebarCarrito({
 
       <div className="mt-4 pt-4 border-t border-gray-200 flex items-center justify-between">
         <div className="font-bold text-gray-700">Total</div>
-        <div className="text-2xl font-extrabold text-gray-900">{totalPedido.toFixed(2)}€</div>
+        <div className="text-2xl font-extrabold text-gray-900">
+          {new Intl.NumberFormat('es-ES', { style: 'currency', currency: 'EUR' }).format(totalPedido)}
+        </div>
       </div>
 
       <button className="mt-6 bg-[#eb5c00] hover:bg-[#c94e00] text-white font-bold py-3 rounded-xl transition-all duration-200 shadow-lg hover:shadow-xl w-full">
         Finalizar Pedido
       </button>
-    </div>
+    </aside>
   );
 }

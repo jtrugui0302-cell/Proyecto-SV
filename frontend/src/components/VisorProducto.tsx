@@ -18,10 +18,10 @@ export function VisorProducto({ cantidad, precioBase }: VisorProductoProps) {
 
       <div className="w-full max-w-[280px] mx-auto mt-6 bg-white border-2 border-[#00aec7] rounded-xl p-4 text-center shadow-md">
         <p className="text-sm text-gray-500 mb-1">
-          Precio Unitario: <span className="font-semibold text-gray-700">{precioBase.toFixed(2)}€</span>
+          Precio Unitario: <span className="font-semibold text-gray-700">{new Intl.NumberFormat('es-ES', { style: 'currency', currency: 'EUR' }).format(precioBase)}</span>
         </p>
         <p className="text-2xl font-bold text-[#00aec7]">
-          Total: {(cantidad * precioBase).toFixed(2)}€
+          Total: {new Intl.NumberFormat('es-ES', { style: 'currency', currency: 'EUR' }).format(cantidad * precioBase)}
         </p>
       </div>
     </div>

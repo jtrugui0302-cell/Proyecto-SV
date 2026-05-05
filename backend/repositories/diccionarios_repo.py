@@ -12,7 +12,7 @@ def get_all_modulos(db: RealDictConnection) -> List[Dict[str, Any]]:
 def get_all_modelos(db: RealDictConnection) -> List[Dict[str, Any]]:
     cursor = db.cursor()
     try:
-        cursor.execute("SELECT id, grupo_modelo, modelo FROM modelo_material ORDER BY id")
+        cursor.execute("SELECT id, grupo_modelo, modelo FROM modelos_material ORDER BY id")
         return cursor.fetchall()
     finally:
         cursor.close()

@@ -97,7 +97,7 @@ export function PanelConfigurador() {
   };
 
   return (
-    <div className="w-full min-h-screen bg-gray-50 flex flex-col">
+    <div className="w-full min-h-screen bg-slate-50 flex flex-col animate-fade-in">
       <ConfiguradorHeader />
 
       <SelectorControles 

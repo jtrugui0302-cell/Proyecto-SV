@@ -27,8 +27,8 @@ export interface ArticuloCategorizacion {
   url: string;
 }
 
-// URL base de la API (en un proyecto real esto iría en un archivo .env)
-const API_BASE_URL = 'http://localhost:8000/api/diccionarios';
+// URL base de la API - Alineada con el backend (/api/catalogo)
+const API_BASE_URL = 'http://localhost:8000/api/catalogo';
 
 export function useDiccionarios() {
   const [modulos, setModulos] = useState<Modulo[]>([]);

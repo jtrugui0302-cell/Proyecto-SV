@@ -1,6 +1,6 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
-from backend.routers import diccionarios
+from backend.routers import catalogo
 
 app = FastAPI(title="Configurador SV API")
 
@@ -14,7 +14,7 @@ app.add_middleware(
 )
 
 # Incluir las rutas
-app.include_router(diccionarios.router)
+app.include_router(catalogo.router)
 
 @app.get("/")
 def read_root():

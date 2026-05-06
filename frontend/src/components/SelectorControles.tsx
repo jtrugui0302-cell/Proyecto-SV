@@ -21,14 +21,14 @@ export function SelectorControles({ config, handleChange }: SelectorControlesPro
     <div className="w-full px-4 md:px-8 xl:px-12 py-6 flex justify-center">
       <div className="flex flex-wrap gap-4 w-full justify-center">
         {/* Modelo Puerta */}
-        <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-200 flex-1 min-w-[150px] flex flex-col items-center justify-center text-center">
-          <label className="text-xs font-bold text-[#00aec7] uppercase mb-2">
+        <div className="premium-card p-4 flex-1 min-w-[180px] flex flex-col items-center justify-center text-center">
+          <label className="text-[10px] font-bold text-[#00aec7] uppercase tracking-wider mb-2">
             Modelo de Puerta
           </label>
           <select
             value={config.modeloPuerta}
             onChange={(e) => handleChange('modeloPuerta', e.target.value)}
-            className="w-full px-2 py-1 text-sm border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#00aec7] focus:border-transparent bg-white cursor-pointer text-center"
+            className="select-premium text-center"
             disabled={isLoading}
           >
             <option value="" disabled>{isLoading ? 'Cargando...' : 'Selecciona...'}</option>
@@ -39,14 +39,14 @@ export function SelectorControles({ config, handleChange }: SelectorControlesPro
         </div>
 
         {/* Código Módulo */}
-        <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-200 flex-1 min-w-[150px] flex flex-col items-center justify-center text-center">
-          <label className="text-xs font-bold text-[#00aec7] uppercase mb-2">
+        <div className="premium-card p-4 flex-1 min-w-[180px] flex flex-col items-center justify-center text-center">
+          <label className="text-[10px] font-bold text-[#00aec7] uppercase tracking-wider mb-2">
             Color del Módulo
           </label>
           <select
             value={config.codigoModulo}
             onChange={(e) => handleChange('codigoModulo', e.target.value)}
-            className="w-full px-2 py-1 text-sm border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#00aec7] focus:border-transparent bg-white cursor-pointer text-center"
+            className="select-premium text-center"
             disabled={isLoading}
           >
             <option value="" disabled>{isLoading ? 'Cargando...' : 'Selecciona...'}</option>

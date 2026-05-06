@@ -11,7 +11,7 @@ export function ConfiguradorHeader() {
         <img
           src="/logo-santiago-vargas.png"
           alt="Logo Santiago Vargas"
-          className="h-12 sm:h-16 w-auto object-contain pb-2"
+          className="h-20 sm:h-20 w-auto object-contain pb-2"
         />
         <p className="text-xl sm:text-2xl md:text-3xl font-extrabold text-[#00aec7] uppercase tracking-wide ps-2 sm:ps-6 md:ps-10">
           Configurador de muebles

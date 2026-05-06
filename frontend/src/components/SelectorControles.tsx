@@ -22,7 +22,7 @@ export function SelectorControles({ config, handleChange }: SelectorControlesPro
       <div className="flex flex-wrap gap-4 w-full justify-center">
         {/* Modelo Puerta */}
         <div className="premium-card p-4 flex-1 min-w-[180px] flex flex-col items-center justify-center text-center">
-          <label className="text-[10px] font-bold text-[#00aec7] uppercase tracking-wider mb-2">
+          <label className="text-[18px] font-bold text-[#00aec7] uppercase tracking-wider mb-2">
             Modelo de Puerta
           </label>
           <select
@@ -40,7 +40,7 @@ export function SelectorControles({ config, handleChange }: SelectorControlesPro
 
         {/* Código Módulo */}
         <div className="premium-card p-4 flex-1 min-w-[180px] flex flex-col items-center justify-center text-center">
-          <label className="text-[10px] font-bold text-[#00aec7] uppercase tracking-wider mb-2">
+          <label className="text-[18px] font-bold text-[#00aec7] uppercase tracking-wider mb-2">
             Color del Módulo
           </label>
           <select
@@ -58,7 +58,7 @@ export function SelectorControles({ config, handleChange }: SelectorControlesPro
 
         {/* Acabado */}
         <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-200 flex-1 min-w-[150px] flex flex-col items-center justify-center text-center">
-          <label className="text-xs font-bold text-[#00aec7] uppercase mb-2">
+          <label className="text-[18px] font-bold text-[#00aec7] uppercase mb-2">
             Acabado
           </label>
           <div className="flex gap-2">
@@ -79,7 +79,7 @@ export function SelectorControles({ config, handleChange }: SelectorControlesPro
 
         {/* Tirador */}
         <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-200 flex-1 min-w-[150px] flex flex-col items-center justify-center text-center">
-          <label className="text-xs font-bold text-[#00aec7] uppercase mb-2">
+          <label className="text-[18px] font-bold text-[#00aec7] uppercase mb-2">
             Tirador
           </label>
           <div className="flex gap-2 flex-wrap justify-center">
@@ -100,7 +100,7 @@ export function SelectorControles({ config, handleChange }: SelectorControlesPro
 
         {/* Altura */}
         <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-200 flex-1 min-w-[150px] flex flex-col items-center justify-center text-center">
-          <label className="text-xs font-bold text-[#00aec7] uppercase mb-2">
+          <label className="text-[18px] font-bold text-[#00aec7] uppercase mb-2">
             Altura
           </label>
           <div className="flex gap-2 flex-wrap justify-center">

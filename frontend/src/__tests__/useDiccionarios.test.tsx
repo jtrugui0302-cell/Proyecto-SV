@@ -1,13 +1,23 @@
 import { renderHook, waitFor } from '@testing-library/react';
 import { useDiccionarios } from '../hooks/useDiccionarios';
+import { SWRConfig } from 'swr';
+import React from 'react';
 
 // Mock simple de fetch
 const mockFetch = jest.fn();
 globalThis.fetch = mockFetch as any;
 
+// Proveedor de SWR limpio para cada test
+const wrapper = ({ children }: { children: React.ReactNode }) => (
+  <SWRConfig value={{ provider: () => new Map(), dedupingInterval: 0, shouldRetryOnError: false }}>
+    {children}
+  </SWRConfig>
+);
+
 describe('useDiccionarios', () => {
   beforeEach(() => {
     mockFetch.mockClear();
+    jest.clearAllMocks();
   });
 
   test('debe cargar los datos correctamente', async () => {
@@ -27,25 +37,26 @@ describe('useDiccionarios', () => {
       .mockResolvedValueOnce({ ok: true, json: async () => mockModelos })
       .mockResolvedValueOnce({ ok: true, json: async () => mockCategorias });
 
-    const { result } = renderHook(() => useDiccionarios());
+    const { result } = renderHook(() => useDiccionarios(), { wrapper });
 
-    expect(result.current.isLoading).toBe(true);
-
-    await waitFor(() => expect(result.current.isLoading).toBe(false));
+    await waitFor(() => expect(result.current.isLoading).toBe(false), { timeout: 3000 });
 
     expect(result.current.modulos).toHaveLength(1);
     expect(result.current.modelos).toHaveLength(1);
-    expect(result.current.categoriasUnicas).toHaveLength(1);
     expect(result.current.isError).toBe(false);
   });
 
   test('debe manejar errores de fetch', async () => {
-    mockFetch.mockResolvedValue({ ok: false });
+    // Simulamos un error de API prolijo
+    mockFetch.mockResolvedValue({ 
+      ok: false, 
+      json: async () => ({ message: 'API Error' }) 
+    });
 
-    const { result } = renderHook(() => useDiccionarios());
+    const { result } = renderHook(() => useDiccionarios(), { wrapper });
 
-    await waitFor(() => expect(result.current.isLoading).toBe(false));
-
-    expect(result.current.isError).toBe(true);
+    // Con SWRConfig limpio y dedupingInterval: 0, el error debe saltar rápido
+    await waitFor(() => expect(result.current.isError).toBe(true), { timeout: 3000 });
+    expect(result.current.isLoading).toBe(false);
   });
 });

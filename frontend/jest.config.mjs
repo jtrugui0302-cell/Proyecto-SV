@@ -1,6 +1,7 @@
 export default {
   preset: 'ts-jest',
-  testEnvironment: 'node',
+  testEnvironment: 'jsdom',
+  setupFilesAfterEnv: ['<rootDir>/src/setupTests.ts'],
   roots: ['<rootDir>/src'],
   testMatch: ['**/*.test.ts', '**/*.test.tsx'],
   moduleFileExtensions: ['ts', 'tsx', 'js', 'jsx', 'json'],
@@ -10,7 +11,8 @@ export default {
         verbatimModuleSyntax: false,
         esModuleInterop: true,
         allowSyntheticDefaultImports: true,
-        types: ['jest', 'node']
+        types: ['jest', 'node'],
+        jsx: 'react-jsx'
       }
     }]
   }

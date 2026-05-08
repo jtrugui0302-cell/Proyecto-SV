@@ -1,8 +1,9 @@
 'use client';
 
-import { useState } from 'react';
+import { useState, useMemo } from 'react';
 import { useConfigurador } from '../hooks/useConfigurador';
 import { useCarrito } from '../hooks/useCarrito';
+import { useDiccionarios } from '../hooks/useDiccionarios';
 import { generarCodigoSV } from '../configuradorProductos';
 import type { ItemCarrito } from '../types/carrito';
 
@@ -32,9 +33,21 @@ export function PanelConfigurador() {
   // HOOKS DE ESTADO Y LÓGICA
   const { config, handleChange } = useConfigurador();
   const { items, totalPedido, agregarItem, eliminarItem, actualizarCantidad } = useCarrito();
+  const { categoriasData } = useDiccionarios();
   
   const [cantidad, setCantidad] = useState(1);
   const [errorValidacion, setErrorValidacion] = useState<string | null>(null);
+
+  // Lógica para obtener la imagen seleccionada
+  const imagenSeleccionada = useMemo(() => {
+    if (!config.categoria || !config.subcategoria) return null;
+    
+    const seleccion = categoriasData.find(
+      c => c.cod_categoria === config.categoria && c.cod_subcategoria === config.subcategoria
+    );
+    
+    return seleccion?.url || null;
+  }, [config.categoria, config.subcategoria, categoriasData]);
   
   const PRECIO_BASE = 150.00;
 
@@ -97,7 +110,7 @@ export function PanelConfigurador() {
   };
 
   return (
-    <div className="w-full min-h-screen bg-gray-50 flex flex-col">
+    <div className="w-full min-h-screen bg-slate-50 flex flex-col animate-fade-in">
       <ConfiguradorHeader />
 
       <SelectorControles 
@@ -119,7 +132,8 @@ export function PanelConfigurador() {
 
         <VisorProducto 
           cantidad={cantidad} 
-          precioBase={PRECIO_BASE} 
+          precioBase={PRECIO_BASE}
+          imageUrl={imagenSeleccionada}
         />
 
         <SidebarCarrito 

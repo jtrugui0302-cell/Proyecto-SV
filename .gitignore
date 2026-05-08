@@ -26,11 +26,28 @@ dist-ssr
 
 # Testing
 coverage/
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# Build
+dist/
+build/
 
 # Entorno y variables secretas
 .env
+.env.*
+!.env.example
 
 # Ignorar configuraciones locales de IA
 mcp.json
-
 agent.md

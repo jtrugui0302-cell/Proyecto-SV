@@ -1,5 +1,5 @@
 import { renderHook, waitFor } from '@testing-library/react';
-import { useDiccionarios } from '../hooks/useDiccionarios';
+import { useDiccionarios } from '../features/configurador/hooks/useDiccionarios';
 import { SWRConfig } from 'swr';
 import React from 'react';
 

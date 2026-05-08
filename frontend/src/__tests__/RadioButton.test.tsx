@@ -1,6 +1,7 @@
 import React from 'react';
 import { render, screen, fireEvent } from '@testing-library/react';
-import { RadioButton } from '../components/RadioButton';
+import '@testing-library/jest-dom';
+import { RadioButton } from '../shared/components/RadioButton';
 
 describe('RadioButton', () => {
   const mockOnChange = jest.fn();

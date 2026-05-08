@@ -1,4 +1,4 @@
-import { PanelConfigurador } from './components/PanelConfigurador'
+import { PanelConfigurador } from './features/configurador/components/PanelConfigurador'
 
 function App() {
   return (

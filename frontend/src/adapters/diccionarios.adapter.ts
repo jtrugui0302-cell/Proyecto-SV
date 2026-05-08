@@ -1,4 +1,4 @@
-import type { Modulo, ModeloMaterial, ArticuloCategorizacion } from '../hooks/useDiccionarios';
+import type { Modulo, ModeloMaterial, ArticuloCategorizacion } from '../features/configurador/hooks/useDiccionarios';
 
 /**
  * Función de utilidad temporal para sanear las URLs de las imágenes.

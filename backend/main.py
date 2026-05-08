@@ -4,7 +4,7 @@ from fastapi.staticfiles import StaticFiles
 from fastapi.responses import JSONResponse
 import os
 import logging
-from backend.routers import catalogo
+from backend.src.modules.catalogo.infrastructure.api import routes as catalogo
 
 # Configuración de logs
 logging.basicConfig(level=logging.INFO)

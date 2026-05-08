@@ -1,4 +1,4 @@
-import { generarCodigoSV, type ConfiguracionProducto } from '../configuradorProductos';
+import { generarCodigoSV, type ConfiguracionProducto } from '../features/configurador/types/configuradorProductos';
 
 describe('Generador de Códigos SV', () => {
   const configValida: ConfiguracionProducto = {

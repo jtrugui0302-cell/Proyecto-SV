@@ -1,6 +1,6 @@
 import { renderHook, act } from '@testing-library/react';
-import { useCarrito } from '../hooks/useCarrito';
-import type { ItemCarrito } from '../types/carrito';
+import { useCarrito } from '../features/configurador/hooks/useCarrito';
+import type { ItemCarrito } from '../features/configurador/types/carrito.interface';
 
 describe('useCarrito', () => {
   const mockItem: ItemCarrito = {

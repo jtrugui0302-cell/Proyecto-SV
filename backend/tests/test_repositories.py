@@ -1,6 +1,6 @@
 import pytest
 from unittest.mock import MagicMock
-from backend.repositories.catalogo_repo import get_all_modulos, get_all_modelos, get_all_categorias
+from backend.src.modules.catalogo.infrastructure.persistence.catalogo_repo import get_all_modulos, get_all_modelos, get_all_categorias
 
 def test_get_all_modulos():
     mock_db = MagicMock()

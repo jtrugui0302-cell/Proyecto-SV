@@ -1,6 +1,6 @@
 import pytest
 from unittest.mock import MagicMock
-from backend.repositories.articulo_repo import obtener_todos_los_articulos
+from backend.src.modules.catalogo.infrastructure.persistence.articulo_repo import obtener_todos_los_articulos
 
 def test_obtener_todos_los_articulos():
     mock_db = MagicMock()

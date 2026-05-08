@@ -7,9 +7,9 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
+node_modules/
+dist/
+dist-ssr/
 *.local
 
 
@@ -26,11 +26,26 @@ dist-ssr
 
 # Testing
 coverage/
+**/coverage/
+htmlcov/
+**/htmlcov/
+.coverage
+.pytest_cache/
+**/.pytest_cache/
+test-results/
+playwright-report/
+blob-report/
 
 # Entorno y variables secretas
 .env
 
 # Ignorar configuraciones locales de IA
 mcp.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
 
 agent.md

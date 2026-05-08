@@ -2,6 +2,14 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
 
+@theme {
+  --color-primary: #00aec7;
+  --color-primary-dark: #008fa3;
+  --color-primary-light: #e0f7fa;
+  --color-secondary: #1e293b;
+  --color-accent: #f59e0b;
+}
+
 :root {
   /* Paleta de Colores Premium */
   --primary: #00aec7;

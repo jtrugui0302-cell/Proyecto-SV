@@ -5,4 +5,5 @@ export interface ItemCarrito {
   cantidad: number;
   precioUnitario: number;
   precioTotal: number;
+  descuentoAplicado?: number;
 }

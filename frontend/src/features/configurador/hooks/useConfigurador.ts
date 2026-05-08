@@ -45,10 +45,21 @@ export function useConfigurador(): UseConfiguradoResult {
 
   // Manejador de cambios que acepta cualquier campo de ConfiguracionProducto
   const handleChange = (field: keyof ConfiguracionProducto, value: string | number) => {
-    setConfig((prevConfig) => ({
-      ...prevConfig,
-      [field]: value,
-    }));
+    setConfig((prevConfig) => {
+      const nextConfig = {
+        ...prevConfig,
+        [field]: value,
+      };
+
+      // Si cambia la altura, reseteamos la selección de muebles para evitar estados inconsistentes
+      if (field === 'altura') {
+        nextConfig.categoria = '';
+        nextConfig.subcategoria = '';
+        nextConfig.medida = '';
+      }
+
+      return nextConfig;
+    });
   };
 
   return {

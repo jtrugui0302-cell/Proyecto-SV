@@ -35,7 +35,20 @@ export function OpcionesDetalle({
   onSetCantidad,
   onAgregar,
 }: OpcionesDetalleProps) {
-  const { categoriasData, categoriasUnicas, isLoading, isError } = useDiccionarios();
+  const { categoriasData, medidasData, isLoading, isError } = useDiccionarios();
+
+  // Filtrar categorías basándose en la altura (seguro desde la BD)
+  const categoriasUnicasFiltradas = useMemo(() => {
+    if (!categoriasData.length) return [];
+
+    const filtradas = categoriasData.filter(c => c.altura === config.altura);
+
+    return Array.from(
+      new Map(
+        filtradas.map(c => [c.cod_categoria, { cod_categoria: c.cod_categoria, nombre_categoria: c.nombre_categoria }])
+      ).values()
+    );
+  }, [categoriasData, config.altura]);
 
   // Filtrar subcategorías basándose en la categoría seleccionada (Regla 5.1: Calculate Derived State)
   const subcategoriasFiltradas = useMemo(() => {
@@ -51,6 +64,18 @@ export function OpcionesDetalle({
     );
   }, [categoriasData, config.categoria]);
 
+  // Derivar las medidas disponibles
+  const medidasDisponibles = useMemo(() => {
+    if (!config.categoria || !config.subcategoria || !medidasData.length) return [];
+
+    const medidaRow = medidasData.find(m => 
+      m.cod_subcategoria === config.subcategoria && 
+      m.codigos_categoria.includes(config.categoria)
+    );
+
+    return medidaRow ? medidaRow.medidas_disponibles : [];
+  }, [medidasData, config.categoria, config.subcategoria]);
+
   if (isError) return <div className="text-red-500 text-center py-4">Error al cargar datos de categorías.</div>;
 
   return (
@@ -63,12 +88,13 @@ export function OpcionesDetalle({
           onChange={(e) => {
             handleChange('categoria', e.target.value);
             handleChange('subcategoria', ''); // Resetear subcategoría al cambiar categoría
+            handleChange('medida', ''); // Resetear medida
           }}
           className="w-full px-3 py-2 text-sm border border-gray-300 rounded-lg bg-white cursor-pointer"
           disabled={isLoading}
         >
           <option value="" disabled>{isLoading ? 'Cargando...' : 'Selecciona...'}</option>
-          {categoriasUnicas.map(cat => (
+          {categoriasUnicasFiltradas.map(cat => (
             <option key={cat.cod_categoria} value={cat.cod_categoria}>{cat.nombre_categoria}</option>
           ))}
         </select>
@@ -99,13 +125,14 @@ export function OpcionesDetalle({
           value={config.medida}
           onChange={(e) => handleChange('medida', e.target.value)}
           className="w-full px-3 py-2 text-sm border border-gray-300 rounded-lg bg-white cursor-pointer"
+          disabled={!config.subcategoria || medidasDisponibles.length === 0}
         >
-          <option value="" disabled>Selecciona...</option>
-          <option value="60">Medida 60</option>
-          <option value="80">Medida 80</option>
-          <option value="10">Medida 100</option>
-          <option value="12">Medida 120</option>
-          <option value="15">Medida 150</option>
+          <option value="" disabled>
+            {!config.subcategoria ? 'Elige subcategoría primero' : (medidasDisponibles.length === 0 ? 'Sin medidas' : 'Selecciona...')}
+          </option>
+          {medidasDisponibles.map(m => (
+            <option key={m} value={m}>{m}</option>
+          ))}
         </select>
       </div>
 
@@ -151,7 +178,7 @@ export function OpcionesDetalle({
       </div>
 
       {/* Control de Cantidad */}
-      <div className="bg-white p-5 rounded-xl shadow-sm border border-gray-200 mt-auto">
+      <div className="bg-white p-5 rounded-xl shadow-sm border border-gray-200">
         <label className="block text-xs font-semibold text-gray-700 mb-3 uppercase">Cantidad</label>
         <div className="flex items-center gap-3 mb-4">
           <button onClick={onDecrementar} className="w-10 h-10 rounded-lg border-2 border-gray-300 hover:border-[#00aec7] transition-all font-bold">−</button>

@@ -20,7 +20,15 @@ def get_all_modelos(db: RealDictConnection) -> List[Dict[str, Any]]:
 def get_all_categorias(db: RealDictConnection) -> List[Dict[str, Any]]:
     cursor = db.cursor()
     try:
-        cursor.execute("SELECT id, nombre_categoria, cod_categoria, nombre_subcategoria, cod_subcategoria, url FROM articulos_categorizacion")
+        cursor.execute("SELECT id, nombre_categoria, cod_categoria, nombre_subcategoria, cod_subcategoria, url, altura FROM articulos_categorizacion")
+        return cursor.fetchall()
+    finally:
+        cursor.close()
+
+def get_all_medidas(db: RealDictConnection) -> List[Dict[str, Any]]:
+    cursor = db.cursor()
+    try:
+        cursor.execute("SELECT id, codigos_categoria, cod_subcategoria, medidas_disponibles FROM medidas")
         return cursor.fetchall()
     finally:
         cursor.close()

@@ -7,7 +7,8 @@ from backend.src.modules.catalogo.infrastructure.persistence import catalogo_rep
 from backend.src.modules.catalogo.infrastructure.api.schemas import (
     ModuloResponse,
     ModeloMaterialResponse,
-    ArticuloCategorizacionResponse
+    ArticuloCategorizacionResponse,
+    MedidaResponse
 )
 
 router = APIRouter(
@@ -35,3 +36,10 @@ def get_categorias(db: RealDictConnection = Depends(get_db)):
     Retorna todas las categorías y subcategorías para poblar los desplegables.
     """
     return catalogo_repo.get_all_categorias(db)
+
+@router.get("/medidas", response_model=List[MedidaResponse])
+def get_medidas(db: RealDictConnection = Depends(get_db)):
+    """
+    Retorna las medidas configuradas agrupadas por categoría y subcategoría.
+    """
+    return catalogo_repo.get_all_medidas(db)

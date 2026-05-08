@@ -84,8 +84,9 @@ export function PanelConfigurador() {
       return;
     }
 
-    const id = globalThis.crypto?.randomUUID?.() ?? Date.now().toString();
-    const titulo = `Modelo ${config.modeloPuerta} - Módulo ${config.codigoModulo}`;
+    const id = codigoProducto; // Usamos el código de 15 dígitos como ID único para detectar duplicados
+    const titulo = `Mueble ${config.subcategoria}`; // Título más descriptivo basado en el mueble
+
     const detalles = [
       `Código ${codigoProducto}`,
       `Categoría ${config.categoria}`,
@@ -118,7 +119,7 @@ export function PanelConfigurador() {
         handleChange={handleChange} 
       />
 
-      <main className="w-full px-4 md:px-8 xl:px-12 grid grid-cols-12 gap-8 py-6 flex-1">
+      <main className="w-full px-4 md:px-8 xl:px-12 grid grid-cols-12 gap-8 py-6 flex-1 items-start">
         <OpcionesDetalle 
           config={config}
           cantidad={cantidad}

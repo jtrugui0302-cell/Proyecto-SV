@@ -57,9 +57,6 @@ export const modeloMaterialAdapter = (data: any): ModeloMaterial[] => {
   }));
 };
 
-/**
- * Adaptador para Categorización de Artículos.
- */
 export const articulosCategorizacionAdapter = (data: any): ArticuloCategorizacion[] => {
   if (!Array.isArray(data)) return [];
 
@@ -70,5 +67,31 @@ export const articulosCategorizacionAdapter = (data: any): ArticuloCategorizacio
     nombre_subcategoria: String(item.nombre_subcategoria || 'Varios'),
     cod_subcategoria: String(item.cod_subcategoria || ''),
     url: sanitizeImageUrl(String(item.url || '')),
+    altura: Number(item.altura) || 0,
   }));
+};
+
+/**
+ * Adaptador para Medidas.
+ * Convierte el array postgresql y el texto en arrays reales para javascript.
+ */
+export const medidasAdapter = (data: any) => {
+  if (!Array.isArray(data)) return [];
+
+  return data.map((item) => {
+    // Parser de texto postgres array o json a array de react
+    let medidasArray = [];
+    if (typeof item.medidas_disponibles === 'string') {
+      // Postgres suele devolver {"30","40"}
+      let cleaned = item.medidas_disponibles.replace(/[{}]/g, '');
+      medidasArray = cleaned.split(',').map((m: string) => m.replace(/"/g, '').trim()).filter(Boolean);
+    }
+
+    return {
+      id: Number(item.id) || 0,
+      codigos_categoria: Array.isArray(item.codigos_categoria) ? item.codigos_categoria : [],
+      cod_subcategoria: String(item.cod_subcategoria || ''),
+      medidas_disponibles: medidasArray,
+    };
+  });
 };

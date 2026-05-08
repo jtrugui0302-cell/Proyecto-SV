@@ -22,5 +22,14 @@ class ArticuloCategorizacionResponse(BaseModel):
     nombre_subcategoria: str
     cod_subcategoria: str
     url: str
+    altura: int
+
+    model_config = ConfigDict(from_attributes=True)
+
+class MedidaResponse(BaseModel):
+    id: int
+    codigos_categoria: List[str]
+    cod_subcategoria: str
+    medidas_disponibles: str
 
     model_config = ConfigDict(from_attributes=True)

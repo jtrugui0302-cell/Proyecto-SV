@@ -19,12 +19,12 @@ export function SidebarCarrito({
   onActualizarCantidad,
 }: SidebarCarritoProps) {
   return (
-    <aside className="col-span-12 lg:col-span-4 xl:col-span-5 flex flex-col bg-slate-50 rounded-xl shadow-sm border border-gray-200 p-6">
+    <aside className="col-span-12 lg:col-span-4 xl:col-span-5 h-[880px] flex flex-col bg-slate-50 rounded-xl shadow-sm border border-gray-200 p-6 sticky top-6">
       <h2 className="text-center font-bold text-gray-800 mb-4 text-lg uppercase tracking-wide">
         Resumen del Pedido
       </h2>
 
-      <div className="flex-1 border-2 border-dashed border-gray-300 rounded-lg p-4 max-h-[800px] overflow-y-auto">
+      <div className="flex-1 border-2 border-dashed border-gray-300 rounded-lg p-4 overflow-y-auto min-h-0">
         {items.length === 0 ? (
           <div className="w-full h-full flex items-center justify-center">
             <p className="text-gray-400 text-sm text-center italic">No hay artículos aún</p>

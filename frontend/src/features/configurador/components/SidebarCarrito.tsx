@@ -1,4 +1,3 @@
-import React from 'react';
 import type { ItemCarrito } from '../types/carrito.interface';
 
 interface SidebarCarritoProps {

@@ -15,7 +15,7 @@ describe('useCarrito', () => {
 
   beforeAll(() => {
     const mockStorage: { [key: string]: string } = {};
-    global.localStorage = {
+    globalThis.localStorage = {
       getItem: (key: string) => mockStorage[key] || null,
       setItem: (key: string, value: string) => { mockStorage[key] = value },
       removeItem: (key: string) => { delete mockStorage[key] },

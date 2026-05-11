@@ -1,4 +1,3 @@
-import React from 'react';
 import { RadioButton } from '../../../shared/components/RadioButton';
 import type { ConfiguracionProducto } from '../types/configuradorProductos';
 import { useDiccionarios } from '../hooks/useDiccionarios';

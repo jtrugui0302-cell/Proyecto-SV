@@ -1,4 +1,5 @@
-import { createContext, useState, useEffect, useMemo, ReactNode, FC } from 'react';
+import { createContext, useState, useEffect, useMemo } from 'react';
+import type { ReactNode, FC } from 'react';
 import type { ItemCarrito } from '../features/configurador/types/carrito.interface';
 
 interface CarritoContextType {

@@ -18,7 +18,11 @@ interface OpcionesDetalleProps {
   onDecrementar: () => void;
   onSetCantidad: (val: number) => void;
   onAgregar: () => void;
+  isLoadingArticulo?: boolean;
+  manosDisponibles?: string[];
 }
+
+
 
 /**
  * Componente: OpcionesDetalle
@@ -34,7 +38,11 @@ export function OpcionesDetalle({
   onDecrementar,
   onSetCantidad,
   onAgregar,
+  isLoadingArticulo = false,
+  manosDisponibles = [],
 }: OpcionesDetalleProps) {
+
+
   const { categoriasData, medidasData, isLoading, isError } = useDiccionarios();
 
   // Filtrar categorías basándose en la altura (seguro desde la BD)
@@ -145,19 +153,23 @@ export function OpcionesDetalle({
             value={0}
             selectedValue={config.direccionPuerta}
             onChange={(value) => handleChange('direccionPuerta', value)}
+            disabled={!manosDisponibles.includes('0')}
           />
           <RadioButton
             label="Izquierda"
             value={1}
             selectedValue={config.direccionPuerta}
             onChange={(value) => handleChange('direccionPuerta', value)}
+            disabled={!manosDisponibles.includes('1')}
           />
           <RadioButton
             label="Derecha"
             value={2}
             selectedValue={config.direccionPuerta}
             onChange={(value) => handleChange('direccionPuerta', value)}
+            disabled={!manosDisponibles.includes('2')}
           />
+
         </div>
       </div>
 
@@ -196,10 +208,14 @@ export function OpcionesDetalle({
 
       <button
         onClick={onAgregar}
-        className="w-full bg-[#eb5c00] hover:bg-[#c94e00] text-white text-lg font-bold py-3 rounded-xl shadow-lg transition-all transform hover:shadow-xl"
+        disabled={isLoadingArticulo}
+        className={`w-full text-white text-lg font-bold py-3 rounded-xl shadow-lg transition-all transform hover:shadow-xl ${
+          isLoadingArticulo ? 'bg-gray-400 cursor-not-allowed' : 'bg-[#eb5c00] hover:bg-[#c94e00]'
+        }`}
       >
-        Añadir al Carrito
+        {isLoadingArticulo ? 'Buscando Precio...' : 'Añadir al Carrito'}
       </button>
+
     </div>
   );
 }

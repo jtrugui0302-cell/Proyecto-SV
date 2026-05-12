@@ -33,3 +33,11 @@ class MedidaResponse(BaseModel):
     medidas_disponibles: str
 
     model_config = ConfigDict(from_attributes=True)
+
+class ArticuloResponse(BaseModel):
+    codigo: str
+    descripcion: str
+    precio_venta: float
+
+    model_config = ConfigDict(from_attributes=True)
+

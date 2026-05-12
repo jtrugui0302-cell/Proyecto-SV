@@ -1,4 +1,5 @@
-from fastapi import APIRouter, Depends
+from fastapi import APIRouter, Depends, HTTPException
+
 from typing import List
 from psycopg2.extras import RealDictConnection
 
@@ -8,13 +9,36 @@ from backend.src.modules.catalogo.infrastructure.api.schemas import (
     ModuloResponse,
     ModeloMaterialResponse,
     ArticuloCategorizacionResponse,
-    MedidaResponse
+    MedidaResponse,
+    ArticuloResponse
 )
 
 router = APIRouter(
     prefix="/api/catalogo",
     tags=["Catálogo"]
 )
+
+@router.get("/articulo/{codigo}", response_model=ArticuloResponse)
+def get_articulo(codigo: str, db: RealDictConnection = Depends(get_db)):
+    """
+    Obtiene los detalles de un artículo (precio, descripción) basado en su código de 15 dígitos.
+    """
+    articulo = catalogo_repo.get_articulo_by_codigo(db, codigo)
+    if not articulo:
+        raise HTTPException(status_code=404, detail="Artículo no encontrado")
+    return articulo
+
+@router.get("/manos-disponibles/{prefix}", response_model=List[str])
+def get_manos_disponibles(prefix: str, db: RealDictConnection = Depends(get_db)):
+    """
+    Obtiene las manos (último dígito) disponibles para un prefijo de 14 dígitos.
+    """
+    if len(prefix) != 14:
+        raise HTTPException(status_code=400, detail="El prefijo debe tener exactamente 14 caracteres")
+    return catalogo_repo.get_manos_disponibles(db, prefix)
+
+
+
 
 @router.get("/modulos", response_model=List[ModuloResponse])
 def get_modulos(db: RealDictConnection = Depends(get_db)):

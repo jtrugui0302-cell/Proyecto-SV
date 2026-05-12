@@ -63,7 +63,46 @@ export interface ConfiguracionProducto {
  * @param config Objeto ConfiguracionProducto con las opciones del producto
  * @returns String de exactamente 15 caracteres con el código generado
  */
+/**
+ * Función generarPrefijoSV
+ * 
+ * Genera los primeros 14 dígitos del código (todo excepto la mano).
+ */
+export function generarPrefijoSV(config: Partial<ConfiguracionProducto>): string | null {
+  try {
+    const prefijo = "38";
+    
+    // Validaciones básicas de presencia
+    if (!config.modeloPuerta || config.modeloPuerta.length !== 3) return null;
+    if (!config.codigoModulo || config.codigoModulo.length !== 1) return null;
+    if (!config.categoria || config.categoria.length !== 2) return null;
+    if (!config.subcategoria || config.subcategoria.length !== 1) return null;
+    if (!config.medida || config.medida.length !== 2) return null;
+
+    // Para el prefijo de consulta, si no hay selección usamos '0' como fallback
+    const acabado = config.acabado === undefined || config.acabado === -1 ? '0' : config.acabado.toString();
+    const tirador = config.tirador === undefined || config.tirador === -1 ? '0' : config.tirador.toString();
+    const altura = config.altura === undefined || config.altura === -1 ? '0' : config.altura.toString();
+
+    return (
+      prefijo +
+      config.modeloPuerta +
+      config.codigoModulo +
+      acabado +
+      tirador +
+      altura +
+      config.categoria +
+      config.subcategoria +
+      config.medida
+    );
+
+  } catch {
+    return null;
+  }
+}
+
 export function generarCodigoSV(config: ConfiguracionProducto): string {
+
   const errorLongitud = () => {
     throw new Error("El código de producto generado no tiene la longitud válida");
   };

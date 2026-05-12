@@ -1,0 +1,1706 @@
+[
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00203B10",
+    "detalle": "Cat:03 Sub:B Medida:40 (Mapeo:10)",
+    "params": "Acabado:0 Tirador:0 Altura:2"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01203B10",
+    "detalle": "Cat:03 Sub:B Medida:40 (Mapeo:10)",
+    "params": "Acabado:0 Tirador:1 Altura:2"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10203B10",
+    "detalle": "Cat:03 Sub:B Medida:40 (Mapeo:10)",
+    "params": "Acabado:1 Tirador:0 Altura:2"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11203B10",
+    "detalle": "Cat:03 Sub:B Medida:40 (Mapeo:10)",
+    "params": "Acabado:1 Tirador:1 Altura:2"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00017A05",
+    "detalle": "Cat:17 Sub:A Medida:60x200 (Mapeo:05)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01017A05",
+    "detalle": "Cat:17 Sub:A Medida:60x200 (Mapeo:05)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10017A05",
+    "detalle": "Cat:17 Sub:A Medida:60x200 (Mapeo:05)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11017A05",
+    "detalle": "Cat:17 Sub:A Medida:60x200 (Mapeo:05)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00017A10",
+    "detalle": "Cat:17 Sub:A Medida:60x220 (Mapeo:10)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01017A10",
+    "detalle": "Cat:17 Sub:A Medida:60x220 (Mapeo:10)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10017A10",
+    "detalle": "Cat:17 Sub:A Medida:60x220 (Mapeo:10)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11017A10",
+    "detalle": "Cat:17 Sub:A Medida:60x220 (Mapeo:10)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00017B05",
+    "detalle": "Cat:17 Sub:B Medida:60x200 (Mapeo:05)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01017B05",
+    "detalle": "Cat:17 Sub:B Medida:60x200 (Mapeo:05)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10017B05",
+    "detalle": "Cat:17 Sub:B Medida:60x200 (Mapeo:05)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11017B05",
+    "detalle": "Cat:17 Sub:B Medida:60x200 (Mapeo:05)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00017B10",
+    "detalle": "Cat:17 Sub:B Medida:60x220 (Mapeo:10)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01017B10",
+    "detalle": "Cat:17 Sub:B Medida:60x220 (Mapeo:10)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10017B10",
+    "detalle": "Cat:17 Sub:B Medida:60x220 (Mapeo:10)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11017B10",
+    "detalle": "Cat:17 Sub:B Medida:60x220 (Mapeo:10)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00018A05",
+    "detalle": "Cat:18 Sub:A Medida:90x70 (Mapeo:05)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01018A05",
+    "detalle": "Cat:18 Sub:A Medida:90x70 (Mapeo:05)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10018A05",
+    "detalle": "Cat:18 Sub:A Medida:90x70 (Mapeo:05)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11018A05",
+    "detalle": "Cat:18 Sub:A Medida:90x70 (Mapeo:05)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00018A10",
+    "detalle": "Cat:18 Sub:A Medida:100x70 (Mapeo:10)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01018A10",
+    "detalle": "Cat:18 Sub:A Medida:100x70 (Mapeo:10)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10018A10",
+    "detalle": "Cat:18 Sub:A Medida:100x70 (Mapeo:10)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11018A10",
+    "detalle": "Cat:18 Sub:A Medida:100x70 (Mapeo:10)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00018A15",
+    "detalle": "Cat:18 Sub:A Medida:90x90 (Mapeo:15)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01018A15",
+    "detalle": "Cat:18 Sub:A Medida:90x90 (Mapeo:15)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10018A15",
+    "detalle": "Cat:18 Sub:A Medida:90x90 (Mapeo:15)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11018A15",
+    "detalle": "Cat:18 Sub:A Medida:90x90 (Mapeo:15)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00018A20",
+    "detalle": "Cat:18 Sub:A Medida:100x90 (Mapeo:20)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01018A20",
+    "detalle": "Cat:18 Sub:A Medida:100x90 (Mapeo:20)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10018A20",
+    "detalle": "Cat:18 Sub:A Medida:100x90 (Mapeo:20)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11018A20",
+    "detalle": "Cat:18 Sub:A Medida:100x90 (Mapeo:20)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00018B05",
+    "detalle": "Cat:18 Sub:B Medida:63x70 (Mapeo:05)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01018B05",
+    "detalle": "Cat:18 Sub:B Medida:63x70 (Mapeo:05)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10018B05",
+    "detalle": "Cat:18 Sub:B Medida:63x70 (Mapeo:05)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11018B05",
+    "detalle": "Cat:18 Sub:B Medida:63x70 (Mapeo:05)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00018B10",
+    "detalle": "Cat:18 Sub:B Medida:63x90 (Mapeo:10)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01018B10",
+    "detalle": "Cat:18 Sub:B Medida:63x90 (Mapeo:10)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10018B10",
+    "detalle": "Cat:18 Sub:B Medida:63x90 (Mapeo:10)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11018B10",
+    "detalle": "Cat:18 Sub:B Medida:63x90 (Mapeo:10)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00018C05",
+    "detalle": "Cat:18 Sub:C Medida:70x63 (Mapeo:05)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01018C05",
+    "detalle": "Cat:18 Sub:C Medida:70x63 (Mapeo:05)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10018C05",
+    "detalle": "Cat:18 Sub:C Medida:70x63 (Mapeo:05)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11018C05",
+    "detalle": "Cat:18 Sub:C Medida:70x63 (Mapeo:05)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00018C10",
+    "detalle": "Cat:18 Sub:C Medida:90x63 (Mapeo:10)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01018C10",
+    "detalle": "Cat:18 Sub:C Medida:90x63 (Mapeo:10)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10018C10",
+    "detalle": "Cat:18 Sub:C Medida:90x63 (Mapeo:10)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11018C10",
+    "detalle": "Cat:18 Sub:C Medida:90x63 (Mapeo:10)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00020A05",
+    "detalle": "Cat:20 Sub:A Medida:40x200 (Mapeo:05)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01020A05",
+    "detalle": "Cat:20 Sub:A Medida:40x200 (Mapeo:05)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10020A05",
+    "detalle": "Cat:20 Sub:A Medida:40x200 (Mapeo:05)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11020A05",
+    "detalle": "Cat:20 Sub:A Medida:40x200 (Mapeo:05)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00020A10",
+    "detalle": "Cat:20 Sub:A Medida:45x200 (Mapeo:10)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01020A10",
+    "detalle": "Cat:20 Sub:A Medida:45x200 (Mapeo:10)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10020A10",
+    "detalle": "Cat:20 Sub:A Medida:45x200 (Mapeo:10)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11020A10",
+    "detalle": "Cat:20 Sub:A Medida:45x200 (Mapeo:10)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00020A15",
+    "detalle": "Cat:20 Sub:A Medida:60x200 (Mapeo:15)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01020A15",
+    "detalle": "Cat:20 Sub:A Medida:60x200 (Mapeo:15)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10020A15",
+    "detalle": "Cat:20 Sub:A Medida:60x200 (Mapeo:15)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11020A15",
+    "detalle": "Cat:20 Sub:A Medida:60x200 (Mapeo:15)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00020A20",
+    "detalle": "Cat:20 Sub:A Medida:40x220 (Mapeo:20)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01020A20",
+    "detalle": "Cat:20 Sub:A Medida:40x220 (Mapeo:20)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10020A20",
+    "detalle": "Cat:20 Sub:A Medida:40x220 (Mapeo:20)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11020A20",
+    "detalle": "Cat:20 Sub:A Medida:40x220 (Mapeo:20)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00020A25",
+    "detalle": "Cat:20 Sub:A Medida:45x220 (Mapeo:25)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01020A25",
+    "detalle": "Cat:20 Sub:A Medida:45x220 (Mapeo:25)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10020A25",
+    "detalle": "Cat:20 Sub:A Medida:45x220 (Mapeo:25)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11020A25",
+    "detalle": "Cat:20 Sub:A Medida:45x220 (Mapeo:25)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00020A30",
+    "detalle": "Cat:20 Sub:A Medida:60x220 (Mapeo:30)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01020A30",
+    "detalle": "Cat:20 Sub:A Medida:60x220 (Mapeo:30)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10020A30",
+    "detalle": "Cat:20 Sub:A Medida:60x220 (Mapeo:30)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11020A30",
+    "detalle": "Cat:20 Sub:A Medida:60x220 (Mapeo:30)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00021A05",
+    "detalle": "Cat:21 Sub:A Medida:60x30 (Mapeo:05)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01021A05",
+    "detalle": "Cat:21 Sub:A Medida:60x30 (Mapeo:05)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10021A05",
+    "detalle": "Cat:21 Sub:A Medida:60x30 (Mapeo:05)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11021A05",
+    "detalle": "Cat:21 Sub:A Medida:60x30 (Mapeo:05)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00021A10",
+    "detalle": "Cat:21 Sub:A Medida:60x40 (Mapeo:10)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01021A10",
+    "detalle": "Cat:21 Sub:A Medida:60x40 (Mapeo:10)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10021A10",
+    "detalle": "Cat:21 Sub:A Medida:60x40 (Mapeo:10)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11021A10",
+    "detalle": "Cat:21 Sub:A Medida:60x40 (Mapeo:10)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00021A15",
+    "detalle": "Cat:21 Sub:A Medida:60x45 (Mapeo:15)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01021A15",
+    "detalle": "Cat:21 Sub:A Medida:60x45 (Mapeo:15)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10021A15",
+    "detalle": "Cat:21 Sub:A Medida:60x45 (Mapeo:15)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11021A15",
+    "detalle": "Cat:21 Sub:A Medida:60x45 (Mapeo:15)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00021A20",
+    "detalle": "Cat:21 Sub:A Medida:90x45 (Mapeo:20)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01021A20",
+    "detalle": "Cat:21 Sub:A Medida:90x45 (Mapeo:20)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10021A20",
+    "detalle": "Cat:21 Sub:A Medida:90x45 (Mapeo:20)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11021A20",
+    "detalle": "Cat:21 Sub:A Medida:90x45 (Mapeo:20)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00021A25",
+    "detalle": "Cat:21 Sub:A Medida:120x45 (Mapeo:25)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01021A25",
+    "detalle": "Cat:21 Sub:A Medida:120x45 (Mapeo:25)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10021A25",
+    "detalle": "Cat:21 Sub:A Medida:120x45 (Mapeo:25)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11021A25",
+    "detalle": "Cat:21 Sub:A Medida:120x45 (Mapeo:25)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00021A30",
+    "detalle": "Cat:21 Sub:A Medida:60x60 (Mapeo:30)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01021A30",
+    "detalle": "Cat:21 Sub:A Medida:60x60 (Mapeo:30)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10021A30",
+    "detalle": "Cat:21 Sub:A Medida:60x60 (Mapeo:30)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11021A30",
+    "detalle": "Cat:21 Sub:A Medida:60x60 (Mapeo:30)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00021A35",
+    "detalle": "Cat:21 Sub:A Medida:70x70 (Mapeo:35)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01021A35",
+    "detalle": "Cat:21 Sub:A Medida:70x70 (Mapeo:35)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10021A35",
+    "detalle": "Cat:21 Sub:A Medida:70x70 (Mapeo:35)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11021A35",
+    "detalle": "Cat:21 Sub:A Medida:70x70 (Mapeo:35)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00021A40",
+    "detalle": "Cat:21 Sub:A Medida:80x70 (Mapeo:40)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01021A40",
+    "detalle": "Cat:21 Sub:A Medida:80x70 (Mapeo:40)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10021A40",
+    "detalle": "Cat:21 Sub:A Medida:80x70 (Mapeo:40)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11021A40",
+    "detalle": "Cat:21 Sub:A Medida:80x70 (Mapeo:40)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00021A45",
+    "detalle": "Cat:21 Sub:A Medida:90x70 (Mapeo:45)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01021A45",
+    "detalle": "Cat:21 Sub:A Medida:90x70 (Mapeo:45)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10021A45",
+    "detalle": "Cat:21 Sub:A Medida:90x70 (Mapeo:45)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11021A45",
+    "detalle": "Cat:21 Sub:A Medida:90x70 (Mapeo:45)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00021A50",
+    "detalle": "Cat:21 Sub:A Medida:100x70 (Mapeo:50)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01021A50",
+    "detalle": "Cat:21 Sub:A Medida:100x70 (Mapeo:50)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10021A50",
+    "detalle": "Cat:21 Sub:A Medida:100x70 (Mapeo:50)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11021A50",
+    "detalle": "Cat:21 Sub:A Medida:100x70 (Mapeo:50)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00021B05",
+    "detalle": "Cat:21 Sub:B Medida:60x70 (Mapeo:05)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01021B05",
+    "detalle": "Cat:21 Sub:B Medida:60x70 (Mapeo:05)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10021B05",
+    "detalle": "Cat:21 Sub:B Medida:60x70 (Mapeo:05)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11021B05",
+    "detalle": "Cat:21 Sub:B Medida:60x70 (Mapeo:05)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00021B10",
+    "detalle": "Cat:21 Sub:B Medida:70x70 (Mapeo:10)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01021B10",
+    "detalle": "Cat:21 Sub:B Medida:70x70 (Mapeo:10)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10021B10",
+    "detalle": "Cat:21 Sub:B Medida:70x70 (Mapeo:10)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11021B10",
+    "detalle": "Cat:21 Sub:B Medida:70x70 (Mapeo:10)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00021B15",
+    "detalle": "Cat:21 Sub:B Medida:80x70 (Mapeo:15)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01021B15",
+    "detalle": "Cat:21 Sub:B Medida:80x70 (Mapeo:15)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10021B15",
+    "detalle": "Cat:21 Sub:B Medida:80x70 (Mapeo:15)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11021B15",
+    "detalle": "Cat:21 Sub:B Medida:80x70 (Mapeo:15)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00021B20",
+    "detalle": "Cat:21 Sub:B Medida:90x70 (Mapeo:20)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01021B20",
+    "detalle": "Cat:21 Sub:B Medida:90x70 (Mapeo:20)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10021B20",
+    "detalle": "Cat:21 Sub:B Medida:90x70 (Mapeo:20)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11021B20",
+    "detalle": "Cat:21 Sub:B Medida:90x70 (Mapeo:20)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00021B25",
+    "detalle": "Cat:21 Sub:B Medida:100x70 (Mapeo:25)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01021B25",
+    "detalle": "Cat:21 Sub:B Medida:100x70 (Mapeo:25)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10021B25",
+    "detalle": "Cat:21 Sub:B Medida:100x70 (Mapeo:25)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11021B25",
+    "detalle": "Cat:21 Sub:B Medida:100x70 (Mapeo:25)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00021B30",
+    "detalle": "Cat:21 Sub:B Medida:60x90 (Mapeo:30)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01021B30",
+    "detalle": "Cat:21 Sub:B Medida:60x90 (Mapeo:30)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10021B30",
+    "detalle": "Cat:21 Sub:B Medida:60x90 (Mapeo:30)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11021B30",
+    "detalle": "Cat:21 Sub:B Medida:60x90 (Mapeo:30)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00021B35",
+    "detalle": "Cat:21 Sub:B Medida:70x90 (Mapeo:35)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01021B35",
+    "detalle": "Cat:21 Sub:B Medida:70x90 (Mapeo:35)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10021B35",
+    "detalle": "Cat:21 Sub:B Medida:70x90 (Mapeo:35)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11021B35",
+    "detalle": "Cat:21 Sub:B Medida:70x90 (Mapeo:35)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00021B40",
+    "detalle": "Cat:21 Sub:B Medida:80x90 (Mapeo:40)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01021B40",
+    "detalle": "Cat:21 Sub:B Medida:80x90 (Mapeo:40)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10021B40",
+    "detalle": "Cat:21 Sub:B Medida:80x90 (Mapeo:40)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11021B40",
+    "detalle": "Cat:21 Sub:B Medida:80x90 (Mapeo:40)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00021B45",
+    "detalle": "Cat:21 Sub:B Medida:90x90 (Mapeo:45)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01021B45",
+    "detalle": "Cat:21 Sub:B Medida:90x90 (Mapeo:45)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10021B45",
+    "detalle": "Cat:21 Sub:B Medida:90x90 (Mapeo:45)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11021B45",
+    "detalle": "Cat:21 Sub:B Medida:90x90 (Mapeo:45)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00021B50",
+    "detalle": "Cat:21 Sub:B Medida:100x90 (Mapeo:50)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01021B50",
+    "detalle": "Cat:21 Sub:B Medida:100x90 (Mapeo:50)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10021B50",
+    "detalle": "Cat:21 Sub:B Medida:100x90 (Mapeo:50)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11021B50",
+    "detalle": "Cat:21 Sub:B Medida:100x90 (Mapeo:50)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00022A05",
+    "detalle": "Cat:22 Sub:A Medida:60x30 (Mapeo:05)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01022A05",
+    "detalle": "Cat:22 Sub:A Medida:60x30 (Mapeo:05)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10022A05",
+    "detalle": "Cat:22 Sub:A Medida:60x30 (Mapeo:05)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11022A05",
+    "detalle": "Cat:22 Sub:A Medida:60x30 (Mapeo:05)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00022A10",
+    "detalle": "Cat:22 Sub:A Medida:60x40 (Mapeo:10)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01022A10",
+    "detalle": "Cat:22 Sub:A Medida:60x40 (Mapeo:10)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10022A10",
+    "detalle": "Cat:22 Sub:A Medida:60x40 (Mapeo:10)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11022A10",
+    "detalle": "Cat:22 Sub:A Medida:60x40 (Mapeo:10)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00022A15",
+    "detalle": "Cat:22 Sub:A Medida:60x45 (Mapeo:15)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01022A15",
+    "detalle": "Cat:22 Sub:A Medida:60x45 (Mapeo:15)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10022A15",
+    "detalle": "Cat:22 Sub:A Medida:60x45 (Mapeo:15)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11022A15",
+    "detalle": "Cat:22 Sub:A Medida:60x45 (Mapeo:15)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00022A20",
+    "detalle": "Cat:22 Sub:A Medida:60x60 (Mapeo:20)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01022A20",
+    "detalle": "Cat:22 Sub:A Medida:60x60 (Mapeo:20)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10022A20",
+    "detalle": "Cat:22 Sub:A Medida:60x60 (Mapeo:20)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11022A20",
+    "detalle": "Cat:22 Sub:A Medida:60x60 (Mapeo:20)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00022A25",
+    "detalle": "Cat:22 Sub:A Medida:30x70 (Mapeo:25)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01022A25",
+    "detalle": "Cat:22 Sub:A Medida:30x70 (Mapeo:25)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10022A25",
+    "detalle": "Cat:22 Sub:A Medida:30x70 (Mapeo:25)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11022A25",
+    "detalle": "Cat:22 Sub:A Medida:30x70 (Mapeo:25)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00022A30",
+    "detalle": "Cat:22 Sub:A Medida:35x70 (Mapeo:30)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01022A30",
+    "detalle": "Cat:22 Sub:A Medida:35x70 (Mapeo:30)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10022A30",
+    "detalle": "Cat:22 Sub:A Medida:35x70 (Mapeo:30)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11022A30",
+    "detalle": "Cat:22 Sub:A Medida:35x70 (Mapeo:30)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00022A35",
+    "detalle": "Cat:22 Sub:A Medida:40x70 (Mapeo:35)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01022A35",
+    "detalle": "Cat:22 Sub:A Medida:40x70 (Mapeo:35)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10022A35",
+    "detalle": "Cat:22 Sub:A Medida:40x70 (Mapeo:35)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11022A35",
+    "detalle": "Cat:22 Sub:A Medida:40x70 (Mapeo:35)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00022A40",
+    "detalle": "Cat:22 Sub:A Medida:45x70 (Mapeo:40)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01022A40",
+    "detalle": "Cat:22 Sub:A Medida:45x70 (Mapeo:40)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10022A40",
+    "detalle": "Cat:22 Sub:A Medida:45x70 (Mapeo:40)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11022A40",
+    "detalle": "Cat:22 Sub:A Medida:45x70 (Mapeo:40)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00022A45",
+    "detalle": "Cat:22 Sub:A Medida:50x70 (Mapeo:45)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01022A45",
+    "detalle": "Cat:22 Sub:A Medida:50x70 (Mapeo:45)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10022A45",
+    "detalle": "Cat:22 Sub:A Medida:50x70 (Mapeo:45)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11022A45",
+    "detalle": "Cat:22 Sub:A Medida:50x70 (Mapeo:45)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00022A50",
+    "detalle": "Cat:22 Sub:A Medida:60x70 (Mapeo:50)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01022A50",
+    "detalle": "Cat:22 Sub:A Medida:60x70 (Mapeo:50)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10022A50",
+    "detalle": "Cat:22 Sub:A Medida:60x70 (Mapeo:50)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11022A50",
+    "detalle": "Cat:22 Sub:A Medida:60x70 (Mapeo:50)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00022A55",
+    "detalle": "Cat:22 Sub:A Medida:30x90 (Mapeo:55)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01022A55",
+    "detalle": "Cat:22 Sub:A Medida:30x90 (Mapeo:55)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10022A55",
+    "detalle": "Cat:22 Sub:A Medida:30x90 (Mapeo:55)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11022A55",
+    "detalle": "Cat:22 Sub:A Medida:30x90 (Mapeo:55)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00022A60",
+    "detalle": "Cat:22 Sub:A Medida:35x90 (Mapeo:60)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01022A60",
+    "detalle": "Cat:22 Sub:A Medida:35x90 (Mapeo:60)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10022A60",
+    "detalle": "Cat:22 Sub:A Medida:35x90 (Mapeo:60)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11022A60",
+    "detalle": "Cat:22 Sub:A Medida:35x90 (Mapeo:60)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00022A65",
+    "detalle": "Cat:22 Sub:A Medida:40x90 (Mapeo:65)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01022A65",
+    "detalle": "Cat:22 Sub:A Medida:40x90 (Mapeo:65)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10022A65",
+    "detalle": "Cat:22 Sub:A Medida:40x90 (Mapeo:65)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11022A65",
+    "detalle": "Cat:22 Sub:A Medida:40x90 (Mapeo:65)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00022A70",
+    "detalle": "Cat:22 Sub:A Medida:45x90 (Mapeo:70)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01022A70",
+    "detalle": "Cat:22 Sub:A Medida:45x90 (Mapeo:70)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10022A70",
+    "detalle": "Cat:22 Sub:A Medida:45x90 (Mapeo:70)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11022A70",
+    "detalle": "Cat:22 Sub:A Medida:45x90 (Mapeo:70)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00022A75",
+    "detalle": "Cat:22 Sub:A Medida:50x90 (Mapeo:75)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01022A75",
+    "detalle": "Cat:22 Sub:A Medida:50x90 (Mapeo:75)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10022A75",
+    "detalle": "Cat:22 Sub:A Medida:50x90 (Mapeo:75)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11022A75",
+    "detalle": "Cat:22 Sub:A Medida:50x90 (Mapeo:75)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00022A80",
+    "detalle": "Cat:22 Sub:A Medida:60x90 (Mapeo:80)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01022A80",
+    "detalle": "Cat:22 Sub:A Medida:60x90 (Mapeo:80)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10022A80",
+    "detalle": "Cat:22 Sub:A Medida:60x90 (Mapeo:80)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11022A80",
+    "detalle": "Cat:22 Sub:A Medida:60x90 (Mapeo:80)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00022B05",
+    "detalle": "Cat:22 Sub:B Medida:70x70 (Mapeo:05)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01022B05",
+    "detalle": "Cat:22 Sub:B Medida:70x70 (Mapeo:05)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10022B05",
+    "detalle": "Cat:22 Sub:B Medida:70x70 (Mapeo:05)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11022B05",
+    "detalle": "Cat:22 Sub:B Medida:70x70 (Mapeo:05)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00022B10",
+    "detalle": "Cat:22 Sub:B Medida:80x70 (Mapeo:10)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01022B10",
+    "detalle": "Cat:22 Sub:B Medida:80x70 (Mapeo:10)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10022B10",
+    "detalle": "Cat:22 Sub:B Medida:80x70 (Mapeo:10)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11022B10",
+    "detalle": "Cat:22 Sub:B Medida:80x70 (Mapeo:10)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00022B15",
+    "detalle": "Cat:22 Sub:B Medida:90x70 (Mapeo:15)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01022B15",
+    "detalle": "Cat:22 Sub:B Medida:90x70 (Mapeo:15)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10022B15",
+    "detalle": "Cat:22 Sub:B Medida:90x70 (Mapeo:15)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11022B15",
+    "detalle": "Cat:22 Sub:B Medida:90x70 (Mapeo:15)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00022B20",
+    "detalle": "Cat:22 Sub:B Medida:100x70 (Mapeo:20)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01022B20",
+    "detalle": "Cat:22 Sub:B Medida:100x70 (Mapeo:20)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10022B20",
+    "detalle": "Cat:22 Sub:B Medida:100x70 (Mapeo:20)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11022B20",
+    "detalle": "Cat:22 Sub:B Medida:100x70 (Mapeo:20)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00022B25",
+    "detalle": "Cat:22 Sub:B Medida:70x90 (Mapeo:25)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01022B25",
+    "detalle": "Cat:22 Sub:B Medida:70x90 (Mapeo:25)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10022B25",
+    "detalle": "Cat:22 Sub:B Medida:70x90 (Mapeo:25)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11022B25",
+    "detalle": "Cat:22 Sub:B Medida:70x90 (Mapeo:25)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00022B30",
+    "detalle": "Cat:22 Sub:B Medida:80x90 (Mapeo:30)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01022B30",
+    "detalle": "Cat:22 Sub:B Medida:80x90 (Mapeo:30)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10022B30",
+    "detalle": "Cat:22 Sub:B Medida:80x90 (Mapeo:30)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11022B30",
+    "detalle": "Cat:22 Sub:B Medida:80x90 (Mapeo:30)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00022B35",
+    "detalle": "Cat:22 Sub:B Medida:90x90 (Mapeo:35)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01022B35",
+    "detalle": "Cat:22 Sub:B Medida:90x90 (Mapeo:35)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10022B35",
+    "detalle": "Cat:22 Sub:B Medida:90x90 (Mapeo:35)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11022B35",
+    "detalle": "Cat:22 Sub:B Medida:90x90 (Mapeo:35)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00022B40",
+    "detalle": "Cat:22 Sub:B Medida:100x90 (Mapeo:40)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01022B40",
+    "detalle": "Cat:22 Sub:B Medida:100x90 (Mapeo:40)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10022B40",
+    "detalle": "Cat:22 Sub:B Medida:100x90 (Mapeo:40)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11022B40",
+    "detalle": "Cat:22 Sub:B Medida:100x90 (Mapeo:40)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00023A05",
+    "detalle": "Cat:23 Sub:A Medida:60x70 (Mapeo:05)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01023A05",
+    "detalle": "Cat:23 Sub:A Medida:60x70 (Mapeo:05)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10023A05",
+    "detalle": "Cat:23 Sub:A Medida:60x70 (Mapeo:05)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11023A05",
+    "detalle": "Cat:23 Sub:A Medida:60x70 (Mapeo:05)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00023A10",
+    "detalle": "Cat:23 Sub:A Medida:60x90 (Mapeo:10)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01023A10",
+    "detalle": "Cat:23 Sub:A Medida:60x90 (Mapeo:10)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10023A10",
+    "detalle": "Cat:23 Sub:A Medida:60x90 (Mapeo:10)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11023A10",
+    "detalle": "Cat:23 Sub:A Medida:60x90 (Mapeo:10)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00023B05",
+    "detalle": "Cat:23 Sub:B Medida:80x70 (Mapeo:05)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01023B05",
+    "detalle": "Cat:23 Sub:B Medida:80x70 (Mapeo:05)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10023B05",
+    "detalle": "Cat:23 Sub:B Medida:80x70 (Mapeo:05)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11023B05",
+    "detalle": "Cat:23 Sub:B Medida:80x70 (Mapeo:05)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00023B10",
+    "detalle": "Cat:23 Sub:B Medida:90x70 (Mapeo:10)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01023B10",
+    "detalle": "Cat:23 Sub:B Medida:90x70 (Mapeo:10)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10023B10",
+    "detalle": "Cat:23 Sub:B Medida:90x70 (Mapeo:10)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11023B10",
+    "detalle": "Cat:23 Sub:B Medida:90x70 (Mapeo:10)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00023B15",
+    "detalle": "Cat:23 Sub:B Medida:80x90 (Mapeo:15)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01023B15",
+    "detalle": "Cat:23 Sub:B Medida:80x90 (Mapeo:15)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10023B15",
+    "detalle": "Cat:23 Sub:B Medida:80x90 (Mapeo:15)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11023B15",
+    "detalle": "Cat:23 Sub:B Medida:80x90 (Mapeo:15)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00023B20",
+    "detalle": "Cat:23 Sub:B Medida:90x90 (Mapeo:20)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01023B20",
+    "detalle": "Cat:23 Sub:B Medida:90x90 (Mapeo:20)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10023B20",
+    "detalle": "Cat:23 Sub:B Medida:90x90 (Mapeo:20)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11023B20",
+    "detalle": "Cat:23 Sub:B Medida:90x90 (Mapeo:20)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00024A05",
+    "detalle": "Cat:24 Sub:A Medida:30x70 (Mapeo:05)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01024A05",
+    "detalle": "Cat:24 Sub:A Medida:30x70 (Mapeo:05)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10024A05",
+    "detalle": "Cat:24 Sub:A Medida:30x70 (Mapeo:05)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11024A05",
+    "detalle": "Cat:24 Sub:A Medida:30x70 (Mapeo:05)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A00024A10",
+    "detalle": "Cat:24 Sub:A Medida:30x90 (Mapeo:10)",
+    "params": "Acabado:0 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A01024A10",
+    "detalle": "Cat:24 Sub:A Medida:30x90 (Mapeo:10)",
+    "params": "Acabado:0 Tirador:1 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A10024A10",
+    "detalle": "Cat:24 Sub:A Medida:30x90 (Mapeo:10)",
+    "params": "Acabado:1 Tirador:0 Altura:0"
+  },
+  {
+    "tipo": "MUEBLE_INEXISTENTE",
+    "prefix": "38001A11024A10",
+    "detalle": "Cat:24 Sub:A Medida:30x90 (Mapeo:10)",
+    "params": "Acabado:1 Tirador:1 Altura:0"
+  }
+]

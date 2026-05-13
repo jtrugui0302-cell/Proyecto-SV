@@ -69,14 +69,15 @@ def get_manos_disponibles(db: RealDictConnection, prefix: str) -> List[str]:
     """
     cursor = db.cursor()
     try:
-        # El prefijo tiene 14 caracteres. Posiciones 7, 8, 9 son acabado, tirador, altura.
-        # Usamos '_' como comodin para esas posiciones en la busqueda LIKE.
-        search_pattern = prefix[:6] + "___" + prefix[9:] + "%"
-        cursor.execute(
-            "SELECT DISTINCT SUBSTRING(codigo, 15, 1) as mano FROM articulos WHERE codigo LIKE %s", 
-            (search_pattern,)
-        )
+        # El prefijo tiene 14 caracteres. Posiciones 7, 8, 9 (indices 6, 7, 8) son acabado, tirador, altura.
+        # Usamos '_' como comodin para esas posiciones y ILIKE para ignorar case sensitivity.
+        pattern = prefix[:6] + "___" + prefix[9:] + "%"
+        
+        sql = "SELECT DISTINCT SUBSTRING(codigo, 15, 1) as mano FROM articulos WHERE codigo ILIKE %s"
+        cursor.execute(sql, (pattern,))
+        
         rows = cursor.fetchall()
-        return [r['mano'] for r in rows]
+        # Nos aseguramos de devolver strings limpios
+        return [str(r['mano']) for r in rows if r['mano'] is not None]
     finally:
         cursor.close()

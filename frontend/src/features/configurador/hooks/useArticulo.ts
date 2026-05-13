@@ -1,13 +1,11 @@
 import useSWR from 'swr';
-import { fetcher } from '../../../core/fetcher';
+import { fetcher, API_BASE_URL } from '../../../core/fetcher';
 
 export interface Articulo {
   codigo: string;
   descripcion: string;
   precio_venta: number;
 }
-
-const API_BASE_URL = 'http://localhost:8000/api/catalogo';
 
 export function useArticulo(codigo: string | null) {
   const { data, error, isLoading } = useSWR<Articulo>(

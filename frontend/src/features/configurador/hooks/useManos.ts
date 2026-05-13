@@ -1,7 +1,5 @@
 import useSWR from 'swr';
-import { fetcher } from '../../../core/fetcher';
-
-const API_BASE_URL = 'http://localhost:8000/api/catalogo';
+import { fetcher, API_BASE_URL } from '../../../core/fetcher';
 
 /**
  * Hook: useManos

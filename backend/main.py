@@ -26,10 +26,12 @@ IMAGENES_PATH = r"c:\Users\Oficina\Desktop\IMAGENES MODELOS"
 if os.path.exists(IMAGENES_PATH):
     app.mount("/imagenes", StaticFiles(directory=IMAGENES_PATH), name="imagenes")
 
-# Configuración de CORS
+# Configuración de CORS endurecida
+ORIGINS = os.getenv("ORIGINS", "http://localhost:5173").split(",")
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"], # Permitir todos los orígenes en desarrollo
+    allow_origins=ORIGINS,
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],

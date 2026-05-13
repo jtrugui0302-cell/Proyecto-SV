@@ -14,7 +14,7 @@ from backend.src.modules.catalogo.infrastructure.api.schemas import (
 )
 
 router = APIRouter(
-    prefix="/api/catalogo",
+    prefix="/api/v1/catalogo",
     tags=["Catálogo"]
 )
 

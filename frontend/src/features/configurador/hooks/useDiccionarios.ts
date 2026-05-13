@@ -1,6 +1,6 @@
 import { useMemo } from 'react';
 import useSWR from 'swr';
-import { fetcher } from '../../../core/fetcher';
+import { fetcher, API_BASE_URL } from '../../../core/fetcher';
 import { 
   moduloAdapter, 
   modeloMaterialAdapter, 
@@ -38,8 +38,6 @@ export interface Medida {
   medidas_disponibles: string[];
 }
 
-// URL base de la API - Alineada con el backend (/api/catalogo)
-const API_BASE_URL = 'http://localhost:8000/api/catalogo';
 
 export function useDiccionarios() {
   // Usamos SWR para gestionar las peticiones en paralelo

@@ -82,7 +82,12 @@ export function generarPrefijoSV(config: Partial<ConfiguracionProducto>): string
     // Para el prefijo de consulta, si no hay selección usamos '0' como fallback
     const acabado = config.acabado === undefined || config.acabado === -1 ? '0' : config.acabado.toString();
     const tirador = config.tirador === undefined || config.tirador === -1 ? '0' : config.tirador.toString();
-    const altura = config.altura === undefined || config.altura === -1 ? '0' : config.altura.toString();
+    
+    // Mapeo de altura virtual 0 (Altos) al valor real 1
+    let altura = '0';
+    if (config.altura !== undefined && config.altura !== -1) {
+      altura = (config.altura === 0 ? 1 : config.altura).toString();
+    }
 
     return (
       prefijo +
@@ -129,13 +134,16 @@ export function generarCodigoSV(config: ConfiguracionProducto): string {
   validarLongitudExacta(config.medida, 2);
   validarSeleccion(config.direccionPuerta, [0, 1, 2] as const);
 
+  // La altura 0 (Altos) se mapea físicamente al dígito 1 en la base de datos
+  const alturaTecnica = config.altura === 0 ? 1 : config.altura;
+
   const codigoCompleto =
     prefijo +
     config.modeloPuerta +
     config.codigoModulo +
     config.acabado.toString() +
     config.tirador.toString() +
-    config.altura.toString() +
+    alturaTecnica.toString() +
     config.categoria +
     config.subcategoria +
     config.medida +

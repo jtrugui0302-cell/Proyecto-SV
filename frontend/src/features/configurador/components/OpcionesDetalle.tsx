@@ -49,7 +49,27 @@ export function OpcionesDetalle({
   const categoriasUnicasFiltradas = useMemo(() => {
     if (!categoriasData.length) return [];
 
-    const filtradas = categoriasData.filter(c => c.altura === config.altura);
+    let filtradas = [];
+    
+    if (config.altura === 0) {
+      // Módulos Altos: Son los que tienen altura 1 en BD pero su nombre contiene ALTOS o COLUMNAS
+      filtradas = categoriasData.filter(c => 
+        c.altura === 1 && (
+          c.nombre_categoria.toUpperCase().includes('ALTOS') || 
+          c.nombre_categoria.toUpperCase().includes('COLUMNAS')
+        )
+      );
+    } else if (config.altura === 1) {
+      // Módulos 70: Son altura 1 en BD pero EXCLUIMOS los altos y columnas
+      filtradas = categoriasData.filter(c => 
+        c.altura === 1 && 
+        !c.nombre_categoria.toUpperCase().includes('ALTOS') && 
+        !c.nombre_categoria.toUpperCase().includes('COLUMNAS')
+      );
+    } else if (config.altura === 2) {
+      // Módulos 80: Filtro directo por altura 2
+      filtradas = categoriasData.filter(c => c.altura === 2);
+    }
 
     return Array.from(
       new Map(
@@ -113,7 +133,10 @@ export function OpcionesDetalle({
         <label className="block text-xs font-semibold text-gray-700 mb-2 uppercase">Subcategoría</label>
         <select
           value={config.subcategoria}
-          onChange={(e) => handleChange('subcategoria', e.target.value)}
+          onChange={(e) => {
+            handleChange('subcategoria', e.target.value);
+            handleChange('medida', ''); // IMPORTANTE: Resetear medida al cambiar subcat
+          }}
           className="w-full px-3 py-2 text-sm border border-gray-300 rounded-lg bg-white cursor-pointer"
           disabled={isLoading || !config.categoria}
         >

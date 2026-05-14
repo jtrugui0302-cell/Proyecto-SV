@@ -30,7 +30,7 @@ class MedidaResponse(BaseModel):
     id: int
     codigos_categoria: List[str]
     cod_subcategoria: str
-    medidas_disponibles: str
+    medidas_disponibles: List[str]
 
     model_config = ConfigDict(from_attributes=True)
 

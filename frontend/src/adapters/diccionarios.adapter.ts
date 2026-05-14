@@ -79,10 +79,11 @@ export const medidasAdapter = (data: any) => {
   if (!Array.isArray(data)) return [];
 
   return data.map((item) => {
-    // Parser de texto postgres array o json a array de react
+    // Parser robusto: si ya es un array (Postgres nativo) se usa, si es string (formato viejo) se sanea.
     let medidasArray = [];
-    if (typeof item.medidas_disponibles === 'string') {
-      // Postgres suele devolver {"30","40"}
+    if (Array.isArray(item.medidas_disponibles)) {
+      medidasArray = item.medidas_disponibles;
+    } else if (typeof item.medidas_disponibles === 'string') {
       let cleaned = item.medidas_disponibles.replace(/[{}]/g, '');
       medidasArray = cleaned.split(',').map((m: string) => m.replace(/"/g, '').trim()).filter(Boolean);
     }

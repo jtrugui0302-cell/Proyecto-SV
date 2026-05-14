@@ -81,3 +81,11 @@ def get_manos_disponibles(db: RealDictConnection, prefix: str) -> List[str]:
         return [str(r['mano']) for r in rows if r['mano'] is not None]
     finally:
         cursor.close()
+
+# def get_all_costados(db: RealDictConnection) -> List[Dict[str, Any]]:
+#     cursor = db.cursor()
+#     try:
+#         cursor.execute("SELECT id, tipo, precio_extra, descripcion FROM costados ORDER BY id")
+#         return cursor.fetchall()
+#     finally:
+#         cursor.close()

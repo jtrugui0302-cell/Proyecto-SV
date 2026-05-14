@@ -2,11 +2,11 @@ import { useMemo } from 'react';
 import { RadioButton } from '../../../shared/components/RadioButton';
 import type { ConfiguracionProducto } from '../types/configuradorProductos';
 import { useDiccionarios } from '../hooks/useDiccionarios';
-import { 
-  traduccionAcabado, 
-  traduccionTirador, 
-  traduccionAltura, 
-  traduccionMano 
+import {
+  traduccionAcabado,
+  traduccionTirador,
+  traduccionAltura,
+  traduccionMano
 } from '../traducciones';
 
 interface OpcionesDetalleProps {
@@ -43,27 +43,27 @@ export function OpcionesDetalle({
 }: OpcionesDetalleProps) {
 
 
-  const { categoriasData, medidasData, isLoading, isError } = useDiccionarios();
+  const { categoriasData, medidasData, costados, isLoading, isError } = useDiccionarios();
 
   // Filtrar categorías basándose en la altura (seguro desde la BD)
   const categoriasUnicasFiltradas = useMemo(() => {
     if (!categoriasData.length) return [];
 
     let filtradas = [];
-    
+
     if (config.altura === 0) {
       // Módulos Altos: Son los que tienen altura 1 en BD pero su nombre contiene ALTOS o COLUMNAS
-      filtradas = categoriasData.filter(c => 
+      filtradas = categoriasData.filter(c =>
         c.altura === 1 && (
-          c.nombre_categoria.toUpperCase().includes('ALTOS') || 
+          c.nombre_categoria.toUpperCase().includes('ALTOS') ||
           c.nombre_categoria.toUpperCase().includes('COLUMNAS')
         )
       );
     } else if (config.altura === 1) {
       // Módulos 70: Son altura 1 en BD pero EXCLUIMOS los altos y columnas
-      filtradas = categoriasData.filter(c => 
-        c.altura === 1 && 
-        !c.nombre_categoria.toUpperCase().includes('ALTOS') && 
+      filtradas = categoriasData.filter(c =>
+        c.altura === 1 &&
+        !c.nombre_categoria.toUpperCase().includes('ALTOS') &&
         !c.nombre_categoria.toUpperCase().includes('COLUMNAS')
       );
     } else if (config.altura === 2) {
@@ -81,9 +81,9 @@ export function OpcionesDetalle({
   // Filtrar subcategorías basándose en la categoría seleccionada (Regla 5.1: Calculate Derived State)
   const subcategoriasFiltradas = useMemo(() => {
     if (!config.categoria || !categoriasData.length) return [];
-    
+
     const subcats = categoriasData.filter(c => c.cod_categoria === config.categoria);
-    
+
     // Eliminamos duplicados por cod_subcategoria
     return Array.from(
       new Map(
@@ -96,8 +96,8 @@ export function OpcionesDetalle({
   const medidasDisponibles = useMemo(() => {
     if (!config.categoria || !config.subcategoria || !medidasData.length) return [];
 
-    const medidaRow = medidasData.find(m => 
-      m.cod_subcategoria === config.subcategoria && 
+    const medidaRow = medidasData.find(m =>
+      m.cod_subcategoria === config.subcategoria &&
       m.codigos_categoria.includes(config.categoria)
     );
 
@@ -196,6 +196,39 @@ export function OpcionesDetalle({
         </div>
       </div>
 
+      {/* Costados de Remate */}
+      <div className="bg-white p-5 rounded-xl shadow-sm border border-gray-200">
+        <label className="block text-xs font-semibold text-gray-700 mb-2 uppercase">Costados de Remate</label>
+
+        <div className="mb-4">
+          <label className="block text-[10px] text-gray-500 mb-1 uppercase">Tipo</label>
+          <select
+            value={config.costadoTipo}
+            onChange={(e) => handleChange('costadoTipo', e.target.value)}
+            className="w-full px-3 py-2 text-sm border border-gray-300 rounded-lg bg-white cursor-pointer mb-3"
+          >
+            {costados.map(c => (
+              <option key={c.codigo} value={c.codigo}>{c.nombre} (+{c.precioExtra}€)</option>
+            ))}
+          </select>
+        </div>
+
+        <div>
+          <label className="block text-[10px] text-gray-500 mb-1 uppercase">Cantidad</label>
+          <div className="flex gap-2">
+            {[0, 1, 2].map((num) => (
+              <RadioButton
+                key={num}
+                label={num.toString()}
+                value={num}
+                selectedValue={config.costadoCantidad}
+                onChange={(val) => handleChange('costadoCantidad', val)}
+              />
+            ))}
+          </div>
+        </div>
+      </div>
+
       {/* Resumen de Configuración */}
       <div className="bg-slate-50 p-4 rounded-xl shadow-inner border border-gray-200 mt-2">
         <h3 className="text-xs font-bold text-[#00aec7] uppercase tracking-wider mb-3">Resumen de Selección</h3>
@@ -208,7 +241,8 @@ export function OpcionesDetalle({
           <li><span className="font-semibold text-gray-800">Acabado:</span> {traduccionAcabado(config.acabado)}</li>
           <li><span className="font-semibold text-gray-800">Tirador:</span> {traduccionTirador(config.tirador)}</li>
           <li><span className="font-semibold text-gray-800">Altura:</span> {traduccionAltura(config.altura)}</li>
-          <li className="col-span-2"><span className="font-semibold text-gray-800">Mano:</span> {traduccionMano(config.direccionPuerta)}</li>
+          <li><span className="font-semibold text-gray-800">Mano:</span> {traduccionMano(config.direccionPuerta)}</li>
+          <li><span className="font-semibold text-gray-800">Costados:</span> {config.costadoCantidad}x {config.costadoTipo}</li>
         </ul>
       </div>
 
@@ -232,9 +266,8 @@ export function OpcionesDetalle({
       <button
         onClick={onAgregar}
         disabled={isLoadingArticulo}
-        className={`w-full text-white text-lg font-bold py-3 rounded-xl shadow-lg transition-all transform hover:shadow-xl ${
-          isLoadingArticulo ? 'bg-gray-400 cursor-not-allowed' : 'bg-[#eb5c00] hover:bg-[#c94e00]'
-        }`}
+        className={`w-full text-white text-lg font-bold py-3 rounded-xl shadow-lg transition-all transform hover:shadow-xl ${isLoadingArticulo ? 'bg-gray-400 cursor-not-allowed' : 'bg-[#eb5c00] hover:bg-[#c94e00]'
+          }`}
       >
         {isLoadingArticulo ? 'Buscando Precio...' : 'Añadir al Carrito'}
       </button>

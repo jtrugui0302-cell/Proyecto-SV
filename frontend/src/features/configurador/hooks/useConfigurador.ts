@@ -13,6 +13,8 @@ const CONFIGURACION_INICIAL: ConfiguracionProducto = {
   subcategoria: '',
   medida: '',
   direccionPuerta: -1,
+  costadoTipo: 'ESTANDAR',
+  costadoCantidad: 0,
 };
 
 interface UseConfiguradoResult {

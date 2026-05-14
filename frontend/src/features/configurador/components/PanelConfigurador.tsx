@@ -38,7 +38,7 @@ export function PanelConfigurador() {
   // HOOKS DE ESTADO Y LÓGICA
   const { config, handleChange } = useConfigurador();
   const { items, totalPedido, agregarItem, eliminarItem, actualizarCantidad } = useCarrito();
-  const { categoriasData, medidasData } = useDiccionarios();
+  const { categoriasData, medidasData, costados } = useDiccionarios();
 
   
   // Cálculo dinámico del código del producto (15 dígitos)
@@ -160,6 +160,11 @@ export function PanelConfigurador() {
     const id = codigoGenerado; 
     const titulo = articulo?.descripcion || `Mueble ${config.subcategoria}`;
 
+    // Obtener precio de costados si aplica
+    const costadoSeleccionado = costados.find(c => c.codigo === config.costadoTipo);
+    const precioExtraCostados = (costadoSeleccionado?.precioExtra || 0) * config.costadoCantidad;
+    const precioFinalUnitario = PRECIO_UNITARIO + precioExtraCostados;
+
     const detalles = [
       `Código ${codigoGenerado}`,
       `Categoría ${config.categoria}`,
@@ -169,15 +174,18 @@ export function PanelConfigurador() {
       traduccionTirador(config.tirador),
       traduccionAltura(config.altura),
       traduccionMano(config.direccionPuerta),
-    ].join(', ');
+      config.costadoCantidad > 0 ? `${config.costadoCantidad}x Costado ${costadoSeleccionado?.nombre || config.costadoTipo}` : null
+    ].filter(Boolean).join(', ');
 
     const nuevoItem: ItemCarrito = {
       id,
       titulo,
       detalles,
       cantidad,
-      precioUnitario: PRECIO_UNITARIO,
-      precioTotal: cantidad * PRECIO_UNITARIO,
+      precioUnitario: precioFinalUnitario,
+      precioTotal: cantidad * precioFinalUnitario,
+      costadoTipo: config.costadoTipo,
+      costadoCantidad: config.costadoCantidad,
     };
 
     agregarItem(nuevoItem);
@@ -192,7 +200,7 @@ export function PanelConfigurador() {
         handleChange={handleChange} 
       />
 
-      <main className="w-full px-4 md:px-8 xl:px-12 grid grid-cols-12 gap-8 py-6 flex-1 items-start">
+      <main className="w-full px-4 md:px-8 xl:px-12 grid grid-cols-12 gap-8 py-6 flex-1 items-stretch">
         <OpcionesDetalle 
           config={config}
           cantidad={cantidad}

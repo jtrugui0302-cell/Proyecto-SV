@@ -11,6 +11,8 @@ describe('Generador de Códigos SV', () => {
     subcategoria: 'B',
     medida: '60',
     direccionPuerta: 1, // Izquierda -> 1
+    costadoTipo: 'ESTANDAR',
+    costadoCantidad: 0,
   };
 
   it('debe generar el código correctamente cuando todos los campos son válidos', () => {

@@ -35,7 +35,9 @@ describe('useDiccionarios', () => {
     mockFetch
       .mockResolvedValueOnce({ ok: true, json: async () => mockModulos })
       .mockResolvedValueOnce({ ok: true, json: async () => mockModelos })
-      .mockResolvedValueOnce({ ok: true, json: async () => mockCategorias });
+      .mockResolvedValueOnce({ ok: true, json: async () => mockCategorias })
+      .mockResolvedValueOnce({ ok: true, json: async () => [] }) // Medidas
+      .mockResolvedValueOnce({ ok: true, json: async () => [] }); // Costados
 
     const { result } = renderHook(() => useDiccionarios(), { wrapper });
 

@@ -77,7 +77,7 @@ describe('useCarrito', () => {
   });
 
   test('no debe reducir la cantidad por debajo de 1', () => {
-    const { result } = renderHook(() => useCarrito());
+    const { result } = renderHook(() => useCarrito(), { wrapper: CarritoProvider });
     
     act(() => {
       result.current.agregarItem(mockItem);

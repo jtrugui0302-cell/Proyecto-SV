@@ -17,9 +17,9 @@ export function VisorProducto({ cantidad, precioBase, imageUrl }: VisorProductoP
       {/* Contenedor del Visualizador de Imagen */}
       <div className="w-full max-w-[500px] aspect-square mx-auto border-2 border-dashed border-gray-200 bg-white rounded-2xl flex items-center justify-center overflow-hidden shadow-sm transition-all duration-500 hover:shadow-md group">
         {imageUrl ? (
-          <img 
-            src={imageUrl} 
-            alt="Vista previa del producto" 
+          <img
+            src={imageUrl}
+            alt="Vista previa del producto"
             className="w-full h-full object-contain p-4 animate-scale-in"
             onError={(e) => {
               (e.target as HTMLImageElement).src = 'https://via.placeholder.com/500?text=Imagen+no+disponible';
@@ -42,7 +42,7 @@ export function VisorProducto({ cantidad, precioBase, imageUrl }: VisorProductoP
       {/* Desglose de Precio */}
       <div className="w-full max-w-[320px] mx-auto mt-8 bg-white border-2 border-[#00aec7]/20 rounded-2xl p-6 text-center shadow-lg relative overflow-hidden group">
         <div className="absolute top-0 left-0 w-full h-1 bg-[#00aec7] transform -translate-x-full group-hover:translate-x-0 transition-transform duration-500"></div>
-        
+
         <div className="space-y-1 mb-4">
           <p className="text-xs text-gray-400 uppercase tracking-widest font-bold">Resumen Económico</p>
           <div className="h-px w-8 bg-gray-200 mx-auto"></div>
@@ -51,7 +51,7 @@ export function VisorProducto({ cantidad, precioBase, imageUrl }: VisorProductoP
         <p className="text-sm text-gray-500 mb-2">
           Precio Unitario: <span className="font-bold text-gray-800">{new Intl.NumberFormat('es-ES', { style: 'currency', currency: 'EUR' }).format(precioBase)}</span>
         </p>
-        
+
         <div className="bg-slate-50 rounded-xl py-3 px-4 border border-slate-100">
           <p className="text-xs text-gray-400 mb-1">TOTAL CONFIGURADO</p>
           <p className="text-3xl font-black text-[#00aec7] tracking-tight">

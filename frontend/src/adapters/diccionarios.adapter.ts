@@ -1,4 +1,5 @@
 import type { Modulo, ModeloMaterial, ArticuloCategorizacion } from '../features/configurador/hooks/useDiccionarios';
+import type { CostadoOpcion } from '../features/configurador/types/configuradorProductos';
 
 /**
  * Función de utilidad temporal para sanear las URLs de las imágenes.
@@ -95,4 +96,28 @@ export const medidasAdapter = (data: any) => {
       medidas_disponibles: medidasArray,
     };
   });
+};
+
+/**
+ * Opciones por defecto para Costados de Remate (Fallback seguro)
+ */
+export const COSTADOS_DEFAULT: CostadoOpcion[] = [
+  { codigo: 'ESTANDAR', nombre: 'Costado Estándar', precioExtra: 45.00 },
+  { codigo: 'PREMIUM', nombre: 'Costado Premium (Grosor Especial)', precioExtra: 75.00 },
+];
+
+/**
+ * Adaptador para Costados de Remate.
+ * Si los datos vienen vacíos o inválidos, retorna las opciones por defecto.
+ */
+export const costadosAdapter = (data: any): CostadoOpcion[] => {
+  if (!Array.isArray(data) || data.length === 0) {
+    return COSTADOS_DEFAULT;
+  }
+
+  return data.map((item) => ({
+    codigo: String(item.codigo || ''),
+    nombre: String(item.nombre || 'Opción sin nombre'),
+    precioExtra: Number(item.precioExtra) || 0,
+  }));
 };

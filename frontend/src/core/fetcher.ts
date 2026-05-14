@@ -1,4 +1,15 @@
-export const API_BASE_URL = import.meta.env.VITE_API_URL;
+// Fallback seguro para entornos de test (Jest) donde import.meta.env no está disponible
+const getApiUrl = () => {
+  try {
+    // Usamos dynamic function para ocultar import.meta del compilador TS en tests
+    const metaEnv = new Function('return import.meta.env')();
+    return metaEnv.VITE_API_URL;
+  } catch {
+    return 'http://localhost:8000/api/v1/catalogo';
+  }
+};
+
+export const API_BASE_URL = getApiUrl();
 
 if (!API_BASE_URL) {
   console.warn("⚠️ VITE_API_URL no está definida en el entorno (.env)");

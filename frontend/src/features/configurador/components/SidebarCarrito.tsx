@@ -18,7 +18,7 @@ export function SidebarCarrito({
   onActualizarCantidad,
 }: SidebarCarritoProps) {
   return (
-    <aside className="col-span-12 lg:col-span-4 xl:col-span-5 h-[880px] flex flex-col bg-slate-50 rounded-xl shadow-sm border border-gray-200 p-6 sticky top-6">
+    <aside className="col-span-12 lg:col-span-4 xl:col-span-5 flex flex-col bg-slate-50 rounded-xl shadow-sm border border-gray-200 p-6">
       <h2 className="text-center font-bold text-gray-800 mb-4 text-lg uppercase tracking-wide">
         Resumen del Pedido
       </h2>

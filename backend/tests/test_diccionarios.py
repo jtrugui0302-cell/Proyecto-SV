@@ -9,8 +9,8 @@ def test_read_main():
     assert response.json() == {"message": "API del Configurador SV funcionando correctamente"}
 
 def test_get_modulos():
-    # Actualizado: La ruta cambió de /api/diccionarios a /api/catalogo
-    response = client.get("/api/catalogo/modulos")
+    # Actualizado: La ruta cambió a /api/v1/catalogo
+    response = client.get("/api/v1/catalogo/modulos")
     assert response.status_code == 200
     data = response.json()
     assert isinstance(data, list)
@@ -20,7 +20,7 @@ def test_get_modulos():
         assert "descripcion" in data[0]
 
 def test_get_modelos():
-    response = client.get("/api/catalogo/modelos")
+    response = client.get("/api/v1/catalogo/modelos")
     assert response.status_code == 200
     data = response.json()
     assert isinstance(data, list)
@@ -30,7 +30,7 @@ def test_get_modelos():
         assert "modelo" in data[0]
 
 def test_get_categorias():
-    response = client.get("/api/catalogo/categorias")
+    response = client.get("/api/v1/catalogo/categorias")
     assert response.status_code == 200
     data = response.json()
     assert isinstance(data, list)

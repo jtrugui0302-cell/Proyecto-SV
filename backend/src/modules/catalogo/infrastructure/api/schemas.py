@@ -41,3 +41,11 @@ class ArticuloResponse(BaseModel):
 
     model_config = ConfigDict(from_attributes=True)
 
+# class CostadoResponse(BaseModel):
+#     id: int
+#     tipo: str
+#     precio_extra: float
+#     descripcion: str
+# 
+#     model_config = ConfigDict(from_attributes=True)
+

@@ -67,3 +67,10 @@ def get_medidas(db: RealDictConnection = Depends(get_db)):
     Retorna las medidas configuradas agrupadas por categoría y subcategoría.
     """
     return catalogo_repo.get_all_medidas(db)
+
+# @router.get("/costados", response_model=List[CostadoResponse])
+# def get_costados(db: RealDictConnection = Depends(get_db)):
+#     """
+#     Retorna las opciones de costados de remate disponibles.
+#     """
+#     return catalogo_repo.get_all_costados(db)

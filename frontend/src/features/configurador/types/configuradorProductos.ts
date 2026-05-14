@@ -11,12 +11,17 @@
  * Define la estructura de datos para un producto configurable en el Proyecto SV.
  * Cada propiedad corresponde a una parte del código de 15 dígitos.
  */
+export interface CostadoOpcion {
+  codigo: string;
+  nombre: string;
+  precioExtra: number;
+}
+
 export interface ConfiguracionProducto {
   // Dígitos 3-5: Modelo de puerta (3 caracteres, ej: "001")
   modeloPuerta: string;
   
   // Dígito 6: Código de módulo (alfanumérico, 1 carácter)
-  // Ej: "A", "B", "1", etc.
   codigoModulo: string;
   
   // Dígito 7: Acabado (0 = Base, 1 = Premium)
@@ -32,15 +37,17 @@ export interface ConfiguracionProducto {
   categoria: string;
   
   // Dígito 12: Subcategoría (alfanumérico, 1 carácter)
-  // Ej: "A", "X", "5", etc.
   subcategoria: string;
   
   // Dígitos 13-14: Medida (2 caracteres, vienen pre-asignados de la DB)
-  // Ej: "80", "12", etc.
   medida: string;
   
   // Dígito 15: Dirección puerta (0 = Sin dirección, 1 = Izquierda, 2 = Derecha)
   direccionPuerta: -1 | 0 | 1 | 2;
+
+  // Opciones adicionales (no afectan al código de 15 dígitos pero sí al precio/carrito)
+  costadoTipo: string;     // Código de la opción de costado
+  costadoCantidad: number; // 0, 1 o 2
 }
 
 /**
@@ -176,4 +183,6 @@ export const ejemploProducto: ConfiguracionProducto = {
   subcategoria: "X",
   medida: "80",
   direccionPuerta: 1,  // Izquierda
+  costadoTipo: 'ESTANDAR',
+  costadoCantidad: 0,
 };

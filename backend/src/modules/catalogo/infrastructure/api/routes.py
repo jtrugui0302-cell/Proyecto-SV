@@ -10,7 +10,8 @@ from backend.src.modules.catalogo.infrastructure.api.schemas import (
     ModeloMaterialResponse,
     ArticuloCategorizacionResponse,
     MedidaResponse,
-    ArticuloResponse
+    ArticuloResponse,
+    MedidaVariosResponse
 )
 
 router = APIRouter(
@@ -68,9 +69,12 @@ def get_medidas(db: RealDictConnection = Depends(get_db)):
     """
     return catalogo_repo.get_all_medidas(db)
 
-# @router.get("/costados", response_model=List[CostadoResponse])
-# def get_costados(db: RealDictConnection = Depends(get_db)):
-#     """
-#     Retorna las opciones de costados de remate disponibles.
-#     """
-#     return catalogo_repo.get_all_costados(db)
+@router.get("/medidas-varios/{grupo_modelo}", response_model=List[MedidaVariosResponse])
+def get_medidas_varios(grupo_modelo: str, db: RealDictConnection = Depends(get_db)):
+    """
+    Retorna las combinaciones distintas de ancho y alto para regletas y costados (Varios)
+    del modelo especificado.
+    """
+    if len(grupo_modelo) != 4:
+        raise HTTPException(status_code=400, detail="El grupo_modelo debe tener exactamente 4 caracteres")
+    return catalogo_repo.get_medidas_varios(db, grupo_modelo)

@@ -1,0 +1,662 @@
+[
+  {
+    "id": 21,
+    "codigos_categoria": [
+      "01"
+    ],
+    "cod_subcategoria": "A",
+    "medidas_disponibles": [
+      "45",
+      "50",
+      "60"
+    ]
+  },
+  {
+    "id": 22,
+    "codigos_categoria": [
+      "01"
+    ],
+    "cod_subcategoria": "B",
+    "medidas_disponibles": [
+      "60",
+      "70",
+      "80",
+      "90",
+      "100"
+    ]
+  },
+  {
+    "id": 23,
+    "codigos_categoria": [
+      "01"
+    ],
+    "cod_subcategoria": "C",
+    "medidas_disponibles": [
+      "60",
+      "70",
+      "80",
+      "90",
+      "100"
+    ]
+  },
+  {
+    "id": 24,
+    "codigos_categoria": [
+      "02"
+    ],
+    "cod_subcategoria": "A",
+    "medidas_disponibles": [
+      "30",
+      "35",
+      "40",
+      "45",
+      "50",
+      "60"
+    ]
+  },
+  {
+    "id": 25,
+    "codigos_categoria": [
+      "02"
+    ],
+    "cod_subcategoria": "B",
+    "medidas_disponibles": [
+      "60",
+      "70",
+      "80",
+      "90",
+      "100"
+    ]
+  },
+  {
+    "id": 26,
+    "codigos_categoria": [
+      "02"
+    ],
+    "cod_subcategoria": "C",
+    "medidas_disponibles": [
+      "35",
+      "40",
+      "45",
+      "50",
+      "60",
+      "70",
+      "80",
+      "90",
+      "100"
+    ]
+  },
+  {
+    "id": 27,
+    "codigos_categoria": [
+      "02"
+    ],
+    "cod_subcategoria": "D",
+    "medidas_disponibles": [
+      "35",
+      "40",
+      "45",
+      "50",
+      "60",
+      "70",
+      "80",
+      "90",
+      "100"
+    ]
+  },
+  {
+    "id": 28,
+    "codigos_categoria": [
+      "02"
+    ],
+    "cod_subcategoria": "E",
+    "medidas_disponibles": [
+      "35",
+      "40",
+      "45",
+      "50",
+      "60",
+      "70",
+      "80",
+      "90",
+      "100"
+    ]
+  },
+  {
+    "id": 29,
+    "codigos_categoria": [
+      "03"
+    ],
+    "cod_subcategoria": "A",
+    "medidas_disponibles": [
+      "15",
+      "20"
+    ]
+  },
+  {
+    "id": 31,
+    "codigos_categoria": [
+      "04"
+    ],
+    "cod_subcategoria": "A",
+    "medidas_disponibles": [
+      "80x30"
+    ]
+  },
+  {
+    "id": 32,
+    "codigos_categoria": [
+      "05"
+    ],
+    "cod_subcategoria": "A",
+    "medidas_disponibles": [
+      "60"
+    ]
+  },
+  {
+    "id": 33,
+    "codigos_categoria": [
+      "06"
+    ],
+    "cod_subcategoria": "A",
+    "medidas_disponibles": [
+      "60",
+      "70",
+      "80",
+      "90",
+      "100"
+    ]
+  },
+  {
+    "id": 34,
+    "codigos_categoria": [
+      "06"
+    ],
+    "cod_subcategoria": "B",
+    "medidas_disponibles": [
+      "60",
+      "70",
+      "80",
+      "90",
+      "100"
+    ]
+  },
+  {
+    "id": 35,
+    "codigos_categoria": [
+      "07"
+    ],
+    "cod_subcategoria": "A",
+    "medidas_disponibles": [
+      "90",
+      "100",
+      "120"
+    ]
+  },
+  {
+    "id": 36,
+    "codigos_categoria": [
+      "07"
+    ],
+    "cod_subcategoria": "B",
+    "medidas_disponibles": [
+      "90",
+      "100",
+      "120"
+    ]
+  },
+  {
+    "id": 37,
+    "codigos_categoria": [
+      "08"
+    ],
+    "cod_subcategoria": "A",
+    "medidas_disponibles": [
+      "93x93",
+      "103x103"
+    ]
+  },
+  {
+    "id": 38,
+    "codigos_categoria": [
+      "09"
+    ],
+    "cod_subcategoria": "A",
+    "medidas_disponibles": [
+      "30",
+      "35",
+      "40",
+      "45",
+      "50",
+      "60"
+    ]
+  },
+  {
+    "id": 39,
+    "codigos_categoria": [
+      "09"
+    ],
+    "cod_subcategoria": "B",
+    "medidas_disponibles": [
+      "60",
+      "70",
+      "80",
+      "90",
+      "100"
+    ]
+  },
+  {
+    "id": 40,
+    "codigos_categoria": [
+      "09"
+    ],
+    "cod_subcategoria": "C",
+    "medidas_disponibles": [
+      "35",
+      "40",
+      "45",
+      "50",
+      "60",
+      "70",
+      "80",
+      "90",
+      "100"
+    ]
+  },
+  {
+    "id": 41,
+    "codigos_categoria": [
+      "09"
+    ],
+    "cod_subcategoria": "D",
+    "medidas_disponibles": [
+      "35",
+      "40",
+      "45",
+      "50",
+      "60",
+      "70",
+      "80",
+      "90",
+      "100"
+    ]
+  },
+  {
+    "id": 42,
+    "codigos_categoria": [
+      "09"
+    ],
+    "cod_subcategoria": "E",
+    "medidas_disponibles": [
+      "35",
+      "40",
+      "45",
+      "50",
+      "60",
+      "70",
+      "80",
+      "90",
+      "100"
+    ]
+  },
+  {
+    "id": 43,
+    "codigos_categoria": [
+      "09"
+    ],
+    "cod_subcategoria": "F",
+    "medidas_disponibles": [
+      "35",
+      "40",
+      "45",
+      "50",
+      "60",
+      "70",
+      "80",
+      "90",
+      "100"
+    ]
+  },
+  {
+    "id": 44,
+    "codigos_categoria": [
+      "10"
+    ],
+    "cod_subcategoria": "A",
+    "medidas_disponibles": [
+      "60",
+      "70",
+      "80",
+      "90",
+      "100"
+    ]
+  },
+  {
+    "id": 45,
+    "codigos_categoria": [
+      "10"
+    ],
+    "cod_subcategoria": "B",
+    "medidas_disponibles": [
+      "60",
+      "70",
+      "80",
+      "90",
+      "100"
+    ]
+  },
+  {
+    "id": 46,
+    "codigos_categoria": [
+      "11"
+    ],
+    "cod_subcategoria": "A",
+    "medidas_disponibles": [
+      "90",
+      "100",
+      "120"
+    ]
+  },
+  {
+    "id": 47,
+    "codigos_categoria": [
+      "11"
+    ],
+    "cod_subcategoria": "B",
+    "medidas_disponibles": [
+      "90",
+      "100",
+      "120"
+    ]
+  },
+  {
+    "id": 48,
+    "codigos_categoria": [
+      "12"
+    ],
+    "cod_subcategoria": "A",
+    "medidas_disponibles": [
+      "93x93",
+      "103x103"
+    ]
+  },
+  {
+    "id": 49,
+    "codigos_categoria": [
+      "13"
+    ],
+    "cod_subcategoria": "A",
+    "medidas_disponibles": [
+      "15",
+      "20"
+    ]
+  },
+  {
+    "id": 50,
+    "codigos_categoria": [
+      "13"
+    ],
+    "cod_subcategoria": "B",
+    "medidas_disponibles": [
+      "30",
+      "40"
+    ]
+  },
+  {
+    "id": 51,
+    "codigos_categoria": [
+      "14"
+    ],
+    "cod_subcategoria": "A",
+    "medidas_disponibles": [
+      "70x30"
+    ]
+  },
+  {
+    "id": 52,
+    "codigos_categoria": [
+      "15"
+    ],
+    "cod_subcategoria": "A",
+    "medidas_disponibles": [
+      "60"
+    ]
+  },
+  {
+    "id": 53,
+    "codigos_categoria": [
+      "16"
+    ],
+    "cod_subcategoria": "A",
+    "medidas_disponibles": [
+      "45",
+      "50",
+      "60"
+    ]
+  },
+  {
+    "id": 54,
+    "codigos_categoria": [
+      "16"
+    ],
+    "cod_subcategoria": "B",
+    "medidas_disponibles": [
+      "60",
+      "70",
+      "80",
+      "90",
+      "100"
+    ]
+  },
+  {
+    "id": 55,
+    "codigos_categoria": [
+      "16"
+    ],
+    "cod_subcategoria": "C",
+    "medidas_disponibles": [
+      "60",
+      "70",
+      "80",
+      "90",
+      "100"
+    ]
+  },
+  {
+    "id": 56,
+    "codigos_categoria": [
+      "17"
+    ],
+    "cod_subcategoria": "A",
+    "medidas_disponibles": [
+      "60x200",
+      "60x220"
+    ]
+  },
+  {
+    "id": 57,
+    "codigos_categoria": [
+      "17"
+    ],
+    "cod_subcategoria": "B",
+    "medidas_disponibles": [
+      "60x200",
+      "60x220"
+    ]
+  },
+  {
+    "id": 58,
+    "codigos_categoria": [
+      "18"
+    ],
+    "cod_subcategoria": "A",
+    "medidas_disponibles": [
+      "90x70",
+      "100x70",
+      "90x90",
+      "100x90"
+    ]
+  },
+  {
+    "id": 59,
+    "codigos_categoria": [
+      "18"
+    ],
+    "cod_subcategoria": "B",
+    "medidas_disponibles": [
+      "63x70",
+      "63x90"
+    ]
+  },
+  {
+    "id": 60,
+    "codigos_categoria": [
+      "18"
+    ],
+    "cod_subcategoria": "C",
+    "medidas_disponibles": [
+      "70x63",
+      "90x63"
+    ]
+  },
+  {
+    "id": 61,
+    "codigos_categoria": [
+      "20"
+    ],
+    "cod_subcategoria": "A",
+    "medidas_disponibles": [
+      "40x200",
+      "45x200",
+      "60x200",
+      "40x220",
+      "45x220",
+      "60x220"
+    ]
+  },
+  {
+    "id": 62,
+    "codigos_categoria": [
+      "21"
+    ],
+    "cod_subcategoria": "A",
+    "medidas_disponibles": [
+      "60x30",
+      "60x40",
+      "60x45",
+      "90x45",
+      "120x45",
+      "60x60",
+      "70x70",
+      "80x70",
+      "90x70",
+      "100x70"
+    ]
+  },
+  {
+    "id": 63,
+    "codigos_categoria": [
+      "21"
+    ],
+    "cod_subcategoria": "B",
+    "medidas_disponibles": [
+      "60x70",
+      "70x70",
+      "80x70",
+      "90x70",
+      "100x70",
+      "60x90",
+      "70x90",
+      "80x90",
+      "90x90",
+      "100x90"
+    ]
+  },
+  {
+    "id": 64,
+    "codigos_categoria": [
+      "22"
+    ],
+    "cod_subcategoria": "A",
+    "medidas_disponibles": [
+      "60x30",
+      "60x40",
+      "60x45",
+      "60x60",
+      "30x70",
+      "35x70",
+      "40x70",
+      "45x70",
+      "50x70",
+      "60x70",
+      "30x90",
+      "35x90",
+      "40x90",
+      "45x90",
+      "50x90",
+      "60x90"
+    ]
+  },
+  {
+    "id": 65,
+    "codigos_categoria": [
+      "22"
+    ],
+    "cod_subcategoria": "B",
+    "medidas_disponibles": [
+      "70x70",
+      "80x70",
+      "90x70",
+      "100x70",
+      "70x90",
+      "80x90",
+      "90x90",
+      "100x90"
+    ]
+  },
+  {
+    "id": 66,
+    "codigos_categoria": [
+      "23"
+    ],
+    "cod_subcategoria": "A",
+    "medidas_disponibles": [
+      "60x70",
+      "60x90"
+    ]
+  },
+  {
+    "id": 67,
+    "codigos_categoria": [
+      "23"
+    ],
+    "cod_subcategoria": "B",
+    "medidas_disponibles": [
+      "80x70",
+      "90x70",
+      "80x90",
+      "90x90"
+    ]
+  },
+  {
+    "id": 68,
+    "codigos_categoria": [
+      "24"
+    ],
+    "cod_subcategoria": "A",
+    "medidas_disponibles": [
+      "30x70",
+      "30x90"
+    ]
+  },
+  {
+    "id": 30,
+    "codigos_categoria": [
+      "03"
+    ],
+    "cod_subcategoria": "B",
+    "medidas_disponibles": [
+      "30"
+    ]
+  }
+]

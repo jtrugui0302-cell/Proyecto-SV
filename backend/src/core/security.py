@@ -53,10 +53,11 @@ def create_access_token(data: dict, expires_delta: Union[timedelta, None] = None
     encoded_jwt = jwt.encode(to_encode, SECRET_KEY, algorithm=ALGORITHM)
     return encoded_jwt
 
-async def get_current_user(token: str = Depends(oauth2_scheme)) -> str:
+async def get_current_user(token: str = Depends(oauth2_scheme)) -> dict:
     """
     Dependencia de seguridad que actúa como guardia de las rutas.
     Decodifica el token y verifica que sea válido y no haya expirado.
+    Devuelve el payload completo (dict) para poder validar el rol u otros claims.
     """
     credentials_exception = HTTPException(
         status_code=status.HTTP_401_UNAUTHORIZED,
@@ -73,4 +74,15 @@ async def get_current_user(token: str = Depends(oauth2_scheme)) -> str:
         # Si la firma es incorrecta o expiró, lanzamos error 401
         raise credentials_exception
         
-    return username
+    return payload
+
+async def get_current_admin_user(current_user: dict = Depends(get_current_user)) -> dict:
+    """
+    Dependencia para validar que el usuario actual tiene el rol de ADMIN.
+    """
+    if current_user.get("rol") != "ADMIN":
+        raise HTTPException(
+            status_code=status.HTTP_403_FORBIDDEN,
+            detail="No tienes permisos suficientes para realizar esta acción (Se requiere rol ADMIN)"
+        )
+    return current_user

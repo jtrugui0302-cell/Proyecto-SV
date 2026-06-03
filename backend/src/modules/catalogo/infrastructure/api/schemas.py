@@ -1,5 +1,5 @@
 from pydantic import BaseModel, ConfigDict
-from typing import List
+from typing import List, Optional
 
 class ModuloResponse(BaseModel):
     id: int
@@ -16,21 +16,20 @@ class ModeloMaterialResponse(BaseModel):
     model_config = ConfigDict(from_attributes=True)
 
 class ArticuloCategorizacionResponse(BaseModel):
-    id: int
-    nombre_categoria: str
     cod_categoria: str
-    nombre_subcategoria: str
-    cod_subcategoria: str
-    url: str
+    cod_subcategoria: Optional[str] = None
+    nombre_categoria: str
+    nombre_subcategoria: Optional[str] = None
     altura: int
+    url_imagen: str
 
     model_config = ConfigDict(from_attributes=True)
 
 class MedidaResponse(BaseModel):
-    id: int
-    codigos_categoria: List[str]
+    cod_categoria: str
     cod_subcategoria: str
-    medidas_disponibles: List[str]
+    codigo_medida: str
+    valor_medida: str
 
     model_config = ConfigDict(from_attributes=True)
 
@@ -41,11 +40,9 @@ class ArticuloResponse(BaseModel):
 
     model_config = ConfigDict(from_attributes=True)
 
-# class CostadoResponse(BaseModel):
-#     id: int
-#     tipo: str
-#     precio_extra: float
-#     descripcion: str
-# 
-#     model_config = ConfigDict(from_attributes=True)
+class MedidaVariosResponse(BaseModel):
+    tipo: str
+    ancho: str
+    alto: str
 
+    model_config = ConfigDict(from_attributes=True)

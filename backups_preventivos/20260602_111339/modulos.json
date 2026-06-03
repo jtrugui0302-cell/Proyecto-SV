@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "codigo_modulo": "A",
+    "descripcion": "Blancos"
+  },
+  {
+    "id": 2,
+    "codigo_modulo": "B",
+    "descripcion": "Aluminio"
+  },
+  {
+    "id": 3,
+    "codigo_modulo": "C",
+    "descripcion": "Roble aurora"
+  },
+  {
+    "id": 4,
+    "codigo_modulo": "D",
+    "descripcion": "Antracita"
+  }
+]

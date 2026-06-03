@@ -1,5 +1,4 @@
 import type { Modulo, ModeloMaterial, ArticuloCategorizacion } from '../features/configurador/hooks/useDiccionarios';
-import type { CostadoOpcion } from '../features/configurador/types/configuradorProductos';
 
 /**
  * Función de utilidad temporal para sanear las URLs de las imágenes.
@@ -62,62 +61,25 @@ export const articulosCategorizacionAdapter = (data: any): ArticuloCategorizacio
   if (!Array.isArray(data)) return [];
 
   return data.map((item) => ({
-    id: Number(item.id) || 0,
     nombre_categoria: String(item.nombre_categoria || 'General'),
     cod_categoria: String(item.cod_categoria || ''),
     nombre_subcategoria: String(item.nombre_subcategoria || 'Varios'),
     cod_subcategoria: String(item.cod_subcategoria || ''),
-    url: sanitizeImageUrl(String(item.url || '')),
+    url_imagen: sanitizeImageUrl(String(item.url_imagen || '')),
     altura: Number(item.altura) || 0,
   }));
 };
 
 /**
  * Adaptador para Medidas.
- * Convierte el array postgresql y el texto en arrays reales para javascript.
  */
 export const medidasAdapter = (data: any) => {
   if (!Array.isArray(data)) return [];
 
-  return data.map((item) => {
-    // Parser robusto: si ya es un array (Postgres nativo) se usa, si es string (formato viejo) se sanea.
-    let medidasArray = [];
-    if (Array.isArray(item.medidas_disponibles)) {
-      medidasArray = item.medidas_disponibles;
-    } else if (typeof item.medidas_disponibles === 'string') {
-      let cleaned = item.medidas_disponibles.replace(/[{}]/g, '');
-      medidasArray = cleaned.split(',').map((m: string) => m.replace(/"/g, '').trim()).filter(Boolean);
-    }
-
-    return {
-      id: Number(item.id) || 0,
-      codigos_categoria: Array.isArray(item.codigos_categoria) ? item.codigos_categoria : [],
-      cod_subcategoria: String(item.cod_subcategoria || ''),
-      medidas_disponibles: medidasArray,
-    };
-  });
-};
-
-/**
- * Opciones por defecto para Costados de Remate (Fallback seguro)
- */
-export const COSTADOS_DEFAULT: CostadoOpcion[] = [
-  { codigo: 'ESTANDAR', nombre: 'Costado Estándar', precioExtra: 45.00 },
-  { codigo: 'PREMIUM', nombre: 'Costado Premium (Grosor Especial)', precioExtra: 75.00 },
-];
-
-/**
- * Adaptador para Costados de Remate.
- * Si los datos vienen vacíos o inválidos, retorna las opciones por defecto.
- */
-export const costadosAdapter = (data: any): CostadoOpcion[] => {
-  if (!Array.isArray(data) || data.length === 0) {
-    return COSTADOS_DEFAULT;
-  }
-
   return data.map((item) => ({
-    codigo: String(item.codigo || ''),
-    nombre: String(item.nombre || 'Opción sin nombre'),
-    precioExtra: Number(item.precioExtra) || 0,
+    cod_categoria: String(item.cod_categoria || ''),
+    cod_subcategoria: String(item.cod_subcategoria || ''),
+    codigo_medida: String(item.codigo_medida || ''),
+    valor_medida: String(item.valor_medida || ''),
   }));
 };

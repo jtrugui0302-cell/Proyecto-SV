@@ -20,25 +20,16 @@ def get_all_modelos(db: RealDictConnection) -> List[Dict[str, Any]]:
 def get_all_categorias(db: RealDictConnection) -> List[Dict[str, Any]]:
     cursor = db.cursor()
     try:
-        # En lugar de confiar en ac.altura, buscamos la altura real (digito 9) en la tabla articulos
-        # Esto asegura que el configurador genere codigos que REALMENTE existen.
         sql = """
         SELECT 
-            ac.id, 
-            ac.nombre_categoria, 
-            ac.cod_categoria, 
-            ac.nombre_subcategoria, 
-            ac.cod_subcategoria, 
-            ac.url, 
-            COALESCE(
-                (SELECT SUBSTRING(codigo, 9, 1)::int 
-                 FROM articulos 
-                 WHERE SUBSTRING(codigo, 10, 2) = ac.cod_categoria 
-                   AND SUBSTRING(codigo, 12, 1) = ac.cod_subcategoria 
-                 LIMIT 1), 
-                ac.altura
-            ) as altura
-        FROM articulos_categorizacion ac
+            cod_categoria, 
+            cod_subcategoria, 
+            nombre_categoria, 
+            nombre_subcategoria, 
+            altura, 
+            url_imagen 
+        FROM muebles_categorizacion
+        ORDER BY cod_categoria, cod_subcategoria
         """
         cursor.execute(sql)
         return cursor.fetchall()
@@ -49,7 +40,16 @@ def get_all_categorias(db: RealDictConnection) -> List[Dict[str, Any]]:
 def get_all_medidas(db: RealDictConnection) -> List[Dict[str, Any]]:
     cursor = db.cursor()
     try:
-        cursor.execute("SELECT id, codigos_categoria, cod_subcategoria, medidas_disponibles FROM medidas")
+        sql = """
+        SELECT 
+            cod_categoria, 
+            cod_subcategoria, 
+            codigo_medida, 
+            valor_medida 
+        FROM mapeo_medidas_mueble
+        ORDER BY cod_categoria, cod_subcategoria, codigo_medida
+        """
+        cursor.execute(sql)
         return cursor.fetchall()
     finally:
         cursor.close()
@@ -82,10 +82,25 @@ def get_manos_disponibles(db: RealDictConnection, prefix: str) -> List[str]:
     finally:
         cursor.close()
 
-# def get_all_costados(db: RealDictConnection) -> List[Dict[str, Any]]:
-#     cursor = db.cursor()
-#     try:
-#         cursor.execute("SELECT id, tipo, precio_extra, descripcion FROM costados ORDER BY id")
-#         return cursor.fetchall()
-#     finally:
-#         cursor.close()
+def get_medidas_varios(db: RealDictConnection, grupo_modelo: str) -> List[Dict[str, Any]]:
+    """
+    Obtiene las dimensiones distintas disponibles para regletas (R) y costados (C)
+    del modelo dado. Extrae el tipo, ancho y alto directamente del codigo.
+    """
+    cursor = db.cursor()
+    try:
+        sql = """
+        SELECT 
+            SUBSTRING(codigo, 7, 1) as tipo, 
+            SUBSTRING(codigo, 8, 4) as ancho, 
+            SUBSTRING(codigo, 12, 4) as alto 
+        FROM articulos 
+        WHERE codigo LIKE %s AND SUBSTRING(codigo, 7, 1) IN ('R', 'C') 
+        GROUP BY tipo, ancho, alto
+        ORDER BY tipo, ancho, alto
+        """
+        pattern = f"36{grupo_modelo}%"
+        cursor.execute(sql, (pattern,))
+        return cursor.fetchall()
+    finally:
+        cursor.close()

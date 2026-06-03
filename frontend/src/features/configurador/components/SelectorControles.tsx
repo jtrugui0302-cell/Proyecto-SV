@@ -100,7 +100,7 @@ export function SelectorControles({ config, handleChange }: SelectorControlesPro
         {/* Altura */}
         <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-200 flex-1 min-w-[150px] flex flex-col items-center justify-center text-center">
           <label className="text-[18px] font-bold text-[#00aec7] uppercase mb-2">
-            Altura
+            Tipo / Altura
           </label>
           <div className="flex gap-2 flex-wrap justify-center">
             <RadioButton
@@ -120,6 +120,13 @@ export function SelectorControles({ config, handleChange }: SelectorControlesPro
               value={2}
               selectedValue={config.altura}
               onChange={(value) => handleChange('altura', value)}
+            />
+            <RadioButton
+              label="Otros / Varios"
+              value={3}
+              selectedValue={config.altura}
+              onChange={(value) => handleChange('altura', value)}
+              disabled={!config.modeloPuerta || !config.codigoModulo}
             />
           </div>
         </div>

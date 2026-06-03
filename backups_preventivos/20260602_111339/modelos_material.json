@@ -1,0 +1,342 @@
+[
+  {
+    "id": "001",
+    "grupo_modelo": "3002",
+    "modelo": "GLS BLANCO"
+  },
+  {
+    "id": "002",
+    "grupo_modelo": "1002",
+    "modelo": "BLANCO FINLANDIA"
+  },
+  {
+    "id": "003",
+    "grupo_modelo": "5013",
+    "modelo": "ROBLE AURORA"
+  },
+  {
+    "id": "004",
+    "grupo_modelo": "5012",
+    "modelo": "ROBLE ANETO"
+  },
+  {
+    "id": "005",
+    "grupo_modelo": "1004",
+    "modelo": "CAFE LATTE PEM-058"
+  },
+  {
+    "id": "006",
+    "grupo_modelo": "4001",
+    "modelo": "1410 BLANCO LC"
+  },
+  {
+    "id": "007",
+    "grupo_modelo": "2004",
+    "modelo": "FENIX BLANCO ALASKA"
+  },
+  {
+    "id": "008",
+    "grupo_modelo": "1001",
+    "modelo": "AGUAMARINA PEM-051"
+  },
+  {
+    "id": "009",
+    "grupo_modelo": "5015",
+    "modelo": "ROBLE CASELLA BLANCO"
+  },
+  {
+    "id": "010",
+    "grupo_modelo": "5010",
+    "modelo": "REAL NORDIC 008"
+  },
+  {
+    "id": "011",
+    "grupo_modelo": "3008",
+    "modelo": "SLG 008 SEA"
+  },
+  {
+    "id": "012",
+    "grupo_modelo": "3009",
+    "modelo": "SLG 014 DOVE"
+  },
+  {
+    "id": "013",
+    "grupo_modelo": "3007",
+    "modelo": "SLG 003 (MAX 009 LATTE)"
+  },
+  {
+    "id": "014",
+    "grupo_modelo": "3004",
+    "modelo": "GLS HUESO"
+  },
+  {
+    "id": "015",
+    "grupo_modelo": "3001",
+    "modelo": "1819 PERLA"
+  },
+  {
+    "id": "016",
+    "grupo_modelo": "3010",
+    "modelo": "ALUMINIO GLS"
+  },
+  {
+    "id": "017",
+    "grupo_modelo": "3003",
+    "modelo": "GLS MARENGO"
+  },
+  {
+    "id": "018",
+    "grupo_modelo": "3006",
+    "modelo": "SLG-01 BLANCO BRILLO"
+  },
+  {
+    "id": "019",
+    "grupo_modelo": "4002",
+    "modelo": "ALPINE WHITE"
+  },
+  {
+    "id": "020",
+    "grupo_modelo": "4003",
+    "modelo": "BLP 805"
+  },
+  {
+    "id": "021",
+    "grupo_modelo": "5007",
+    "modelo": "MINERVA VENZA"
+  },
+  {
+    "id": "022",
+    "grupo_modelo": "5008",
+    "modelo": "NUTSE LAVITO"
+  },
+  {
+    "id": "023",
+    "grupo_modelo": "5018",
+    "modelo": "TRICH LAVITO"
+  },
+  {
+    "id": "024",
+    "grupo_modelo": "5019",
+    "modelo": "VESTA VENZA"
+  },
+  {
+    "id": "025",
+    "grupo_modelo": "5009",
+    "modelo": "REAL ONTARIO"
+  },
+  {
+    "id": "026",
+    "grupo_modelo": "5004",
+    "modelo": "JUNO VENZA"
+  },
+  {
+    "id": "027",
+    "grupo_modelo": "5003",
+    "modelo": "DINDER SAMARI"
+  },
+  {
+    "id": "028",
+    "grupo_modelo": "5005",
+    "modelo": "KAMET LAVITO"
+  },
+  {
+    "id": "029",
+    "grupo_modelo": "5006",
+    "modelo": "MEDIEVAL MEDIO"
+  },
+  {
+    "id": "030",
+    "grupo_modelo": "5002",
+    "modelo": "DIANA VENZA"
+  },
+  {
+    "id": "031",
+    "grupo_modelo": "5001",
+    "modelo": "BELES SAMARI"
+  },
+  {
+    "id": "032",
+    "grupo_modelo": "5011",
+    "modelo": "REAL TABACCO 009"
+  },
+  {
+    "id": "033",
+    "grupo_modelo": "5016",
+    "modelo": "ROBLE CASELLA NATURAL"
+  },
+  {
+    "id": "034",
+    "grupo_modelo": "5017",
+    "modelo": "ROBLE TOSTADO"
+  },
+  {
+    "id": "035",
+    "grupo_modelo": "5014",
+    "modelo": "ROBLE AVELLANA"
+  },
+  {
+    "id": "036",
+    "grupo_modelo": "7002",
+    "modelo": "UNIVERSO LATTE"
+  },
+  {
+    "id": "037",
+    "grupo_modelo": "7003",
+    "modelo": "UNIVERSO TAUPE"
+  },
+  {
+    "id": "038",
+    "grupo_modelo": "7004",
+    "modelo": "UNIVERSO GRIS NUBE"
+  },
+  {
+    "id": "039",
+    "grupo_modelo": "7007",
+    "modelo": "UNIVERSO BLEEN"
+  },
+  {
+    "id": "040",
+    "grupo_modelo": "7001",
+    "modelo": "UNIVERSO BLANCO"
+  },
+  {
+    "id": "041",
+    "grupo_modelo": "7005",
+    "modelo": "UNIVERSO MOUSE"
+  },
+  {
+    "id": "042",
+    "grupo_modelo": "2007",
+    "modelo": "FENIX GIALLO"
+  },
+  {
+    "id": "043",
+    "grupo_modelo": "2003",
+    "modelo": "FENIX BEIGE LUXOR"
+  },
+  {
+    "id": "044",
+    "grupo_modelo": "2009",
+    "modelo": "FENIX GRIGIO ZANTE"
+  },
+  {
+    "id": "045",
+    "grupo_modelo": "2006",
+    "modelo": "FENIX CASTTORO OTAWA"
+  },
+  {
+    "id": "046",
+    "grupo_modelo": "2011",
+    "modelo": "FENIX NEGRO INGO"
+  },
+  {
+    "id": "047",
+    "grupo_modelo": "2010",
+    "modelo": "FENIX BROMO"
+  },
+  {
+    "id": "048",
+    "grupo_modelo": "2012",
+    "modelo": "FENIX VERDE COMODORO"
+  },
+  {
+    "id": "049",
+    "grupo_modelo": "2008",
+    "modelo": "FENIX GRIGIO ANTRIM"
+  },
+  {
+    "id": "050",
+    "grupo_modelo": "2005",
+    "modelo": "FENIX BLU FES"
+  },
+  {
+    "id": "051",
+    "grupo_modelo": "2002",
+    "modelo": "FENIX BEIGE ARIZONA"
+  },
+  {
+    "id": "052",
+    "grupo_modelo": "2001",
+    "modelo": "FENIX AZURRO NACHOS"
+  },
+  {
+    "id": "053",
+    "grupo_modelo": "1012",
+    "modelo": "VERDE OLIVA"
+  },
+  {
+    "id": "054",
+    "grupo_modelo": "1005",
+    "modelo": "CAPUCHINO PEM-061"
+  },
+  {
+    "id": "055",
+    "grupo_modelo": "1008",
+    "modelo": "GRIS OSCURO"
+  },
+  {
+    "id": "056",
+    "grupo_modelo": "1006",
+    "modelo": "CENIZA PEM-056"
+  },
+  {
+    "id": "057",
+    "grupo_modelo": "1007",
+    "modelo": "COCO"
+  },
+  {
+    "id": "058",
+    "grupo_modelo": "1011",
+    "modelo": "VERDE LIQUEN"
+  },
+  {
+    "id": "059",
+    "grupo_modelo": "1003",
+    "modelo": "CACAO"
+  },
+  {
+    "id": "060",
+    "grupo_modelo": "1009",
+    "modelo": "NEGRO MADAGASCAR"
+  },
+  {
+    "id": "061",
+    "grupo_modelo": "1010",
+    "modelo": "SAHARA"
+  },
+  {
+    "id": "062",
+    "grupo_modelo": "6005",
+    "modelo": "MILAN"
+  },
+  {
+    "id": "063",
+    "grupo_modelo": "6005",
+    "modelo": "MONACO"
+  },
+  {
+    "id": "064",
+    "grupo_modelo": "6003",
+    "modelo": "BLANCO STONE"
+  },
+  {
+    "id": "065",
+    "grupo_modelo": "6004",
+    "modelo": "CARRARA"
+  },
+  {
+    "id": "066",
+    "grupo_modelo": "6007",
+    "modelo": "RIBEA"
+  },
+  {
+    "id": "067",
+    "grupo_modelo": "6001",
+    "modelo": "STATUARIO BIANCO 010"
+  },
+  {
+    "id": "068",
+    "grupo_modelo": "6002",
+    "modelo": "STATUARIO MARRONE 011"
+  }
+]

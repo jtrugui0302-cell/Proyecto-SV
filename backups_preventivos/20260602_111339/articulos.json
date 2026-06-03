@@ -1,0 +1,5912 @@
+[
+  {
+    "codigo": "38001A10201A051",
+    "descripcion": "BAJO FREGADERO BS 80x45 1P IZ F3091-GLS BL IZ PREMIUM",
+    "precio_venta": "71.80"
+  },
+  {
+    "codigo": "38001A00201A052",
+    "descripcion": "BAJO FREGADERO BS 80x45 1P DER F3091-GLS BL",
+    "precio_venta": "65.04"
+  },
+  {
+    "codigo": "38001A10201A052",
+    "descripcion": "BAJO FREGADERO BS 80x45 1P DER F3091-GLS BL PREMIUM",
+    "precio_venta": "71.80"
+  },
+  {
+    "codigo": "38001A01201A051",
+    "descripcion": "BAJO FREGADERO BS 80x45 1P IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "66.04"
+  },
+  {
+    "codigo": "38001A11201A051",
+    "descripcion": "BAJO FREGADERO BS 80x45 1P IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "72.80"
+  },
+  {
+    "codigo": "38001A01201A052",
+    "descripcion": "BAJO FREGADERO BS 80x45 1P DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "66.04"
+  },
+  {
+    "codigo": "38001A11201A052",
+    "descripcion": "BAJO FREGADERO BS 80x45 1P DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "72.80"
+  },
+  {
+    "codigo": "38001A00201A101",
+    "descripcion": "BAJO FREGADERO BS 80x50 1P IZ F3091-GLS BL",
+    "precio_venta": "69.92"
+  },
+  {
+    "codigo": "38001A10201A101",
+    "descripcion": "BAJO FREGADERO BS 80x50 1P IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "74.88"
+  },
+  {
+    "codigo": "38001A00201A102",
+    "descripcion": "BAJO FREGADERO BS 80x50 1P DER F3091-GLS BL",
+    "precio_venta": "69.92"
+  },
+  {
+    "codigo": "38001A10201A102",
+    "descripcion": "BAJO FREGADERO BS 80x50 1P DER F3091-GLS BL PREMIUM",
+    "precio_venta": "74.88"
+  },
+  {
+    "codigo": "38001A01201A101",
+    "descripcion": "BAJO FREGADERO BS 80x50 1P IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "70.92"
+  },
+  {
+    "codigo": "38001A11201A101",
+    "descripcion": "BAJO FREGADERO BS 80x50 1P IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "75.88"
+  },
+  {
+    "codigo": "38001A01201A102",
+    "descripcion": "BAJO FREGADERO BS 80x50 1P DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "70.92"
+  },
+  {
+    "codigo": "38001A11201A102",
+    "descripcion": "BAJO FREGADERO BS 80x50 1P DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "75.88"
+  },
+  {
+    "codigo": "38001A00201A151",
+    "descripcion": "BAJO FREGADERO BS 80x60 1P IZ F3091-GLS BL",
+    "precio_venta": "74.92"
+  },
+  {
+    "codigo": "38001A10201A151",
+    "descripcion": "BAJO FREGADERO BS 80x60 1P IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "79.88"
+  },
+  {
+    "codigo": "38001A00201A152",
+    "descripcion": "BAJO FREGADERO BS 80x60 1P DER F3091-GLS BL",
+    "precio_venta": "74.92"
+  },
+  {
+    "codigo": "38001A10201A152",
+    "descripcion": "BAJO FREGADERO BS 80x60 1P DER F3091-GLS BL PREMIUM",
+    "precio_venta": "79.88"
+  },
+  {
+    "codigo": "38001A01201A151",
+    "descripcion": "BAJO FREGADERO BS 80x60 1P IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "75.92"
+  },
+  {
+    "codigo": "38001A11201A151",
+    "descripcion": "BAJO FREGADERO BS 80x60 1P IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "80.88"
+  },
+  {
+    "codigo": "38001A01201A152",
+    "descripcion": "BAJO FREGADERO BS 80x60 1P DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "75.92"
+  },
+  {
+    "codigo": "38001A11201A152",
+    "descripcion": "BAJO FREGADERO BS 80x60 1P DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "80.88"
+  },
+  {
+    "codigo": "38001A00201B050",
+    "descripcion": "BAJO FREGADERO BS 80x60 2P F3091-GLS BL",
+    "precio_venta": "84.04"
+  },
+  {
+    "codigo": "38001A10201B050",
+    "descripcion": "BAJO FREGADERO BS 80x60 2P F3091-GLS BL PREMIUM",
+    "precio_venta": "88.99"
+  },
+  {
+    "codigo": "38001A01201B050",
+    "descripcion": "BAJO FREGADERO BS 80x60 2P F3091-GLS BL C/TIRADOR",
+    "precio_venta": "85.04"
+  },
+  {
+    "codigo": "38001A11201B050",
+    "descripcion": "BAJO FREGADERO BS 80x60 2P F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "89.99"
+  },
+  {
+    "codigo": "38001A00201B100",
+    "descripcion": "BAJO FREGADERO BS 80x70 2P F3091-GLS BL",
+    "precio_venta": "89.63"
+  },
+  {
+    "codigo": "38001A10201B100",
+    "descripcion": "BAJO FREGADERO BS 80x70 2P F3091-GLS BL PREMIUM",
+    "precio_venta": "94.58"
+  },
+  {
+    "codigo": "38001A01201B100",
+    "descripcion": "BAJO FREGADERO BS 80x70 2P F3091-GLS BL C/TIRADOR",
+    "precio_venta": "90.63"
+  },
+  {
+    "codigo": "38001A11201B100",
+    "descripcion": "BAJO FREGADERO BS 80x70 2P F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "95.58"
+  },
+  {
+    "codigo": "38001A00201B150",
+    "descripcion": "BAJO FREGADERO BS 80x80 2P F3091-GLS BL",
+    "precio_venta": "95.05"
+  },
+  {
+    "codigo": "38001A10201B150",
+    "descripcion": "BAJO FREGADERO BS 80x80 2P F3091-GLS BL PREMIUM",
+    "precio_venta": "100.00"
+  },
+  {
+    "codigo": "38001A01201B150",
+    "descripcion": "BAJO FREGADERO BS 80x80 2P F3091-GLS BL C/TIRADOR",
+    "precio_venta": "96.05"
+  },
+  {
+    "codigo": "38001A11201B150",
+    "descripcion": "BAJO FREGADERO BS 80x80 2P F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "101.00"
+  },
+  {
+    "codigo": "38001A00201B200",
+    "descripcion": "BAJO FREGADERO BS 80x90 2P F3091-GLS BL",
+    "precio_venta": "100.23"
+  },
+  {
+    "codigo": "38001A10201B200",
+    "descripcion": "BAJO FREGADERO BS 80x90 2P F3091-GLS BL PREMIUM",
+    "precio_venta": "105.19"
+  },
+  {
+    "codigo": "38001A01201B200",
+    "descripcion": "BAJO FREGADERO BS 80x90 2P F3091-GLS BL C/TIRADOR",
+    "precio_venta": "101.23"
+  },
+  {
+    "codigo": "38001A11201B200",
+    "descripcion": "BAJO FREGADERO BS 80x90 2P F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "106.19"
+  },
+  {
+    "codigo": "38001A00201B250",
+    "descripcion": "BAJO FREGADERO BS 80x100 2P F3091-GLS BL",
+    "precio_venta": "105.52"
+  },
+  {
+    "codigo": "38001A10201B250",
+    "descripcion": "BAJO FREGADERO BS 80x100 2P F3091-GLS BL PREMIUM",
+    "precio_venta": "110.47"
+  },
+  {
+    "codigo": "38001A01201B250",
+    "descripcion": "BAJO FREGADERO BS 80x100 2P F3091-GLS BL C/TIRADOR",
+    "precio_venta": "106.52"
+  },
+  {
+    "codigo": "38001A11201B250",
+    "descripcion": "BAJO FREGADERO BS 80x100 2P F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "111.47"
+  },
+  {
+    "codigo": "363002C00450090",
+    "descripcion": "COSTADO F 3091 GLS BLANCO",
+    "precio_venta": "57.00"
+  },
+  {
+    "codigo": "363002R00100060",
+    "descripcion": "REGLETA F 3091 GLS BLANCO",
+    "precio_venta": "23.00"
+  },
+  {
+    "codigo": "38001A00202A051",
+    "descripcion": "BAJO 1 PUERTA BS 80x30 IZ F3091-GLS BL",
+    "precio_venta": "57.22"
+  },
+  {
+    "codigo": "38001A10202A051",
+    "descripcion": "BAJO 1 PUERTA BS 80x30 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "62.18"
+  },
+  {
+    "codigo": "38001A00202A052",
+    "descripcion": "BAJO 1 PUERTA BS 80x30 DER F3091-GLS BL",
+    "precio_venta": "57.22"
+  },
+  {
+    "codigo": "38001A10202A052",
+    "descripcion": "BAJO 1 PUERTA BS 80x30 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "62.18"
+  },
+  {
+    "codigo": "38001A01202A051",
+    "descripcion": "BAJO 1 PUERTA BS 80x30 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "58.22"
+  },
+  {
+    "codigo": "38001A11202A051",
+    "descripcion": "BAJO 1 PUERTA BS 80x30 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "63.18"
+  },
+  {
+    "codigo": "38001A01202A052",
+    "descripcion": "BAJO 1 PUERTA BS 80x30 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "58.22"
+  },
+  {
+    "codigo": "38001A11202A052",
+    "descripcion": "BAJO 1 PUERTA BS 80x30 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "63.18"
+  },
+  {
+    "codigo": "38001A00202A101",
+    "descripcion": "BAJO 1 PUERTA BS 80x35 IZ F3091-GLS BL",
+    "precio_venta": "59.77"
+  },
+  {
+    "codigo": "38001A10202A101",
+    "descripcion": "BAJO 1 PUERTA BS 80x35 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "64.72"
+  },
+  {
+    "codigo": "38001A00202A102",
+    "descripcion": "BAJO 1 PUERTA BS 80x35 DER F3091-GLS BL",
+    "precio_venta": "59.77"
+  },
+  {
+    "codigo": "38001A10202A102",
+    "descripcion": "BAJO 1 PUERTA BS 80x35 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "64.72"
+  },
+  {
+    "codigo": "38001A01202A101",
+    "descripcion": "BAJO 1 PUERTA BS 80x35 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "60.77"
+  },
+  {
+    "codigo": "38001A11202A101",
+    "descripcion": "BAJO 1 PUERTA BS 80x35 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "65.72"
+  },
+  {
+    "codigo": "38001A01202A102",
+    "descripcion": "BAJO 1 PUERTA BS 80x35 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "60.77"
+  },
+  {
+    "codigo": "38001A11202A102",
+    "descripcion": "BAJO 1 PUERTA BS 80x35 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "65.72"
+  },
+  {
+    "codigo": "38001A00202A151",
+    "descripcion": "BAJO 1 PUERTA BS 80x40 IZ F3091-GLS BL",
+    "precio_venta": "62.41"
+  },
+  {
+    "codigo": "38001A10202A151",
+    "descripcion": "BAJO 1 PUERTA BS 80x40 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "67.37"
+  },
+  {
+    "codigo": "38001A00202A152",
+    "descripcion": "BAJO 1 PUERTA BS 80x40 DER F3091-GLS BL",
+    "precio_venta": "62.41"
+  },
+  {
+    "codigo": "38001A10202A152",
+    "descripcion": "BAJO 1 PUERTA BS 80x40 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "67.37"
+  },
+  {
+    "codigo": "38001A01202A151",
+    "descripcion": "BAJO 1 PUERTA BS 80x40 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "63.41"
+  },
+  {
+    "codigo": "38001A11202A151",
+    "descripcion": "BAJO 1 PUERTA BS 80x40 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "68.37"
+  },
+  {
+    "codigo": "38001A01202A152",
+    "descripcion": "BAJO 1 PUERTA BS 80x40 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "63.41"
+  },
+  {
+    "codigo": "38001A11202A152",
+    "descripcion": "BAJO 1 PUERTA BS 80x40 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "68.37"
+  },
+  {
+    "codigo": "38001A00202A201",
+    "descripcion": "BAJO 1 PUERTA BS 80x45 IZ F3091-GLS BL",
+    "precio_venta": "65.24"
+  },
+  {
+    "codigo": "38001A10202A201",
+    "descripcion": "BAJO 1 PUERTA BS 80x45 IZ  F3091-GLS BL PREMIUM",
+    "precio_venta": "70.19"
+  },
+  {
+    "codigo": "38001A00202A202",
+    "descripcion": "BAJO 1 PUERTA BS 80x45 DER F3091-GLS BL",
+    "precio_venta": "65.24"
+  },
+  {
+    "codigo": "38001A10202A202",
+    "descripcion": "BAJO 1 PUERTA BS 80x45 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "70.19"
+  },
+  {
+    "codigo": "38001A01202A201",
+    "descripcion": "BAJO 1 PUERTA BS 80x45 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "66.24"
+  },
+  {
+    "codigo": "38001A11202A201",
+    "descripcion": "BAJO 1 PUERTA BS 80x45 IZ  F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "71.19"
+  },
+  {
+    "codigo": "38001A01202A202",
+    "descripcion": "BAJO 1 PUERTA BS 80x45 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "66.24"
+  },
+  {
+    "codigo": "38001A11202A202",
+    "descripcion": "BAJO 1 PUERTA BS 80x45 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "71.19"
+  },
+  {
+    "codigo": "38001A00202A251",
+    "descripcion": "BAJO 1 PUERTA BS 80x50 IZ F3091-GLS BL",
+    "precio_venta": "73.27"
+  },
+  {
+    "codigo": "38001A10202A251",
+    "descripcion": "BAJO 1 PUERTA BS 80x50 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "79.63"
+  },
+  {
+    "codigo": "38001A00202A252",
+    "descripcion": "BAJO 1 PUERTA BS 80x50 DER F3091-GLS BL",
+    "precio_venta": "73.27"
+  },
+  {
+    "codigo": "38001A10202A252",
+    "descripcion": "BAJO 1 PUERTA BS 80x50 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "79.63"
+  },
+  {
+    "codigo": "38001A01202A251",
+    "descripcion": "BAJO 1 PUERTA BS 80x50 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "74.27"
+  },
+  {
+    "codigo": "38001A11202A251",
+    "descripcion": "BAJO 1 PUERTA BS 80x50 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "80.63"
+  },
+  {
+    "codigo": "38001A01202A252",
+    "descripcion": "BAJO 1 PUERTA BS 80x50 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "74.27"
+  },
+  {
+    "codigo": "38001A11202A252",
+    "descripcion": "BAJO 1 PUERTA BS 80x50 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "80.63"
+  },
+  {
+    "codigo": "38001A00202A301",
+    "descripcion": "BAJO 1 PUERTA BS 80x60 IZ F3091-GLS BL",
+    "precio_venta": "78.13"
+  },
+  {
+    "codigo": "38001A10202A301",
+    "descripcion": "BAJO 1 PUERTA BS 80x60 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "84.49"
+  },
+  {
+    "codigo": "38001A00202A302",
+    "descripcion": "BAJO 1 PUERTA BS 80x60 DER F3091-GLS BL",
+    "precio_venta": "78.13"
+  },
+  {
+    "codigo": "38001A10202A302",
+    "descripcion": "BAJO 1 PUERTA BS 80x60 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "84.49"
+  },
+  {
+    "codigo": "38001A01202A301",
+    "descripcion": "BAJO 1 PUERTA BS 80x60 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "79.13"
+  },
+  {
+    "codigo": "38001A11202A301",
+    "descripcion": "BAJO 1 PUERTA BS 80x60 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "85.49"
+  },
+  {
+    "codigo": "38001A01202A302",
+    "descripcion": "BAJO 1 PUERTA BS 80x60 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "79.13"
+  },
+  {
+    "codigo": "38001A11202A302",
+    "descripcion": "BAJO 1 PUERTA BS 80x60 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "85.49"
+  },
+  {
+    "codigo": "38001A00202B050",
+    "descripcion": "BAJO 2 PUERTAS BS 80x60 F3091-GLS BL",
+    "precio_venta": "84.10"
+  },
+  {
+    "codigo": "38001A10202B050",
+    "descripcion": "BAJO 2 PUERTAS BS 80x60 F3091-GLS BL PREMIUM",
+    "precio_venta": "92.91"
+  },
+  {
+    "codigo": "38001A01202B050",
+    "descripcion": "BAJO 2 PUERTAS BS 80x60 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "85.10"
+  },
+  {
+    "codigo": "38001A11202B050",
+    "descripcion": "BAJO 2 PUERTAS BS 80x60 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "93.91"
+  },
+  {
+    "codigo": "38001A00202B100",
+    "descripcion": "BAJO 2 PUERTAS BS 80x70 F3091-GLS BL",
+    "precio_venta": "89.89"
+  },
+  {
+    "codigo": "38001A10202B100",
+    "descripcion": "BAJO 2 PUERTAS BS 80x70 F3091-GLS BL PREMIUM",
+    "precio_venta": "98.71"
+  },
+  {
+    "codigo": "38001A01202B100",
+    "descripcion": "BAJO 2 PUERTAS BS 80x70 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "90.89"
+  },
+  {
+    "codigo": "38001A11202B100",
+    "descripcion": "BAJO 2 PUERTAS BS 80x70 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "99.71"
+  },
+  {
+    "codigo": "38001A00202B150",
+    "descripcion": "BAJO 2 PUERTAS BS 80x80 F3091-GLS BL",
+    "precio_venta": "95.74"
+  },
+  {
+    "codigo": "38001A10202B150",
+    "descripcion": "BAJO 2 PUERTAS BS 80x80 F3091-GLS BL PREMIUM",
+    "precio_venta": "104.56"
+  },
+  {
+    "codigo": "38001A01202B150",
+    "descripcion": "BAJO 2 PUERTAS BS 80x80 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "96.74"
+  },
+  {
+    "codigo": "38001A11202B150",
+    "descripcion": "BAJO 2 PUERTAS BS 80x80 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "105.56"
+  },
+  {
+    "codigo": "38001A00202B200",
+    "descripcion": "BAJO 2 PUERTAS BS 80x90 F3091-GLS BL",
+    "precio_venta": "100.89"
+  },
+  {
+    "codigo": "38001A10202B200",
+    "descripcion": "BAJO 2 PUERTAS BS 80x90 F3091-GLS BL PREMIUM",
+    "precio_venta": "109.71"
+  },
+  {
+    "codigo": "38001A01202B200",
+    "descripcion": "BAJO 2 PUERTAS BS 80x90 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "101.89"
+  },
+  {
+    "codigo": "38001A11202B200",
+    "descripcion": "BAJO 2 PUERTAS BS 80x90 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "110.71"
+  },
+  {
+    "codigo": "38001A00202B250",
+    "descripcion": "BAJO 2 PUERTAS BS 80x100 F3091-GLS BL",
+    "precio_venta": "106.55"
+  },
+  {
+    "codigo": "38001A10202B250",
+    "descripcion": "BAJO 2 PUERTAS BS 80x100 F3091-GLS BL PREMIUM",
+    "precio_venta": "115.37"
+  },
+  {
+    "codigo": "38001A01202B250",
+    "descripcion": "BAJO 2 PUERTAS BS 80x100 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "107.55"
+  },
+  {
+    "codigo": "38001A11202B250",
+    "descripcion": "BAJO 2 PUERTAS BS 80x100 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "116.37"
+  },
+  {
+    "codigo": "38001A00202C050",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 80x35 F3091-GLS BL",
+    "precio_venta": "181.50"
+  },
+  {
+    "codigo": "38001A10202C050",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 80x35 F3091-GLS BL PREMIUM",
+    "precio_venta": "225.12"
+  },
+  {
+    "codigo": "38001A01202C050",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 80x35 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "182.50"
+  },
+  {
+    "codigo": "38001A11202C050",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 80x35 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "226.12"
+  },
+  {
+    "codigo": "38001A00202C100",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 80x40 F3091-GLS BL",
+    "precio_venta": "184.79"
+  },
+  {
+    "codigo": "38001A10202C100",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 80x40 F3091-GLS BL PREMIUM",
+    "precio_venta": "228.42"
+  },
+  {
+    "codigo": "38001A01202C100",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 80x40 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "185.79"
+  },
+  {
+    "codigo": "38001A11202C100",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 80x40 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "229.42"
+  },
+  {
+    "codigo": "38001A00202C150",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 80x45 F3091-GLS BL",
+    "precio_venta": "197.07"
+  },
+  {
+    "codigo": "38001A10202C150",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 80x45 F3091-GLS BL PREMIUM",
+    "precio_venta": "240.70"
+  },
+  {
+    "codigo": "38001A01202C150",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 80x45 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "198.07"
+  },
+  {
+    "codigo": "38001A11202C150",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 80x45 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "241.70"
+  },
+  {
+    "codigo": "38001A00202C200",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 80x50 F3091-GLS BL",
+    "precio_venta": "201.22"
+  },
+  {
+    "codigo": "38001A10202C200",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 80x50 F3091-GLS BL PREMIUM",
+    "precio_venta": "244.85"
+  },
+  {
+    "codigo": "38001A01202C200",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 80x50 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "202.22"
+  },
+  {
+    "codigo": "38001A11202C200",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 80x50 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "245.85"
+  },
+  {
+    "codigo": "38001A00202C250",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 80x60 F3091-GLS BL",
+    "precio_venta": "208.13"
+  },
+  {
+    "codigo": "38001A10202C250",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 80x60 F3091-GLS BL PREMIUM",
+    "precio_venta": "251.76"
+  },
+  {
+    "codigo": "38001A01202C250",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 80x60 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "209.13"
+  },
+  {
+    "codigo": "38001A11202C250",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 80x60 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "252.76"
+  },
+  {
+    "codigo": "38001A00202C300",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 80x70 F3091-GLS BL",
+    "precio_venta": "229.50"
+  },
+  {
+    "codigo": "38001A10202C300",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 80x70 F3091-GLS BL PREMIUM",
+    "precio_venta": "273.12"
+  },
+  {
+    "codigo": "38001A01202C300",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 80x70 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "230.50"
+  },
+  {
+    "codigo": "38001A11202C300",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 80x70 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "274.12"
+  },
+  {
+    "codigo": "38001A00202C350",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 80x80 F3091-GLS BL",
+    "precio_venta": "237.59"
+  },
+  {
+    "codigo": "38001A10202C350",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 80x80 F3091-GLS BL PREMIUM",
+    "precio_venta": "281.21"
+  },
+  {
+    "codigo": "38001A01202C350",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 80x80 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "238.59"
+  },
+  {
+    "codigo": "38001A11202C350",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 80x80 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "282.21"
+  },
+  {
+    "codigo": "38001A00202C400",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 80x90 F3091-GLS BL",
+    "precio_venta": "244.89"
+  },
+  {
+    "codigo": "38001A10202C400",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 80x90 F3091-GLS BL PREMIUM",
+    "precio_venta": "288.52"
+  },
+  {
+    "codigo": "38001A01202C400",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 80x90 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "245.89"
+  },
+  {
+    "codigo": "38001A11202C400",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 80x90 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "289.52"
+  },
+  {
+    "codigo": "38001A00202C450",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 80x100 F3091-GLS BL",
+    "precio_venta": "259.12"
+  },
+  {
+    "codigo": "38001A10202C450",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 80x100 F3091-GLS BL PREMIUM",
+    "precio_venta": "302.75"
+  },
+  {
+    "codigo": "38001A01202C450",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 80x100 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "260.12"
+  },
+  {
+    "codigo": "38001A11202C450",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 80x100 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "303.75"
+  },
+  {
+    "codigo": "38001A00203A050",
+    "descripcion": "EXTRA\u00cdBLE BOTELLERO EXT. BS 80x15 F3091-GLS BL",
+    "precio_venta": "99.51"
+  },
+  {
+    "codigo": "38001A10203A050",
+    "descripcion": "EXTRA\u00cdBLE BOTELLERO EXT. BS 80x15 F3091-GLS BL PREMIUM",
+    "precio_venta": "118.31"
+  },
+  {
+    "codigo": "38001A01203A050",
+    "descripcion": "EXTRA\u00cdBLE BOTELLERO EXT. BS 80x15 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "100.51"
+  },
+  {
+    "codigo": "38001A11203A050",
+    "descripcion": "EXTRA\u00cdBLE BOTELLERO EXT. BS 80x15 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "119.31"
+  },
+  {
+    "codigo": "38001A00203A100",
+    "descripcion": "EXTRA\u00cdBLE BOTELLERO EXT. BS 80x20 F3091-GLS BL",
+    "precio_venta": "111.14"
+  },
+  {
+    "codigo": "38001A10203A100",
+    "descripcion": "EXTRA\u00cdBLE BOTELLERO EXT. BS 80x20 F3091-GLS BL PREMIUM",
+    "precio_venta": "128.07"
+  },
+  {
+    "codigo": "38001A01203A100",
+    "descripcion": "EXTRA\u00cdBLE BOTELLERO EXT. BS 80x20 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "162.83"
+  },
+  {
+    "codigo": "38001A11203A100",
+    "descripcion": "EXTRA\u00cdBLE BOTELLERO EXT. BS 80x20 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "163.92"
+  },
+  {
+    "codigo": "38001A00203B050",
+    "descripcion": "EXTRA\u00cdBLE BOTELLERO EXT. BS 80x30 F3091-GLS BL",
+    "precio_venta": "146.43"
+  },
+  {
+    "codigo": "38001A10203B050",
+    "descripcion": "EXTRA\u00cdBLE BOTELLERO EXT. BS 80x30 F3091-GLS BL PREMIUM",
+    "precio_venta": "147.53"
+  },
+  {
+    "codigo": "38001A01203B050",
+    "descripcion": "EXTRA\u00cdBLE BOTELLERO EXT. BS 80x30 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "147.43"
+  },
+  {
+    "codigo": "38001A11203B050",
+    "descripcion": "EXTRA\u00cdBLE BOTELLERO EXT. BS 80x30 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "148.53"
+  },
+  {
+    "codigo": "38001A00204A051",
+    "descripcion": "BAJO TERMINAL BS 80x30 IZ 1P F3091-GLS BL",
+    "precio_venta": "81.15"
+  },
+  {
+    "codigo": "38001A10204A051",
+    "descripcion": "BAJO TERMINAL BS 80x30 IZ 1P F3091-GLS BL PREMIUM",
+    "precio_venta": "87.51"
+  },
+  {
+    "codigo": "38001A00204A052",
+    "descripcion": "BAJO TERMINAL BS 80x30 DER 1P F3091-GLS BL",
+    "precio_venta": "81.15"
+  },
+  {
+    "codigo": "38001A10204A052",
+    "descripcion": "BAJO TERMINAL BS 80x30 1P F3091-GLS BL PREMIUM",
+    "precio_venta": "87.51"
+  },
+  {
+    "codigo": "38001A01204A051",
+    "descripcion": "BAJO TERMINAL BS 80x30 IZ 1P F3091-GLS BL C/TIRADOR",
+    "precio_venta": "82.15"
+  },
+  {
+    "codigo": "38001A11204A051",
+    "descripcion": "BAJO TERMINAL BS 80x30 IZ 1P F3091-GLS BL PREMIUM  C/TIRADOR",
+    "precio_venta": "88.51"
+  },
+  {
+    "codigo": "38001A01204A052",
+    "descripcion": "BAJO TERMINAL BS 80x30 DER 1P F3091-GLS BL  C/TIRADOR",
+    "precio_venta": "82.15"
+  },
+  {
+    "codigo": "38001A11204A052",
+    "descripcion": "BAJO TERMINAL BS 80x30 1P F3091-GLS BL PREMIUM  C/TIRADOR",
+    "precio_venta": "88.51"
+  },
+  {
+    "codigo": "38001A00205A050",
+    "descripcion": "BAJO HORNO 60+20 CAJ\u00d3N SUPERIOR BS 80x60 F3091-GLS BL",
+    "precio_venta": "78.47"
+  },
+  {
+    "codigo": "38001A10205A050",
+    "descripcion": "BAJO HORNO 60+20 CAJ\u00d3N SUPERIOR BS 80x60 F3091-GLS BL PREMIUM",
+    "precio_venta": "90.20"
+  },
+  {
+    "codigo": "38001A01205A050",
+    "descripcion": "BAJO HORNO 60+20 CAJ\u00d3N SUPERIOR BS 80x60 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "79.47"
+  },
+  {
+    "codigo": "38001A11205A050",
+    "descripcion": "BAJO HORNO 60+20 CAJ\u00d3N SUPERIOR BS 80x60 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "91.20"
+  },
+  {
+    "codigo": "38001A00207A051",
+    "descripcion": "RINC\u00d3N LINEAL 1 PUERTA BS 80x90 IZ F3091-GLS BL",
+    "precio_venta": "117.11"
+  },
+  {
+    "codigo": "38001A10207A051",
+    "descripcion": "RINC\u00d3N LINEAL 1 PUERTA BS 80x90 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "124.11"
+  },
+  {
+    "codigo": "38001A00207A052",
+    "descripcion": "RINC\u00d3N LINEAL 1 PUERTA BS 80x90 DER F3091-GLS BL",
+    "precio_venta": "117.11"
+  },
+  {
+    "codigo": "38001A10207A052",
+    "descripcion": "RINC\u00d3N LINEAL 1 PUERTA BS 80x90 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "124.11"
+  },
+  {
+    "codigo": "38001A01207A051",
+    "descripcion": "RINC\u00d3N LINEAL 1 PUERTA BS 80x90 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "118.11"
+  },
+  {
+    "codigo": "38001A11207A051",
+    "descripcion": "RINC\u00d3N LINEAL 1 PUERTA BS 80x90 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "125.11"
+  },
+  {
+    "codigo": "38001A01207A052",
+    "descripcion": "RINC\u00d3N LINEAL 1 PUERTA BS 80x90 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "118.11"
+  },
+  {
+    "codigo": "38001A11207A052",
+    "descripcion": "RINC\u00d3N LINEAL 1 PUERTA BS 80x90 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "125.11"
+  },
+  {
+    "codigo": "38001A00207A101",
+    "descripcion": "RINC\u00d3N LINEAL 1 PUERTA BS 80x100 IZ F3091-GLS BL",
+    "precio_venta": "122.77"
+  },
+  {
+    "codigo": "38001A10207A101",
+    "descripcion": "RINC\u00d3N LINEAL 1 PUERTA BS 80x100 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "129.77"
+  },
+  {
+    "codigo": "38001A00207A102",
+    "descripcion": "RINC\u00d3N LINEAL 1 PUERTA BS 80x100 DER F3091-GLS BL",
+    "precio_venta": "122.77"
+  },
+  {
+    "codigo": "38001A10207A102",
+    "descripcion": "RINC\u00d3N LINEAL 1 PUERTA BS 80x100 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "129.77"
+  },
+  {
+    "codigo": "38001A01207A101",
+    "descripcion": "RINC\u00d3N LINEAL 1 PUERTA BS 80x100 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "123.77"
+  },
+  {
+    "codigo": "38001A11207A101",
+    "descripcion": "RINC\u00d3N LINEAL 1 PUERTA BS 80x100 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "130.77"
+  },
+  {
+    "codigo": "38001A01207A102",
+    "descripcion": "RINC\u00d3N LINEAL 1 PUERTA BS 80x100 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "123.77"
+  },
+  {
+    "codigo": "38001A11207A102",
+    "descripcion": "RINC\u00d3N LINEAL 1 PUERTA BS 80x100 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "130.77"
+  },
+  {
+    "codigo": "38001A00207A151",
+    "descripcion": "RINC\u00d3N LINEAL 1 PUERTA BS 80x120 IZ F3091-GLS BL",
+    "precio_venta": "133.75"
+  },
+  {
+    "codigo": "38001A10207A151",
+    "descripcion": "RINC\u00d3N LINEAL 1 PUERTA BS 80x120 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "140.76"
+  },
+  {
+    "codigo": "38001A00207A152",
+    "descripcion": "RINC\u00d3N LINEAL 1 PUERTA BS 80x120 DER F3091-GLS BL",
+    "precio_venta": "133.75"
+  },
+  {
+    "codigo": "38001A10207A152",
+    "descripcion": "RINC\u00d3N LINEAL 1 PUERTA BS 80x120 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "140.76"
+  },
+  {
+    "codigo": "38001A01207A151",
+    "descripcion": "RINC\u00d3N LINEAL 1 PUERTA BS 80x120 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "134.75"
+  },
+  {
+    "codigo": "38001A11207A151",
+    "descripcion": "RINC\u00d3N LINEAL 1 PUERTA BS 80x120 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "141.76"
+  },
+  {
+    "codigo": "38001A01207A152",
+    "descripcion": "RINC\u00d3N LINEAL 1 PUERTA BS 80x120 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "134.75"
+  },
+  {
+    "codigo": "38001A11207A152",
+    "descripcion": "RINC\u00d3N LINEAL 1 PUERTA BS 80x120 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "141.76"
+  },
+  {
+    "codigo": "38001A00207B051",
+    "descripcion": "R. LINEAL FREGADERO 1P BS 80x90 IZ F3091-GLS BL",
+    "precio_venta": "125.59"
+  },
+  {
+    "codigo": "38001A10207B051",
+    "descripcion": "R. LINEAL FREGADERO 1P BS 80x90 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "132.78"
+  },
+  {
+    "codigo": "38001A00207B052",
+    "descripcion": "R. LINEAL FREGADERO 1P BS 80x90 DER F3091-GLS BL",
+    "precio_venta": "125.59"
+  },
+  {
+    "codigo": "38001A10207B052",
+    "descripcion": "R. LINEAL FREGADERO 1P BS 80x90 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "132.78"
+  },
+  {
+    "codigo": "38001A01207B051",
+    "descripcion": "R. LINEAL FREGADERO 1P BS 80x90 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "126.59"
+  },
+  {
+    "codigo": "38001A11207B051",
+    "descripcion": "R. LINEAL FREGADERO 1P BS 80x90 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "133.78"
+  },
+  {
+    "codigo": "38001A01207B052",
+    "descripcion": "R. LINEAL FREGADERO 1P BS 80x90 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "126.59"
+  },
+  {
+    "codigo": "38001A11207B052",
+    "descripcion": "R. LINEAL FREGADERO 1P BS 80x90 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "133.78"
+  },
+  {
+    "codigo": "38001A00207B101",
+    "descripcion": "R. LINEAL FREGADERO 1P BS 80x100 IZ F3091-GLS BL",
+    "precio_venta": "137.87"
+  },
+  {
+    "codigo": "38001A10207B101",
+    "descripcion": "R. LINEAL FREGADERO 1P BS 80x100 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "145.06"
+  },
+  {
+    "codigo": "38001A00207B102",
+    "descripcion": "R. LINEAL FREGADERO 1P BS 80x100 DER F3091-GLS BL",
+    "precio_venta": "137.87"
+  },
+  {
+    "codigo": "38001A10207B102",
+    "descripcion": "R. LINEAL FREGADERO 1P BS 80x100 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "145.06"
+  },
+  {
+    "codigo": "38001A01207B101",
+    "descripcion": "R. LINEAL FREGADERO 1P BS 80x100 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "138.87"
+  },
+  {
+    "codigo": "38001A11207B101",
+    "descripcion": "R. LINEAL FREGADERO 1P BS 80x100 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "146.06"
+  },
+  {
+    "codigo": "38001A01207B102",
+    "descripcion": "R. LINEAL FREGADERO 1P BS 80x100 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "138.87"
+  },
+  {
+    "codigo": "38001A11207B102",
+    "descripcion": "R. LINEAL FREGADERO 1P BS 80x100 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "146.06"
+  },
+  {
+    "codigo": "38001A00207B151",
+    "descripcion": "R. LINEAL FREGADERO 1P BS 80x120 IZ F3091-GLS BL",
+    "precio_venta": "147.42"
+  },
+  {
+    "codigo": "38001A10207B151",
+    "descripcion": "R. LINEAL FREGADERO 1P BS 80x120 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "154.62"
+  },
+  {
+    "codigo": "38001A00207B152",
+    "descripcion": "R. LINEAL FREGADERO 1P BS 80x120 DER F3091-GLS BL",
+    "precio_venta": "147.42"
+  },
+  {
+    "codigo": "38001A10207B152",
+    "descripcion": "R. LINEAL FREGADERO 1P BS 80x120 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "154.62"
+  },
+  {
+    "codigo": "38001A01207B151",
+    "descripcion": "R. LINEAL FREGADERO 1P BS 80x120 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "148.42"
+  },
+  {
+    "codigo": "38001A11207B151",
+    "descripcion": "R. LINEAL FREGADERO 1P BS 80x120 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "155.62"
+  },
+  {
+    "codigo": "38001A01207B152",
+    "descripcion": "R. LINEAL FREGADERO 1P BS 80x120 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "148.42"
+  },
+  {
+    "codigo": "38001A11207B152",
+    "descripcion": "R. LINEAL FREGADERO 1P BS 80x120 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "155.62"
+  },
+  {
+    "codigo": "38001A00208A050",
+    "descripcion": "RINC\u00d3N ANGULAR 2 PUERTAS BS 80x93x93 F3091-GLS BL",
+    "precio_venta": "143.32"
+  },
+  {
+    "codigo": "38001A10208A050",
+    "descripcion": "RINC\u00d3N ANGULAR 2 PUERTAS BS 80x93x93 F3091-GLS BL PREMIUM",
+    "precio_venta": "160.58"
+  },
+  {
+    "codigo": "38001A01208A050",
+    "descripcion": "RINC\u00d3N ANGULAR 2 PUERTAS BS 80x93x93 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "144.32"
+  },
+  {
+    "codigo": "38001A11208A050",
+    "descripcion": "RINC\u00d3N ANGULAR 2 PUERTAS BS 80x93x93 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "161.58"
+  },
+  {
+    "codigo": "38001A00208A100",
+    "descripcion": "RINC\u00d3N ANGULAR 2 PUERTAS BS 80x103x103 F3091-GLS BL",
+    "precio_venta": "156.99"
+  },
+  {
+    "codigo": "38001A10208A100",
+    "descripcion": "RINC\u00d3N ANGULAR 2 PUERTAS BS 80x103x103 F3091-GLS BL PREMIUM",
+    "precio_venta": "174.24"
+  },
+  {
+    "codigo": "38001A01208A100",
+    "descripcion": "RINC\u00d3N ANGULAR 2 PUERTAS BS 80x103x103 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "157.99"
+  },
+  {
+    "codigo": "38001A11208A100",
+    "descripcion": "RINC\u00d3N ANGULAR 2 PUERTAS BS 80x103x103 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "175.24"
+  },
+  {
+    "codigo": "38001A00109A051",
+    "descripcion": "BAJO 1 PUERTA BS 70x30 IZ F3091-GLS BL",
+    "precio_venta": "55.01"
+  },
+  {
+    "codigo": "38001A10109A051",
+    "descripcion": "BAJO 1 PUERTA BS 70x30 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "59.96"
+  },
+  {
+    "codigo": "38001A00109A052",
+    "descripcion": "BAJO 1 PUERTA BS 70x30 DER F3091-GLS BL",
+    "precio_venta": "55.01"
+  },
+  {
+    "codigo": "38001A10109A052",
+    "descripcion": "BAJO 1 PUERTA BS 70x30 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "59.96"
+  },
+  {
+    "codigo": "38001A01109A051",
+    "descripcion": "BAJO 1 PUERTA BS 70x30 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "56.01"
+  },
+  {
+    "codigo": "38001A11109A051",
+    "descripcion": "BAJO 1 PUERTA BS 70x30 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "60.96"
+  },
+  {
+    "codigo": "38001A01109A052",
+    "descripcion": "BAJO 1 PUERTA BS 70x30 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "56.01"
+  },
+  {
+    "codigo": "38001A11109A052",
+    "descripcion": "BAJO 1 PUERTA BS 70x30 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "60.96"
+  },
+  {
+    "codigo": "38001A00109A101",
+    "descripcion": "BAJO 1 PUERTA BS 70x35 IZ F3091-GLS BL",
+    "precio_venta": "57.31"
+  },
+  {
+    "codigo": "38001A10109A101",
+    "descripcion": "BAJO 1 PUERTA BS 70x35 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "62.27"
+  },
+  {
+    "codigo": "38001A00109A102",
+    "descripcion": "BAJO 1 PUERTA BS 70x35 DER F3091-GLS BL",
+    "precio_venta": "57.31"
+  },
+  {
+    "codigo": "38001A10109A102",
+    "descripcion": "BAJO 1 PUERTA BS 70x35 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "62.27"
+  },
+  {
+    "codigo": "38001A01109A101",
+    "descripcion": "BAJO 1 PUERTA BS 70x35 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "58.31"
+  },
+  {
+    "codigo": "38001A11109A101",
+    "descripcion": "BAJO 1 PUERTA BS 70x35 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "63.27"
+  },
+  {
+    "codigo": "38001A01109A102",
+    "descripcion": "BAJO 1 PUERTA BS 70x35 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "58.31"
+  },
+  {
+    "codigo": "38001A11109A102",
+    "descripcion": "BAJO 1 PUERTA BS 70x35 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "63.27"
+  },
+  {
+    "codigo": "38001A00109A151",
+    "descripcion": "BAJO 1 PUERTA BS 70x40 IZ F3091-GLS BL",
+    "precio_venta": "59.71"
+  },
+  {
+    "codigo": "38001A10109A151",
+    "descripcion": "BAJO 1 PUERTA BS 70x40 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "64.66"
+  },
+  {
+    "codigo": "38001A00109A152",
+    "descripcion": "BAJO 1 PUERTA BS 70x40 DER F3091-GLS BL",
+    "precio_venta": "59.71"
+  },
+  {
+    "codigo": "38001A10109A152",
+    "descripcion": "BAJO 1 PUERTA BS 70x40 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "64.66"
+  },
+  {
+    "codigo": "38001A01109A151",
+    "descripcion": "BAJO 1 PUERTA BS 70x40 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "60.71"
+  },
+  {
+    "codigo": "38001A11109A151",
+    "descripcion": "BAJO 1 PUERTA BS 70x40 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "65.66"
+  },
+  {
+    "codigo": "38001A01109A152",
+    "descripcion": "BAJO 1 PUERTA BS 70x40 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "60.71"
+  },
+  {
+    "codigo": "38001A11109A152",
+    "descripcion": "BAJO 1 PUERTA BS 70x40 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "65.66"
+  },
+  {
+    "codigo": "38001A00109A201",
+    "descripcion": "BAJO 1 PUERTA BS 70x45 IZ F3091-GLS BL",
+    "precio_venta": "62.29"
+  },
+  {
+    "codigo": "38001A10109A201",
+    "descripcion": "BAJO 1 PUERTA BS 70x45 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "67.24"
+  },
+  {
+    "codigo": "38001A00109A202",
+    "descripcion": "BAJO 1 PUERTA BS 70x45 DER F3091-GLS BL",
+    "precio_venta": "62.29"
+  },
+  {
+    "codigo": "38001A10109A202",
+    "descripcion": "BAJO 1 PUERTA BS 70x45 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "67.24"
+  },
+  {
+    "codigo": "38001A01109A201",
+    "descripcion": "BAJO 1 PUERTA BS 70x45 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "63.29"
+  },
+  {
+    "codigo": "38001A11109A201",
+    "descripcion": "BAJO 1 PUERTA BS 70x45 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "68.24"
+  },
+  {
+    "codigo": "38001A01109A202",
+    "descripcion": "BAJO 1 PUERTA BS 70x45 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "63.29"
+  },
+  {
+    "codigo": "38001A11109A202",
+    "descripcion": "BAJO 1 PUERTA BS 70x45 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "68.24"
+  },
+  {
+    "codigo": "38001A00109A251",
+    "descripcion": "BAJO 1 PUERTA BS 70x50 IZ F3091-GLS BL",
+    "precio_venta": "65.10"
+  },
+  {
+    "codigo": "38001A10109A251",
+    "descripcion": "BAJO 1 PUERTA BS 70x50 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "70.06"
+  },
+  {
+    "codigo": "38001A00109A252",
+    "descripcion": "BAJO 1 PUERTA BS 70x50 DER F3091-GLS BL",
+    "precio_venta": "65.10"
+  },
+  {
+    "codigo": "38001A10109A252",
+    "descripcion": "BAJO 1 PUERTA BS 70x50 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "70.06"
+  },
+  {
+    "codigo": "38001A01109A251",
+    "descripcion": "BAJO 1 PUERTA BS 70x50 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "66.10"
+  },
+  {
+    "codigo": "38001A11109A251",
+    "descripcion": "BAJO 1 PUERTA BS 70x50 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "71.06"
+  },
+  {
+    "codigo": "38001A01109A252",
+    "descripcion": "BAJO 1 PUERTA BS 70x50 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "66.10"
+  },
+  {
+    "codigo": "38001A11109A252",
+    "descripcion": "BAJO 1 PUERTA BS 70x50 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "71.06"
+  },
+  {
+    "codigo": "38001A00109A301",
+    "descripcion": "BAJO 1 PUERTA BS 70x60 IZ F3091-GLS BL",
+    "precio_venta": "69.50"
+  },
+  {
+    "codigo": "38001A10109A301",
+    "descripcion": "BAJO 1 PUERTA BS 70x60 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "74.45"
+  },
+  {
+    "codigo": "38001A00109A302",
+    "descripcion": "BAJO 1 PUERTA BS 70x60 DER F3091-GLS BL",
+    "precio_venta": "69.50"
+  },
+  {
+    "codigo": "38001A10109A302",
+    "descripcion": "BAJO 1 PUERTA BS 70x60 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "74.45"
+  },
+  {
+    "codigo": "38001A01109A301",
+    "descripcion": "BAJO 1 PUERTA BS 70x60 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "70.50"
+  },
+  {
+    "codigo": "38001A11109A301",
+    "descripcion": "BAJO 1 PUERTA BS 70x60 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "75.45"
+  },
+  {
+    "codigo": "38001A01109A302",
+    "descripcion": "BAJO 1 PUERTA BS 70x60 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "70.50"
+  },
+  {
+    "codigo": "38001A11109A302",
+    "descripcion": "BAJO 1 PUERTA BS 70x60 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "75.45"
+  },
+  {
+    "codigo": "38001A00109B050",
+    "descripcion": "BAJO 2 PUERTAS BS 70x60 F3091-GLS BL",
+    "precio_venta": "80.30"
+  },
+  {
+    "codigo": "38001A10109B050",
+    "descripcion": "BAJO 2 PUERTAS BS 70x60 F3091-GLS BL PREMIUM",
+    "precio_venta": "89.12"
+  },
+  {
+    "codigo": "38001A01109B050",
+    "descripcion": "BAJO 2 PUERTAS BS 70x60 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "81.30"
+  },
+  {
+    "codigo": "38001A11109B050",
+    "descripcion": "BAJO 2 PUERTAS BS 70x60 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "90.12"
+  },
+  {
+    "codigo": "38001A00109B100",
+    "descripcion": "BAJO 2 PUERTAS BS 70x70 F3091-GLS BL",
+    "precio_venta": "85.59"
+  },
+  {
+    "codigo": "38001A10109B100",
+    "descripcion": "BAJO 2 PUERTAS BS 70x70 F3091-GLS BL PREMIUM",
+    "precio_venta": "94.40"
+  },
+  {
+    "codigo": "38001A01109B100",
+    "descripcion": "BAJO 2 PUERTAS BS 70x70 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "86.59"
+  },
+  {
+    "codigo": "38001A11109B100",
+    "descripcion": "BAJO 2 PUERTAS BS 70x70 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "95.40"
+  },
+  {
+    "codigo": "38001A00109B150",
+    "descripcion": "BAJO 2 PUERTAS BS 70x80 F3091-GLS BL",
+    "precio_venta": "90.92"
+  },
+  {
+    "codigo": "38001A10109B150",
+    "descripcion": "BAJO 2 PUERTAS BS 70x80 F3091-GLS BL PREMIUM",
+    "precio_venta": "99.74"
+  },
+  {
+    "codigo": "38001A01109B150",
+    "descripcion": "BAJO 2 PUERTAS BS 70x80 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "91.92"
+  },
+  {
+    "codigo": "38001A11109B150",
+    "descripcion": "BAJO 2 PUERTAS BS 70x80 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "100.74"
+  },
+  {
+    "codigo": "38001A00109B200",
+    "descripcion": "BAJO 2 PUERTAS BS 70x90 F3091-GLS BL",
+    "precio_venta": "95.60"
+  },
+  {
+    "codigo": "38001A10109B200",
+    "descripcion": "BAJO 2 PUERTAS BS 70x90 F3091-GLS BL PREMIUM",
+    "precio_venta": "104.41"
+  },
+  {
+    "codigo": "38001A01109B200",
+    "descripcion": "BAJO 2 PUERTAS BS 70x90 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "96.60"
+  },
+  {
+    "codigo": "38001A11109B200",
+    "descripcion": "BAJO 2 PUERTAS BS 70x90 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "105.41"
+  },
+  {
+    "codigo": "38001A00109B250",
+    "descripcion": "BAJO 2 PUERTAS BS 70x100 F3091-GLS BL",
+    "precio_venta": "100.75"
+  },
+  {
+    "codigo": "38001A10109B250",
+    "descripcion": "BAJO 2 PUERTAS BS 70x100 F3091-GLS BL PREMIUM",
+    "precio_venta": "109.57"
+  },
+  {
+    "codigo": "38001A01109B250",
+    "descripcion": "BAJO 2 PUERTAS BS 70x100 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "101.75"
+  },
+  {
+    "codigo": "38001A11109B250",
+    "descripcion": "BAJO 2 PUERTAS BS 70x100 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "110.57"
+  },
+  {
+    "codigo": "38001A00109C050",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 70x35 F3091-GLS BL",
+    "precio_venta": "181.50"
+  },
+  {
+    "codigo": "38001A10109C050",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 70x35 F3091-GLS BL PREMIUM",
+    "precio_venta": "225.12"
+  },
+  {
+    "codigo": "38001A01109C050",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 70x35 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "182.50"
+  },
+  {
+    "codigo": "38001A11109C050",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 70x35 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "226.12"
+  },
+  {
+    "codigo": "38001A00109C100",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 70x40 F3091-GLS BL",
+    "precio_venta": "184.79"
+  },
+  {
+    "codigo": "38001A10109C100",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 70x40 F3091-GLS BL PREMIUM",
+    "precio_venta": "228.42"
+  },
+  {
+    "codigo": "38001A01109C100",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 70x40 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "185.79"
+  },
+  {
+    "codigo": "38001A11109C100",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 70x40 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "229.42"
+  },
+  {
+    "codigo": "38001A00109C150",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 70x45 F3091-GLS BL",
+    "precio_venta": "197.07"
+  },
+  {
+    "codigo": "38001A10109C150",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 70x45 F3091-GLS BL PREMIUM",
+    "precio_venta": "240.70"
+  },
+  {
+    "codigo": "38001A01109C150",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 70x45 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "198.07"
+  },
+  {
+    "codigo": "38001A11109C150",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 70x45 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "241.70"
+  },
+  {
+    "codigo": "38001A00109C200",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 70x50 F3091-GLS BL",
+    "precio_venta": "201.22"
+  },
+  {
+    "codigo": "38001A10109C200",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 70x50 F3091-GLS BL PREMIUM",
+    "precio_venta": "244.85"
+  },
+  {
+    "codigo": "38001A01109C200",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 70x50 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "202.22"
+  },
+  {
+    "codigo": "38001A11109C200",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 70x50 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "245.85"
+  },
+  {
+    "codigo": "38001A00109C250",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 70x60 F3091-GLS BL",
+    "precio_venta": "208.13"
+  },
+  {
+    "codigo": "38001A10109C250",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 70x60 F3091-GLS BL PREMIUM",
+    "precio_venta": "251.76"
+  },
+  {
+    "codigo": "38001A01109C250",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 70x60 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "209.13"
+  },
+  {
+    "codigo": "38001A11109C250",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 70x60 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "252.76"
+  },
+  {
+    "codigo": "38001A00109C300",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 70x70 F3091-GLS BL",
+    "precio_venta": "229.50"
+  },
+  {
+    "codigo": "38001A10109C300",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 70x70 F3091-GLS BL PREMIUM",
+    "precio_venta": "273.12"
+  },
+  {
+    "codigo": "38001A01109C300",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 70x70 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "230.50"
+  },
+  {
+    "codigo": "38001A11109C300",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 70x70 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "274.12"
+  },
+  {
+    "codigo": "38001A00109C350",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 70x80 F3091-GLS BL",
+    "precio_venta": "237.59"
+  },
+  {
+    "codigo": "38001A10109C350",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 70x80 F3091-GLS BL PREMIUM",
+    "precio_venta": "281.21"
+  },
+  {
+    "codigo": "38001A01109C350",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 70x80 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "238.59"
+  },
+  {
+    "codigo": "38001A11109C350",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 70x80 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "282.21"
+  },
+  {
+    "codigo": "38001A00109C400",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 70x90 F3091-GLS BL",
+    "precio_venta": "244.89"
+  },
+  {
+    "codigo": "38001A10109C400",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 70x90 F3091-GLS BL PREMIUM",
+    "precio_venta": "288.52"
+  },
+  {
+    "codigo": "38001A01109C400",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 70x90 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "245.89"
+  },
+  {
+    "codigo": "38001A11109C400",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 70x90 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "289.52"
+  },
+  {
+    "codigo": "38001A00109C450",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 70x100 F3091-GLS BL",
+    "precio_venta": "259.12"
+  },
+  {
+    "codigo": "38001A10109C450",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 70x100 F3091-GLS BL PREMIUM",
+    "precio_venta": "302.75"
+  },
+  {
+    "codigo": "38001A01109C450",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 70x100 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "260.12"
+  },
+  {
+    "codigo": "38001A11109C450",
+    "descripcion": "BAJO 4 CAJONES 20+20+20+20 BS 70x100 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "303.75"
+  },
+  {
+    "codigo": "38001A00111A051",
+    "descripcion": "RINC\u00d3N LINEAL 1 PUERTA BS 70x90 IZ F3091-GLS BL",
+    "precio_venta": "110.25"
+  },
+  {
+    "codigo": "38001A10111A051",
+    "descripcion": "RINC\u00d3N LINEAL 1 PUERTA BS 70x90 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "117.25"
+  },
+  {
+    "codigo": "38001A00111A052",
+    "descripcion": "RINC\u00d3N LINEAL 1 PUERTA BS 70x90 DER F3091-GLS BL",
+    "precio_venta": "110.25"
+  },
+  {
+    "codigo": "38001A10111A052",
+    "descripcion": "RINC\u00d3N LINEAL 1 PUERTA BS 70x90 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "117.25"
+  },
+  {
+    "codigo": "38001A01111A051",
+    "descripcion": "RINC\u00d3N LINEAL 1 PUERTA BS 70x90 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "111.25"
+  },
+  {
+    "codigo": "38001A11111A051",
+    "descripcion": "RINC\u00d3N LINEAL 1 PUERTA BS 70x90 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "118.25"
+  },
+  {
+    "codigo": "38001A01111A052",
+    "descripcion": "RINC\u00d3N LINEAL 1 PUERTA BS 70x90 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "111.25"
+  },
+  {
+    "codigo": "38001A11111A052",
+    "descripcion": "RINC\u00d3N LINEAL 1 PUERTA BS 70x90 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "118.25"
+  },
+  {
+    "codigo": "38001A00111A101",
+    "descripcion": "RINC\u00d3N LINEAL 1 PUERTA BS 70x100 IZ F3091-GLS BL",
+    "precio_venta": "115.97"
+  },
+  {
+    "codigo": "38001A10111A101",
+    "descripcion": "RINC\u00d3N LINEAL 1 PUERTA BS 70x100 IZF3091-GLS BL PREMIUM",
+    "precio_venta": "122.97"
+  },
+  {
+    "codigo": "38001A00111A102",
+    "descripcion": "RINC\u00d3N LINEAL 1 PUERTA BS 70x100 DER F3091-GLS BL",
+    "precio_venta": "115.97"
+  },
+  {
+    "codigo": "38001A10111A102",
+    "descripcion": "RINC\u00d3N LINEAL 1 PUERTA BS 70x100 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "122.97"
+  },
+  {
+    "codigo": "38001A01111A101",
+    "descripcion": "RINC\u00d3N LINEAL 1 PUERTA BS 70x100 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "116.97"
+  },
+  {
+    "codigo": "38001A11111A101",
+    "descripcion": "RINC\u00d3N LINEAL 1 PUERTA BS 70x100 IZF3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "123.97"
+  },
+  {
+    "codigo": "38001A01111A102",
+    "descripcion": "RINC\u00d3N LINEAL 1 PUERTA BS 70x100 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "116.97"
+  },
+  {
+    "codigo": "38001A11111A102",
+    "descripcion": "RINC\u00d3N LINEAL 1 PUERTA BS 70x100 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "123.97"
+  },
+  {
+    "codigo": "38001A00111A151",
+    "descripcion": "RINC\u00d3N LINEAL 1 PUERTA BS 70x120 IZ F3091-GLS BL",
+    "precio_venta": "125.96"
+  },
+  {
+    "codigo": "38001A10111A151",
+    "descripcion": "RINC\u00d3N LINEAL 1 PUERTA BS 70x120 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "132.96"
+  },
+  {
+    "codigo": "38001A00111A152",
+    "descripcion": "RINC\u00d3N LINEAL 1 PUERTA BS 70x120 DER F3091-GLS BL",
+    "precio_venta": "125.96"
+  },
+  {
+    "codigo": "38001A10111A152",
+    "descripcion": "RINC\u00d3N LINEAL 1 PUERTA BS 70x120 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "132.96"
+  },
+  {
+    "codigo": "38001A01111A151",
+    "descripcion": "RINC\u00d3N LINEAL 1 PUERTA BS 70x120 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "126.96"
+  },
+  {
+    "codigo": "38001A11111A151",
+    "descripcion": "RINC\u00d3N LINEAL 1 PUERTA BS 70x120 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "133.96"
+  },
+  {
+    "codigo": "38001A01111A152",
+    "descripcion": "RINC\u00d3N LINEAL 1 PUERTA BS 70x120 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "126.96"
+  },
+  {
+    "codigo": "38001A11111A152",
+    "descripcion": "RINC\u00d3N LINEAL 1 PUERTA BS 70x120 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "133.96"
+  },
+  {
+    "codigo": "38001A00111B051",
+    "descripcion": "R. LINEAL FREGADERO 1P BS 70x90 IZ F3091-GLS BL",
+    "precio_venta": "94.31"
+  },
+  {
+    "codigo": "38001A10111B051",
+    "descripcion": "R. LINEAL FREGADERO 1P BS 70x90 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "101.51"
+  },
+  {
+    "codigo": "38001A00111B052",
+    "descripcion": "R. LINEAL FREGADERO 1P BS 70x90 DER F3091-GLS BL",
+    "precio_venta": "94.31"
+  },
+  {
+    "codigo": "38001A10111B052",
+    "descripcion": "R. LINEAL FREGADERO 1P BS 70x90 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "101.51"
+  },
+  {
+    "codigo": "38001A01111B051",
+    "descripcion": "R. LINEAL FREGADERO 1P BS 70x90 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "95.31"
+  },
+  {
+    "codigo": "38001A11111B051",
+    "descripcion": "R. LINEAL FREGADERO 1P BS 70x90 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "102.51"
+  },
+  {
+    "codigo": "38001A01111B052",
+    "descripcion": "R. LINEAL FREGADERO 1P BS 70x90 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "95.31"
+  },
+  {
+    "codigo": "38001A11111B052",
+    "descripcion": "R. LINEAL FREGADERO 1P BS 70x90 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "102.51"
+  },
+  {
+    "codigo": "38001A00111B101",
+    "descripcion": "R. LINEAL FREGADERO 1P BS 70x100 IZ F3091-GLS BL",
+    "precio_venta": "98.96"
+  },
+  {
+    "codigo": "38001A10111B101",
+    "descripcion": "R. LINEAL FREGADERO 1P BS 70x100 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "106.15"
+  },
+  {
+    "codigo": "38001A00111B102",
+    "descripcion": "R. LINEAL FREGADERO 1P BS 70x100 DER F3091-GLS BL",
+    "precio_venta": "98.96"
+  },
+  {
+    "codigo": "38001A10111B102",
+    "descripcion": "R. LINEAL FREGADERO 1P BS 70x100 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "106.15"
+  },
+  {
+    "codigo": "38001A01111B101",
+    "descripcion": "R. LINEAL FREGADERO 1P BS 70x100 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "99.96"
+  },
+  {
+    "codigo": "38001A11111B101",
+    "descripcion": "R. LINEAL FREGADERO 1P BS 70x100 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "107.15"
+  },
+  {
+    "codigo": "38001A01111B102",
+    "descripcion": "R. LINEAL FREGADERO 1P BS 70x100 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "99.96"
+  },
+  {
+    "codigo": "38001A11111B102",
+    "descripcion": "R. LINEAL FREGADERO 1P BS 70x100 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "107.15"
+  },
+  {
+    "codigo": "38001A00111B151",
+    "descripcion": "R. LINEAL FREGADERO 1P BS 70x120 IZ F3091-GLS BL",
+    "precio_venta": "107.56"
+  },
+  {
+    "codigo": "38001A10111B151",
+    "descripcion": "R. LINEAL FREGADERO 1P BS 70x120 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "114.76"
+  },
+  {
+    "codigo": "38001A00111B152",
+    "descripcion": "R. LINEAL FREGADERO 1P BS 70x120 DER F3091-GLS BL",
+    "precio_venta": "107.56"
+  },
+  {
+    "codigo": "38001A10111B152",
+    "descripcion": "R. LINEAL FREGADERO 1P BS 70x120 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "114.76"
+  },
+  {
+    "codigo": "38001A01111B151",
+    "descripcion": "R. LINEAL FREGADERO 1P BS 70x120 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "108.56"
+  },
+  {
+    "codigo": "38001A11111B151",
+    "descripcion": "R. LINEAL FREGADERO 1P BS 70x120 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "115.76"
+  },
+  {
+    "codigo": "38001A01111B152",
+    "descripcion": "R. LINEAL FREGADERO 1P BS 70x120 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "108.56"
+  },
+  {
+    "codigo": "38001A11111B152",
+    "descripcion": "R. LINEAL FREGADERO 1P BS 70x120 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "115.76"
+  },
+  {
+    "codigo": "38001A00112A050",
+    "descripcion": "RINC\u00d3N ANGULAR 2 PUERTAS BS 70x93x93 F3091-GLS BL",
+    "precio_venta": "136.37"
+  },
+  {
+    "codigo": "38001A10112A050",
+    "descripcion": "RINC\u00d3N ANGULAR 2 PUERTAS BS 70x93x93 F3091-GLS BL PREMIUM",
+    "precio_venta": "153.63"
+  },
+  {
+    "codigo": "38001A01112A050",
+    "descripcion": "RINC\u00d3N ANGULAR 2 PUERTAS BS 70x93x93 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "137.37"
+  },
+  {
+    "codigo": "38001A11112A050",
+    "descripcion": "RINC\u00d3N ANGULAR 2 PUERTAS BS 70x93x93 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "154.63"
+  },
+  {
+    "codigo": "38001A00112A100",
+    "descripcion": "RINC\u00d3N ANGULAR 2 PUERTAS BS 70x103x103 F3091-GLS BL",
+    "precio_venta": "148.92"
+  },
+  {
+    "codigo": "38001A10112A100",
+    "descripcion": "RINC\u00d3N ANGULAR 2 PUERTAS BS 70x103x103 F3091-GLS BL PREMIUM",
+    "precio_venta": "166.17"
+  },
+  {
+    "codigo": "38001A01112A100",
+    "descripcion": "RINC\u00d3N ANGULAR 2 PUERTAS BS 70x103x103 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "149.92"
+  },
+  {
+    "codigo": "38001A11112A100",
+    "descripcion": "RINC\u00d3N ANGULAR 2 PUERTAS BS 70x103x103 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "167.17"
+  },
+  {
+    "codigo": "38001A10122A052",
+    "descripcion": "ALTO 1 PUERTA BS 30x60 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "50.12"
+  },
+  {
+    "codigo": "38001A00113A050",
+    "descripcion": "EXTRAIBLE BOTELLERO EXT.379 BS 70x15 F3091-GLS BL",
+    "precio_venta": "86.28"
+  },
+  {
+    "codigo": "38001A10113A050",
+    "descripcion": "EXTRAIBLE BOTELLERO EXT.379 BS 70x15 F3091-GLS BL PREMIUM",
+    "precio_venta": "116.67"
+  },
+  {
+    "codigo": "38001A01113A050",
+    "descripcion": "EXTRAIBLE BOTELLERO EXT.379 BS 70x15 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "87.28"
+  },
+  {
+    "codigo": "38001A11113A050",
+    "descripcion": "EXTRAIBLE BOTELLERO EXT.379 BS 70x15 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "117.67"
+  },
+  {
+    "codigo": "38001A00113A100",
+    "descripcion": "EXTRAIBLE BOTELLERO EXT.379 BS 70x20 F3091-GLS BL",
+    "precio_venta": "94.43"
+  },
+  {
+    "codigo": "38001A10113A100",
+    "descripcion": "EXTRAIBLE BOTELLERO EXT.379 BS 70x20 F3091-GLS BL PREMIUM",
+    "precio_venta": "123.02"
+  },
+  {
+    "codigo": "38001A01113A100",
+    "descripcion": "EXTRAIBLE BOTELLERO EXT.379 BS 70x20 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "95.43"
+  },
+  {
+    "codigo": "38001A11113A100",
+    "descripcion": "EXTRAIBLE BOTELLERO EXT.379 BS 70x20 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "124.02"
+  },
+  {
+    "codigo": "38001A00113B050",
+    "descripcion": "BOTELLERO // VERDULERO EXT.460 BS 70x30 F3091-GLS BL",
+    "precio_venta": "144.02"
+  },
+  {
+    "codigo": "38001A10113B050",
+    "descripcion": "BOTELLERO // VERDULERO EXT.460 BS 70x30 F3091-GLS BL PREMIUM",
+    "precio_venta": "145.11"
+  },
+  {
+    "codigo": "38001A01113B050",
+    "descripcion": "BOTELLERO // VERDULERO EXT.460 BS 70x30 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "145.02"
+  },
+  {
+    "codigo": "38001A11113B050",
+    "descripcion": "BOTELLERO // VERDULERO EXT.460 BS 70x30 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "146.11"
+  },
+  {
+    "codigo": "38001A00113B100",
+    "descripcion": "BOTELLERO // VERDULERO EXT.460 BS 70x40 F3091-GLS BL",
+    "precio_venta": "159.13"
+  },
+  {
+    "codigo": "38001A10113B100",
+    "descripcion": "BOTELLERO // VERDULERO EXT.460 BS 70x40 F3091-GLS BL PREMIUM",
+    "precio_venta": "160.22"
+  },
+  {
+    "codigo": "38001A01113B100",
+    "descripcion": "BOTELLERO // VERDULERO EXT.460 BS 70x40 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "160.13"
+  },
+  {
+    "codigo": "38001A11113B100",
+    "descripcion": "BOTELLERO // VERDULERO EXT.460 BS 70x40 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "161.22"
+  },
+  {
+    "codigo": "38001A00114A051",
+    "descripcion": "BAJO TERMINAL BS 70x30 IZ F3091-GLS BL",
+    "precio_venta": "75.56"
+  },
+  {
+    "codigo": "38001A10114A051",
+    "descripcion": "BAJO TERMINAL BS 70x30 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "76.65"
+  },
+  {
+    "codigo": "38001A00114A052",
+    "descripcion": "BAJO TERMINAL BS 70x30 DER F3091-GLS BL",
+    "precio_venta": "75.56"
+  },
+  {
+    "codigo": "38001A10114A052",
+    "descripcion": "BAJO TERMINAL BS 70x30 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "76.65"
+  },
+  {
+    "codigo": "38001A01114A051",
+    "descripcion": "BAJO TERMINAL BS 70x30 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "76.56"
+  },
+  {
+    "codigo": "38001A11114A051",
+    "descripcion": "BAJO TERMINAL BS 70x30 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "77.65"
+  },
+  {
+    "codigo": "38001A01114A052",
+    "descripcion": "BAJO TERMINAL BS 70x30 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "76.56"
+  },
+  {
+    "codigo": "38001A11114A052",
+    "descripcion": "BAJO TERMINAL BS 70x30 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "77.65"
+  },
+  {
+    "codigo": "38001A00115A050",
+    "descripcion": "BAJO HORNO 60+(REGLETA) 10 BS 70x60 F3091-GLS BL",
+    "precio_venta": "44.10"
+  },
+  {
+    "codigo": "38001A10115A050",
+    "descripcion": "BAJO HORNO 60+(REGLETA) 10 BS 70x60 F3091-GLS BL PREMIUM",
+    "precio_venta": "45.19"
+  },
+  {
+    "codigo": "38001A01115A050",
+    "descripcion": "BAJO HORNO 60+(REGLETA) 10 BS 70x60 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "45.10"
+  },
+  {
+    "codigo": "38001A11115A050",
+    "descripcion": "BAJO HORNO 60+(REGLETA) 10 BS 70x60 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "46.19"
+  },
+  {
+    "codigo": "38001A00116A051",
+    "descripcion": "BAJO FREGADERO 1P BS 70x45 IZ F3091-GLS BL",
+    "precio_venta": "67.01"
+  },
+  {
+    "codigo": "38001A10116A051",
+    "descripcion": "BAJO FREGADERO 1P BS 70x45 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "71.96"
+  },
+  {
+    "codigo": "38001A00116A052",
+    "descripcion": "BAJO FREGADERO 1P BS 70x45 DER F3091-GLS BL",
+    "precio_venta": "67.01"
+  },
+  {
+    "codigo": "38001A10116A052",
+    "descripcion": "BAJO FREGADERO 1P BS 70x45 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "71.96"
+  },
+  {
+    "codigo": "38001A01116A051",
+    "descripcion": "BAJO FREGADERO 1P BS 70x45 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "68.01"
+  },
+  {
+    "codigo": "38001A11116A051",
+    "descripcion": "BAJO FREGADERO 1P BS 70x45 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "72.96"
+  },
+  {
+    "codigo": "38001A01116A052",
+    "descripcion": "BAJO FREGADERO 1P BS 70x45 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "68.01"
+  },
+  {
+    "codigo": "38001A11116A052",
+    "descripcion": "BAJO FREGADERO 1P BS 70x45 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "72.96"
+  },
+  {
+    "codigo": "38001A00116A101",
+    "descripcion": "BAJO FREGADERO 1P BS 70x50 IZ F3091-GLS BL",
+    "precio_venta": "69.84"
+  },
+  {
+    "codigo": "38001A10116A101",
+    "descripcion": "BAJO FREGADERO 1P BS 70x50 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "74.79"
+  },
+  {
+    "codigo": "38001A00116A102",
+    "descripcion": "BAJO FREGADERO 1P BS 70x50 DER F3091-GLS BL",
+    "precio_venta": "69.84"
+  },
+  {
+    "codigo": "38001A10116A102",
+    "descripcion": "BAJO FREGADERO 1P BS 70x50 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "74.79"
+  },
+  {
+    "codigo": "38001A01116A101",
+    "descripcion": "BAJO FREGADERO 1P BS 70x50 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "70.84"
+  },
+  {
+    "codigo": "38001A11116A101",
+    "descripcion": "BAJO FREGADERO 1P BS 70x50 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "75.79"
+  },
+  {
+    "codigo": "38001A01116A102",
+    "descripcion": "BAJO FREGADERO 1P BS 70x50 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "70.84"
+  },
+  {
+    "codigo": "38001A11116A102",
+    "descripcion": "BAJO FREGADERO 1P BS 70x50 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "75.79"
+  },
+  {
+    "codigo": "38001A00116A151",
+    "descripcion": "BAJO FREGADERO 1P BS 70x60 IZ F3091-GLS BL",
+    "precio_venta": "74.40"
+  },
+  {
+    "codigo": "38001A10116A151",
+    "descripcion": "BAJO FREGADERO 1P BS 70x60 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "79.35"
+  },
+  {
+    "codigo": "38001A00116A152",
+    "descripcion": "BAJO FREGADERO 1P BS 70x60 DER F3091-GLS BL",
+    "precio_venta": "74.40"
+  },
+  {
+    "codigo": "38001A10116A152",
+    "descripcion": "BAJO FREGADERO 1P BS 70x60 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "79.35"
+  },
+  {
+    "codigo": "38001A01116A151",
+    "descripcion": "BAJO FREGADERO 1P BS 70x60 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "75.40"
+  },
+  {
+    "codigo": "38001A11116A151",
+    "descripcion": "BAJO FREGADERO 1P BS 70x60 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "80.35"
+  },
+  {
+    "codigo": "38001A01116A152",
+    "descripcion": "BAJO FREGADERO 1P BS 70x60 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "75.40"
+  },
+  {
+    "codigo": "38001A11116A152",
+    "descripcion": "BAJO FREGADERO 1P BS 70x60 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "80.35"
+  },
+  {
+    "codigo": "38001A00116B050",
+    "descripcion": "BAJO FREGADERO 2P BS 70x60 F3091-GLS BL",
+    "precio_venta": "80.46"
+  },
+  {
+    "codigo": "38001A10116B050",
+    "descripcion": "BAJO FREGADERO 2P BS 70x60 F3091-GLS BL PREMIUM",
+    "precio_venta": "85.41"
+  },
+  {
+    "codigo": "38001A01116B050",
+    "descripcion": "BAJO FREGADERO 2P BS 70x60 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "81.46"
+  },
+  {
+    "codigo": "38001A11116B050",
+    "descripcion": "BAJO FREGADERO 2P BS 70x60 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "86.41"
+  },
+  {
+    "codigo": "38001A00116B100",
+    "descripcion": "BAJO FREGADERO 2P BS 70x70 F3091-GLS BL",
+    "precio_venta": "85.59"
+  },
+  {
+    "codigo": "38001A10116B100",
+    "descripcion": "BAJO FREGADERO 2P BS 70x70 F3091-GLS BL PREMIUM",
+    "precio_venta": "90.54"
+  },
+  {
+    "codigo": "38001A01116B100",
+    "descripcion": "BAJO FREGADERO 2P BS 70x70 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "86.59"
+  },
+  {
+    "codigo": "38001A11116B100",
+    "descripcion": "BAJO FREGADERO 2P BS 70x70 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "91.54"
+  },
+  {
+    "codigo": "38001A00116B150",
+    "descripcion": "BAJO FREGADERO 2P BS 70x80 F3091-GLS BL",
+    "precio_venta": "90.55"
+  },
+  {
+    "codigo": "38001A10116B150",
+    "descripcion": "BAJO FREGADERO 2P BS 70x80 F3091-GLS BL PREMIUM",
+    "precio_venta": "95.50"
+  },
+  {
+    "codigo": "38001A01116B150",
+    "descripcion": "BAJO FREGADERO 2P BS 70x80 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "91.55"
+  },
+  {
+    "codigo": "38001A11116B150",
+    "descripcion": "BAJO FREGADERO 2P BS 70x80 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "96.50"
+  },
+  {
+    "codigo": "38001A00116B200",
+    "descripcion": "BAJO FREGADERO 2P BS 70x90 F3091-GLS BL",
+    "precio_venta": "95.29"
+  },
+  {
+    "codigo": "38001A10116B200",
+    "descripcion": "BAJO FREGADERO 2P BS 70x90 F3091-GLS BL PREMIUM",
+    "precio_venta": "100.24"
+  },
+  {
+    "codigo": "38001A01116B200",
+    "descripcion": "BAJO FREGADERO 2P BS 70x90 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "96.29"
+  },
+  {
+    "codigo": "38001A11116B200",
+    "descripcion": "BAJO FREGADERO 2P BS 70x90 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "101.24"
+  },
+  {
+    "codigo": "38001A00116B250",
+    "descripcion": "BAJO FREGADERO 2P BS 70x100 F3091-GLS BL",
+    "precio_venta": "100.13"
+  },
+  {
+    "codigo": "38001A10116B250",
+    "descripcion": "BAJO FREGADERO 2P BS 70x100 F3091-GLS BL PREMIUM",
+    "precio_venta": "105.08"
+  },
+  {
+    "codigo": "38001A01116B250",
+    "descripcion": "BAJO FREGADERO 2P BS 70x100 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "101.13"
+  },
+  {
+    "codigo": "38001A11116B250",
+    "descripcion": "BAJO FREGADERO 2P BS 70x100 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "106.08"
+  },
+  {
+    "codigo": "38001A00117A051",
+    "descripcion": "COLUMNA HORNO MICRO 2P BS 200x60 IZ F3091-GLS BL",
+    "precio_venta": "144.32"
+  },
+  {
+    "codigo": "38001A10117A051",
+    "descripcion": "COLUMNA HORNO MICRO 2P BS 200x60 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "153.14"
+  },
+  {
+    "codigo": "38001A00117A052",
+    "descripcion": "COLUMNA HORNO MICRO 2P BS 200x60 DER F3091-GLS BL",
+    "precio_venta": "144.32"
+  },
+  {
+    "codigo": "38001A10117A052",
+    "descripcion": "COLUMNA HORNO MICRO 2P BS 200x60 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "153.14"
+  },
+  {
+    "codigo": "38001A01117A051",
+    "descripcion": "COLUMNA HORNO MICRO 2P BS 200x60 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "145.32"
+  },
+  {
+    "codigo": "38001A11117A051",
+    "descripcion": "COLUMNA HORNO MICRO 2P BS 200x60 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "154.14"
+  },
+  {
+    "codigo": "38001A01117A052",
+    "descripcion": "COLUMNA HORNO MICRO 2P BS 200x60 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "145.32"
+  },
+  {
+    "codigo": "38001A11117A052",
+    "descripcion": "COLUMNA HORNO MICRO 2P BS 200x60 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "154.14"
+  },
+  {
+    "codigo": "38001A00117A101",
+    "descripcion": "COLUMNA HORNO MICRO 2P BS 220x60 IZ F3091-GLS BL",
+    "precio_venta": "160.72"
+  },
+  {
+    "codigo": "38001A10117A101",
+    "descripcion": "COLUMNA HORNO MICRO 2P BS 220x60 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "169.54"
+  },
+  {
+    "codigo": "38001A00117A102",
+    "descripcion": "COLUMNA HORNO MICRO 2P BS 220x60 DER F3091-GLS BL",
+    "precio_venta": "160.72"
+  },
+  {
+    "codigo": "38001A10117A102",
+    "descripcion": "COLUMNA HORNO MICRO 2P BS 220x60 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "169.54"
+  },
+  {
+    "codigo": "38001A01117A101",
+    "descripcion": "COLUMNA HORNO MICRO 2P BS 220x60 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "161.72"
+  },
+  {
+    "codigo": "38001A11117A101",
+    "descripcion": "COLUMNA HORNO MICRO 2P BS 220x60 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "170.54"
+  },
+  {
+    "codigo": "38001A01117A102",
+    "descripcion": "COLUMNA HORNO MICRO 2P BS 220x60 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "161.72"
+  },
+  {
+    "codigo": "38001A11117A102",
+    "descripcion": "COLUMNA HORNO MICRO 2P BS 220x60 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "170.54"
+  },
+  {
+    "codigo": "38001A00117B051",
+    "descripcion": "COLUMNA 1 PUERTA 2 CACEROLEROS BS 200x60 IZ F3091-GLS BL",
+    "precio_venta": "210.31"
+  },
+  {
+    "codigo": "38001A10117B051",
+    "descripcion": "COLUMNA 1 PUERTA 2 CACEROLEROS BS 200x60 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "245.19"
+  },
+  {
+    "codigo": "38001A00117B052",
+    "descripcion": "COLUMNA 1 PUERTA 2 CACEROLEROS BS 200x60 DER F3091-GLS BL",
+    "precio_venta": "210.31"
+  },
+  {
+    "codigo": "38001A10117B052",
+    "descripcion": "COLUMNA 1 PUERTA 2 CACEROLEROS BS 200x60 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "245.19"
+  },
+  {
+    "codigo": "38001A01117B051",
+    "descripcion": "COLUMNA 1 PUERTA 2 CACEROLEROS BS 200x60 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "211.31"
+  },
+  {
+    "codigo": "38001A11117B051",
+    "descripcion": "COLUMNA 1 PUERTA 2 CACEROLEROS BS 200x60 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "246.19"
+  },
+  {
+    "codigo": "38001A01117B052",
+    "descripcion": "COLUMNA 1 PUERTA 2 CACEROLEROS BS 200x60 DER F3091-GLS BL  C/TIRADOR",
+    "precio_venta": "211.31"
+  },
+  {
+    "codigo": "38001A11117B052",
+    "descripcion": "COLUMNA 1 PUERTA 2 CACEROLEROS BS 200x60 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "246.19"
+  },
+  {
+    "codigo": "38001A00117B101",
+    "descripcion": "COLUMNA 1 PUERTA 2 CACEROLEROS BS 220x60 IZ F3091-GLS BL",
+    "precio_venta": "226.71"
+  },
+  {
+    "codigo": "38001A10117B101",
+    "descripcion": "COLUMNA 1 PUERTA 2 CACEROLEROS BS 220x60 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "261.59"
+  },
+  {
+    "codigo": "38001A00117B102",
+    "descripcion": "COLUMNA 1 PUERTA 2 CACEROLEROS BS 220x60 DER F3091-GLS BL",
+    "precio_venta": "226.71"
+  },
+  {
+    "codigo": "38001A10117B102",
+    "descripcion": "COLUMNA 1 PUERTA 2 CACEROLEROS BS 220x60 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "261.59"
+  },
+  {
+    "codigo": "38001A01117B101",
+    "descripcion": "COLUMNA 1 PUERTA 2 CACEROLEROS BS 220x60 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "227.71"
+  },
+  {
+    "codigo": "38001A11117B101",
+    "descripcion": "COLUMNA 1 PUERTA 2 CACEROLEROS BS 220x60 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "262.59"
+  },
+  {
+    "codigo": "38001A01117B102",
+    "descripcion": "COLUMNA 1 PUERTA 2 CACEROLEROS BS 220x60 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "227.71"
+  },
+  {
+    "codigo": "38001A11117B102",
+    "descripcion": "COLUMNA 1 PUERTA 2 CACEROLEROS BS 220x60 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "262.59"
+  },
+  {
+    "codigo": "38001A00118A051",
+    "descripcion": "ALTO RINC\u00d3N LINEAL BS 70x90 IZ F3091-GLS BL",
+    "precio_venta": "106.51"
+  },
+  {
+    "codigo": "38001A10118A051",
+    "descripcion": "ALTO RINC\u00d3N LINEAL BS 70x90 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "112.61"
+  },
+  {
+    "codigo": "38001A00118A052",
+    "descripcion": "ALTO RINC\u00d3N LINEAL BS 70x90 DER F3091-GLS BL",
+    "precio_venta": "106.51"
+  },
+  {
+    "codigo": "38001A10118A052",
+    "descripcion": "ALTO RINC\u00d3N LINEAL BS 70x90 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "112.61"
+  },
+  {
+    "codigo": "38001A01118A051",
+    "descripcion": "ALTO RINC\u00d3N LINEAL BS 70x90 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "107.51"
+  },
+  {
+    "codigo": "38001A11118A051",
+    "descripcion": "ALTO RINC\u00d3N LINEAL BS 70x90 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "113.61"
+  },
+  {
+    "codigo": "38001A01118A052",
+    "descripcion": "ALTO RINC\u00d3N LINEAL BS 70x90 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "107.51"
+  },
+  {
+    "codigo": "38001A11118A052",
+    "descripcion": "ALTO RINC\u00d3N LINEAL BS 70x90 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "113.61"
+  },
+  {
+    "codigo": "38001A00118A101",
+    "descripcion": "ALTO RINC\u00d3N LINEAL BS 70x100 IZ F3091-GLS BL",
+    "precio_venta": "107.90"
+  },
+  {
+    "codigo": "38001A10118A101",
+    "descripcion": "ALTO RINC\u00d3N LINEAL BS 70x100 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "114.00"
+  },
+  {
+    "codigo": "38001A00118A102",
+    "descripcion": "ALTO RINC\u00d3N LINEAL BS 70x100 DER F3091-GLS BL",
+    "precio_venta": "107.90"
+  },
+  {
+    "codigo": "38001A10118A102",
+    "descripcion": "ALTO RINC\u00d3N LINEAL BS 70x100 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "114.00"
+  },
+  {
+    "codigo": "38001A01118A101",
+    "descripcion": "ALTO RINC\u00d3N LINEAL BS 70x100 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "108.90"
+  },
+  {
+    "codigo": "38001A11118A101",
+    "descripcion": "ALTO RINC\u00d3N LINEAL BS 70x100 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "115.00"
+  },
+  {
+    "codigo": "38001A01118A102",
+    "descripcion": "ALTO RINC\u00d3N LINEAL BS 70x100 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "108.90"
+  },
+  {
+    "codigo": "38001A11118A102",
+    "descripcion": "ALTO RINC\u00d3N LINEAL BS 70x100 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "115.00"
+  },
+  {
+    "codigo": "38001A00118A151",
+    "descripcion": "ALTO RINC\u00d3N LINEAL BS 90x90 IZ F3091-GLS BL",
+    "precio_venta": "120.15"
+  },
+  {
+    "codigo": "38001A10118A151",
+    "descripcion": "ALTO RINC\u00d3N LINEAL BS 90x90 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "126.25"
+  },
+  {
+    "codigo": "38001A00118A152",
+    "descripcion": "ALTO RINC\u00d3N LINEAL BS 90x90 DER F3091-GLS BL",
+    "precio_venta": "120.15"
+  },
+  {
+    "codigo": "38001A10118A152",
+    "descripcion": "ALTO RINC\u00d3N LINEAL BS 90x90 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "126.25"
+  },
+  {
+    "codigo": "38001A01118A151",
+    "descripcion": "ALTO RINC\u00d3N LINEAL BS 90x90 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "121.15"
+  },
+  {
+    "codigo": "38001A11118A151",
+    "descripcion": "ALTO RINC\u00d3N LINEAL BS 90x90 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "127.25"
+  },
+  {
+    "codigo": "38001A01118A152",
+    "descripcion": "ALTO RINC\u00d3N LINEAL BS 90x90 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "121.15"
+  },
+  {
+    "codigo": "38001A11118A152",
+    "descripcion": "ALTO RINC\u00d3N LINEAL BS 90x90 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "127.25"
+  },
+  {
+    "codigo": "38001A00118A201",
+    "descripcion": "ALTO RINC\u00d3N LINEAL BS 90x100 IZ F3091-GLS BL",
+    "precio_venta": "121.60"
+  },
+  {
+    "codigo": "38001A10118A201",
+    "descripcion": "ALTO RINC\u00d3N LINEAL BS 90x100 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "127.70"
+  },
+  {
+    "codigo": "38001A00118A202",
+    "descripcion": "ALTO RINC\u00d3N LINEAL BS 90x100 DER F3091-GLS BL",
+    "precio_venta": "121.60"
+  },
+  {
+    "codigo": "38001A10118A202",
+    "descripcion": "ALTO RINC\u00d3N LINEAL BS 90x100 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "127.70"
+  },
+  {
+    "codigo": "38001A01122A051",
+    "descripcion": "ALTO 1 PUERTA BS 30x60 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "47.25"
+  },
+  {
+    "codigo": "38001A01118A201",
+    "descripcion": "ALTO RINC\u00d3N LINEAL BS 90x100 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "122.60"
+  },
+  {
+    "codigo": "38001A11118A201",
+    "descripcion": "ALTO RINC\u00d3N LINEAL BS 90x100 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "128.70"
+  },
+  {
+    "codigo": "38001A01118A202",
+    "descripcion": "ALTO RINC\u00d3N LINEAL BS 90x100 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "122.60"
+  },
+  {
+    "codigo": "38001A11118A202",
+    "descripcion": "ALTO RINC\u00d3N LINEAL BS 90x100 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "128.70"
+  },
+  {
+    "codigo": "38001A00118B050",
+    "descripcion": "ALTO RINC\u00d3N ESCUADRA BS 70x63 F3091-GLS BL",
+    "precio_venta": "111.70"
+  },
+  {
+    "codigo": "38001A10118B050",
+    "descripcion": "ALTO RINC\u00d3N ESCUADRA BS 70x63 F3091-GLS BL PREMIUM",
+    "precio_venta": "127.04"
+  },
+  {
+    "codigo": "38001A01118B050",
+    "descripcion": "ALTO RINC\u00d3N ESCUADRA BS 70x63 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "112.70"
+  },
+  {
+    "codigo": "38001A11118B050",
+    "descripcion": "ALTO RINC\u00d3N ESCUADRA BS 70x63 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "128.04"
+  },
+  {
+    "codigo": "38001A00118B100",
+    "descripcion": "ALTO RINC\u00d3N ESCUADRA BS 90x63 F3091-GLS BL",
+    "precio_venta": "126.29"
+  },
+  {
+    "codigo": "38001A10118B100",
+    "descripcion": "ALTO RINC\u00d3N ESCUADRA BS 90x63 F3091-GLS BL PREMIUM",
+    "precio_venta": "141.64"
+  },
+  {
+    "codigo": "38001A01118B100",
+    "descripcion": "ALTO RINC\u00d3N ESCUADRA BS 90x63 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "127.29"
+  },
+  {
+    "codigo": "38001A11118B100",
+    "descripcion": "ALTO RINC\u00d3N ESCUADRA BS 90x63 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "142.64"
+  },
+  {
+    "codigo": "38001A00118C051",
+    "descripcion": "ALTO RINC\u00d3N CHAFL\u00c1N BS 70x63 IZ F3091-GLS BL",
+    "precio_venta": "88.09"
+  },
+  {
+    "codigo": "38001A10118C051",
+    "descripcion": "ALTO RINC\u00d3N CHAFL\u00c1N BS 70x63 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "91.65"
+  },
+  {
+    "codigo": "38001A00118C052",
+    "descripcion": "ALTO RINC\u00d3N CHAFL\u00c1N BS 70x63 DER F3091-GLS BL",
+    "precio_venta": "88.09"
+  },
+  {
+    "codigo": "38001A10118C052",
+    "descripcion": "ALTO RINC\u00d3N CHAFL\u00c1N BS 70x63 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "91.65"
+  },
+  {
+    "codigo": "38001A01118C051",
+    "descripcion": "ALTO RINC\u00d3N CHAFL\u00c1N BS 70x63 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "89.09"
+  },
+  {
+    "codigo": "38001A11118C051",
+    "descripcion": "ALTO RINC\u00d3N CHAFL\u00c1N BS 70x63 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "92.65"
+  },
+  {
+    "codigo": "38001A01118C052",
+    "descripcion": "ALTO RINC\u00d3N CHAFL\u00c1N BS 70x63 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "89.09"
+  },
+  {
+    "codigo": "38001A11118C052",
+    "descripcion": "ALTO RINC\u00d3N CHAFL\u00c1N BS 70x63 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "92.65"
+  },
+  {
+    "codigo": "38001A00118C101",
+    "descripcion": "ALTO RINC\u00d3N CHAFL\u00c1N BS 90x63 IZ F3091-GLS BL",
+    "precio_venta": "99.34"
+  },
+  {
+    "codigo": "38001A10118C101",
+    "descripcion": "ALTO RINC\u00d3N CHAFL\u00c1N BS 90x63 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "102.90"
+  },
+  {
+    "codigo": "38001A00118C102",
+    "descripcion": "ALTO RINC\u00d3N CHAFL\u00c1N BS 90x63 DER F3091-GLS BL",
+    "precio_venta": "99.34"
+  },
+  {
+    "codigo": "38001A10118C102",
+    "descripcion": "ALTO RINC\u00d3N CHAFL\u00c1N BS 90x63 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "102.90"
+  },
+  {
+    "codigo": "38001A01118C101",
+    "descripcion": "ALTO RINC\u00d3N CHAFL\u00c1N BS 90x63 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "100.34"
+  },
+  {
+    "codigo": "38001A11118C101",
+    "descripcion": "ALTO RINC\u00d3N CHAFL\u00c1N BS 90x63 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "103.90"
+  },
+  {
+    "codigo": "38001A01118C102",
+    "descripcion": "ALTO RINC\u00d3N CHAFL\u00c1N BS 90x63 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "100.34"
+  },
+  {
+    "codigo": "38001A11118C102",
+    "descripcion": "ALTO RINC\u00d3N CHAFL\u00c1N BS 90x63 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "103.90"
+  },
+  {
+    "codigo": "38001A00120A051",
+    "descripcion": "COLUMNA 2 PUERTAS BS 200x40 IZ F3091-GLS BL",
+    "precio_venta": "139.69"
+  },
+  {
+    "codigo": "38001A10120A051",
+    "descripcion": "COLUMNA 2 PUERTAS BS 200x40 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "149.35"
+  },
+  {
+    "codigo": "38001A00120A052",
+    "descripcion": "COLUMNA 2 PUERTAS BS 200x40 DER F3091-GLS BL",
+    "precio_venta": "139.69"
+  },
+  {
+    "codigo": "38001A10120A052",
+    "descripcion": "COLUMNA 2 PUERTAS BS 200x40 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "149.35"
+  },
+  {
+    "codigo": "38001A01120A051",
+    "descripcion": "COLUMNA 2 PUERTAS BS 200x40 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "140.69"
+  },
+  {
+    "codigo": "38001A11120A051",
+    "descripcion": "COLUMNA 2 PUERTAS BS 200x40 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "150.35"
+  },
+  {
+    "codigo": "38001A01120A052",
+    "descripcion": "COLUMNA 2 PUERTAS BS 200x40 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "140.69"
+  },
+  {
+    "codigo": "38001A11120A052",
+    "descripcion": "COLUMNA 2 PUERTAS BS 200x40 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "150.35"
+  },
+  {
+    "codigo": "38001A00120A101",
+    "descripcion": "COLUMNA 2 PUERTAS BS 200x45 IZ F3091-GLS BL",
+    "precio_venta": "147.02"
+  },
+  {
+    "codigo": "38001A10120A101",
+    "descripcion": "COLUMNA 2 PUERTAS BS 200x45 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "156.68"
+  },
+  {
+    "codigo": "38001A00120A102",
+    "descripcion": "COLUMNA 2 PUERTAS BS 200x45 DER F3091-GLS BL",
+    "precio_venta": "147.02"
+  },
+  {
+    "codigo": "38001A10120A102",
+    "descripcion": "COLUMNA 2 PUERTAS BS 200x45 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "156.68"
+  },
+  {
+    "codigo": "38001A01120A101",
+    "descripcion": "COLUMNA 2 PUERTAS BS 200x45 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "148.02"
+  },
+  {
+    "codigo": "38001A11120A101",
+    "descripcion": "COLUMNA 2 PUERTAS BS 200x45 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "157.68"
+  },
+  {
+    "codigo": "38001A01120A102",
+    "descripcion": "COLUMNA 2 PUERTAS BS 200x45 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "148.02"
+  },
+  {
+    "codigo": "38001A11120A102",
+    "descripcion": "COLUMNA 2 PUERTAS BS 200x45 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "157.68"
+  },
+  {
+    "codigo": "38001A00120A151",
+    "descripcion": "COLUMNA 2 PUERTAS BS 200x60 IZ F3091-GLS BL",
+    "precio_venta": "168.80"
+  },
+  {
+    "codigo": "38001A10120A151",
+    "descripcion": "COLUMNA 2 PUERTAS BS 200x60 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "178.46"
+  },
+  {
+    "codigo": "38001A00120A152",
+    "descripcion": "COLUMNA 2 PUERTAS BS 200x60 DER F3091-GLS BL",
+    "precio_venta": "168.80"
+  },
+  {
+    "codigo": "38001A10120A152",
+    "descripcion": "COLUMNA 2 PUERTAS BS 200x60 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "178.46"
+  },
+  {
+    "codigo": "38001A01120A151",
+    "descripcion": "COLUMNA 2 PUERTAS BS 200x60 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "169.80"
+  },
+  {
+    "codigo": "38001A11120A151",
+    "descripcion": "COLUMNA 2 PUERTAS BS 200x60 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "179.46"
+  },
+  {
+    "codigo": "38001A01120A152",
+    "descripcion": "COLUMNA 2 PUERTAS BS 200x60 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "169.80"
+  },
+  {
+    "codigo": "38001A11120A152",
+    "descripcion": "COLUMNA 2 PUERTAS BS 200x60 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "179.46"
+  },
+  {
+    "codigo": "38001A00120A201",
+    "descripcion": "COLUMNA 2 PUERTAS BS 220x40 IZ F3091-GLS BL",
+    "precio_venta": "152.65"
+  },
+  {
+    "codigo": "38001A10120A201",
+    "descripcion": "COLUMNA 2 PUERTAS BS 220x40 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "162.31"
+  },
+  {
+    "codigo": "38001A00120A202",
+    "descripcion": "COLUMNA 2 PUERTAS BS 220x40 DER F3091-GLS BL",
+    "precio_venta": "152.65"
+  },
+  {
+    "codigo": "38001A10120A202",
+    "descripcion": "COLUMNA 2 PUERTAS BS 220x40 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "162.31"
+  },
+  {
+    "codigo": "38001A01120A201",
+    "descripcion": "COLUMNA 2 PUERTAS BS 220x40 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "153.65"
+  },
+  {
+    "codigo": "38001A11120A201",
+    "descripcion": "COLUMNA 2 PUERTAS BS 220x40 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "163.31"
+  },
+  {
+    "codigo": "38001A01120A202",
+    "descripcion": "COLUMNA 2 PUERTAS BS 220x40 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "153.65"
+  },
+  {
+    "codigo": "38001A11120A202",
+    "descripcion": "COLUMNA 2 PUERTAS BS 220x40 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "163.31"
+  },
+  {
+    "codigo": "38001A00120A251",
+    "descripcion": "COLUMNA 2 PUERTAS BS 220x45 IZ F3091-GLS BL",
+    "precio_venta": "158.34"
+  },
+  {
+    "codigo": "38001A10120A251",
+    "descripcion": "COLUMNA 2 PUERTAS BS 220x45 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "168.00"
+  },
+  {
+    "codigo": "38001A00120A252",
+    "descripcion": "COLUMNA 2 PUERTAS BS 220x45 DER F3091-GLS BL",
+    "precio_venta": "158.34"
+  },
+  {
+    "codigo": "38001A10120A252",
+    "descripcion": "COLUMNA 2 PUERTAS BS 220x45 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "168.00"
+  },
+  {
+    "codigo": "38001A01120A251",
+    "descripcion": "COLUMNA 2 PUERTAS BS 220x45 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "159.34"
+  },
+  {
+    "codigo": "38001A11120A251",
+    "descripcion": "COLUMNA 2 PUERTAS BS 220x45 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "169.00"
+  },
+  {
+    "codigo": "38001A01120A252",
+    "descripcion": "COLUMNA 2 PUERTAS BS 220x45 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "159.34"
+  },
+  {
+    "codigo": "38001A11120A252",
+    "descripcion": "COLUMNA 2 PUERTAS BS 220x45 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "169.00"
+  },
+  {
+    "codigo": "38001A00120A301",
+    "descripcion": "COLUMNA 2 PUERTAS BS 220x60 IZ F3091-GLS BL",
+    "precio_venta": "182.76"
+  },
+  {
+    "codigo": "38001A10120A301",
+    "descripcion": "COLUMNA 2 PUERTAS BS 220x60 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "192.42"
+  },
+  {
+    "codigo": "38001A00120A302",
+    "descripcion": "COLUMNA 2 PUERTAS BS 220x60 DER F3091-GLS BL",
+    "precio_venta": "182.76"
+  },
+  {
+    "codigo": "38001A10120A302",
+    "descripcion": "COLUMNA 2 PUERTAS BS 220x60 DERF3091-GLS BL PREMIUM",
+    "precio_venta": "192.42"
+  },
+  {
+    "codigo": "38001A01120A301",
+    "descripcion": "COLUMNA 2 PUERTAS BS 220x60 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "183.76"
+  },
+  {
+    "codigo": "38001A11120A301",
+    "descripcion": "COLUMNA 2 PUERTAS BS 220x60 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "193.42"
+  },
+  {
+    "codigo": "38001A01120A302",
+    "descripcion": "COLUMNA 2 PUERTAS BS 220x60 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "183.76"
+  },
+  {
+    "codigo": "38001A11120A302",
+    "descripcion": "COLUMNA 2 PUERTAS BS 220x60 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "193.42"
+  },
+  {
+    "codigo": "38001A00121A050",
+    "descripcion": "ABATIBLE HK BS 30x60 F3091-GLS BL",
+    "precio_venta": "93.64"
+  },
+  {
+    "codigo": "38001A10121A050",
+    "descripcion": "ABATIBLE HK BS 30x60 F3091-GLS BL PREMIUM",
+    "precio_venta": "100.00"
+  },
+  {
+    "codigo": "38001A01121A050",
+    "descripcion": "ABATIBLE HK BS 30x60 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "94.64"
+  },
+  {
+    "codigo": "38001A11121A050",
+    "descripcion": "ABATIBLE HK BS 30x60 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "101.00"
+  },
+  {
+    "codigo": "38001A00121A100",
+    "descripcion": "ABATIBLE HK BS 40x60 F3091-GLS BL",
+    "precio_venta": "72.40"
+  },
+  {
+    "codigo": "38001A10121A100",
+    "descripcion": "ABATIBLE HK BS 40x60 F3091-GLS BL PREMIUM",
+    "precio_venta": "97.60"
+  },
+  {
+    "codigo": "38001A01121A100",
+    "descripcion": "ABATIBLE HK BS 40x60 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "73.40"
+  },
+  {
+    "codigo": "38001A11121A100",
+    "descripcion": "ABATIBLE HK BS 40x60 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "98.60"
+  },
+  {
+    "codigo": "38001A00121A150",
+    "descripcion": "ABATIBLE HK BS 45x60 F3091-GLS BL",
+    "precio_venta": "76.70"
+  },
+  {
+    "codigo": "38001A10121A150",
+    "descripcion": "ABATIBLE HK BS 45x60 F3091-GLS BL PREMIUM",
+    "precio_venta": "99.15"
+  },
+  {
+    "codigo": "38001A01121A150",
+    "descripcion": "ABATIBLE HK BS 45x60 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "77.70"
+  },
+  {
+    "codigo": "38001A11121A150",
+    "descripcion": "ABATIBLE HK BS 45x60 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "100.15"
+  },
+  {
+    "codigo": "38001A00121A200",
+    "descripcion": "ABATIBLE HK BS 45x90 F3091-GLS BL",
+    "precio_venta": "90.62"
+  },
+  {
+    "codigo": "38001A10121A200",
+    "descripcion": "ABATIBLE HK BS 45x90 F3091-GLS BL PREMIUM",
+    "precio_venta": "113.07"
+  },
+  {
+    "codigo": "38001A01121A200",
+    "descripcion": "ABATIBLE HK BS 45x90 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "91.62"
+  },
+  {
+    "codigo": "38001A11121A200",
+    "descripcion": "ABATIBLE HK BS 45x90 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "114.07"
+  },
+  {
+    "codigo": "38001A00121A250",
+    "descripcion": "ABATIBLE HK BS 45x120 F3091-GLS BL",
+    "precio_venta": "102.19"
+  },
+  {
+    "codigo": "38001A10121A250",
+    "descripcion": "ABATIBLE HK BS 45x120 F3091-GLS BL PREMIUM",
+    "precio_venta": "124.64"
+  },
+  {
+    "codigo": "38001A01121A250",
+    "descripcion": "ABATIBLE HK BS 45x120 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "103.19"
+  },
+  {
+    "codigo": "38001A11121A250",
+    "descripcion": "ABATIBLE HK BS 45x120 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "125.64"
+  },
+  {
+    "codigo": "38001A00121A300",
+    "descripcion": "ABATIBLE HK BS 60x60 F3091-GLS BL",
+    "precio_venta": "81.54"
+  },
+  {
+    "codigo": "38001A10121A300",
+    "descripcion": "ABATIBLE HK BS 60x60 F3091-GLS BL PREMIUM",
+    "precio_venta": "104.46"
+  },
+  {
+    "codigo": "38001A01121A300",
+    "descripcion": "ABATIBLE HK BS 60x60 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "82.54"
+  },
+  {
+    "codigo": "38001A11121A300",
+    "descripcion": "ABATIBLE HK BS 60x60 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "105.46"
+  },
+  {
+    "codigo": "38001A00121A350",
+    "descripcion": "ABATIBLE HK BS 70x70 F3091-GLS BL",
+    "precio_venta": "91.61"
+  },
+  {
+    "codigo": "38001A10121A350",
+    "descripcion": "ABATIBLE HK BS 70x70 F3091-GLS BL PREMIUM",
+    "precio_venta": "114.53"
+  },
+  {
+    "codigo": "38001A01121A350",
+    "descripcion": "ABATIBLE HK BS 70x70 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "92.61"
+  },
+  {
+    "codigo": "38001A11121A350",
+    "descripcion": "ABATIBLE HK BS 70x70 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "115.53"
+  },
+  {
+    "codigo": "38001A00121A400",
+    "descripcion": "ABATIBLE HK BS 70x80 F3091-GLS BL",
+    "precio_venta": "94.36"
+  },
+  {
+    "codigo": "38001A10121A400",
+    "descripcion": "ABATIBLE HK BS 70x80 F3091-GLS BL PREMIUM",
+    "precio_venta": "117.27"
+  },
+  {
+    "codigo": "38001A01121A400",
+    "descripcion": "ABATIBLE HK BS 70x80 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "95.36"
+  },
+  {
+    "codigo": "38001A11121A400",
+    "descripcion": "ABATIBLE HK BS 70x80 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "118.27"
+  },
+  {
+    "codigo": "38001A00121A450",
+    "descripcion": "ABATIBLE HK BS 70x90 F3091-GLS BL",
+    "precio_venta": "98.94"
+  },
+  {
+    "codigo": "38001A10121A450",
+    "descripcion": "ABATIBLE HK BS 70x90 F3091-GLS BL PREMIUM",
+    "precio_venta": "121.86"
+  },
+  {
+    "codigo": "38001A01121A450",
+    "descripcion": "ABATIBLE HK BS 70x90 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "99.94"
+  },
+  {
+    "codigo": "38001A11121A450",
+    "descripcion": "ABATIBLE HK BS 70x90 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "122.86"
+  },
+  {
+    "codigo": "38001A00121A500",
+    "descripcion": "ABATIBLE HK BS 70x100 F3091-GLS BL",
+    "precio_venta": "100.33"
+  },
+  {
+    "codigo": "38001A10121A500",
+    "descripcion": "ABATIBLE HK BS 70x100 F3091-GLS BL PREMIUM",
+    "precio_venta": "123.25"
+  },
+  {
+    "codigo": "38001A01121A500",
+    "descripcion": "ABATIBLE HK BS 70x100 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "101.33"
+  },
+  {
+    "codigo": "38001A11121A500",
+    "descripcion": "ABATIBLE HK BS 70x100 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "124.25"
+  },
+  {
+    "codigo": "38001A00121B050",
+    "descripcion": "ABATIBLE HF BS 70x60 F3091-GLS BL",
+    "precio_venta": "160.27"
+  },
+  {
+    "codigo": "38001A10121B050",
+    "descripcion": "ABATIBLE HF BS 70x60 F3091-GLS BL PREMIUM",
+    "precio_venta": "160.27"
+  },
+  {
+    "codigo": "38001A01121B050",
+    "descripcion": "ABATIBLE HF BS 70x60 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "161.27"
+  },
+  {
+    "codigo": "38001A11121B050",
+    "descripcion": "ABATIBLE HF BS 70x60 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "161.27"
+  },
+  {
+    "codigo": "38001A00121B100",
+    "descripcion": "ABATIBLE HF BS 70x70 F3091-GLS BL",
+    "precio_venta": "164.78"
+  },
+  {
+    "codigo": "38001A10121B100",
+    "descripcion": "ABATIBLE HF BS 70x70 F3091-GLS BL PREMIUM",
+    "precio_venta": "164.78"
+  },
+  {
+    "codigo": "38001A01121B100",
+    "descripcion": "ABATIBLE HF BS 70x70 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "165.78"
+  },
+  {
+    "codigo": "38001A11121B100",
+    "descripcion": "ABATIBLE HF BS 70x70 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "165.78"
+  },
+  {
+    "codigo": "38001A00121B150",
+    "descripcion": "ABATIBLE HF BS 70x80 F3091-GLS BL",
+    "precio_venta": "170.46"
+  },
+  {
+    "codigo": "38001A10121B150",
+    "descripcion": "ABATIBLE HF BS 70x80 F3091-GLS BL PREMIUM",
+    "precio_venta": "170.46"
+  },
+  {
+    "codigo": "38001A01121B150",
+    "descripcion": "ABATIBLE HF BS 70x80 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "171.46"
+  },
+  {
+    "codigo": "38001A11121B150",
+    "descripcion": "ABATIBLE HF BS 70x80 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "171.46"
+  },
+  {
+    "codigo": "38001A00121B200",
+    "descripcion": "ABATIBLE HF BS 70x90 F3091-GLS BL",
+    "precio_venta": "180.66"
+  },
+  {
+    "codigo": "38001A10121B200",
+    "descripcion": "ABATIBLE HF BS 70x90 F3091-GLS BL PREMIUM",
+    "precio_venta": "180.66"
+  },
+  {
+    "codigo": "38001A01121B200",
+    "descripcion": "ABATIBLE HF BS 70x90 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "181.66"
+  },
+  {
+    "codigo": "38001A11121B200",
+    "descripcion": "ABATIBLE HF BS 70x90 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "181.66"
+  },
+  {
+    "codigo": "38001A00121B250",
+    "descripcion": "ABATIBLE HF BS 70x100 F3091-GLS BL",
+    "precio_venta": "187.93"
+  },
+  {
+    "codigo": "38001A10121B250",
+    "descripcion": "ABATIBLE HF BS 70x100 F3091-GLS BL PREMIUM",
+    "precio_venta": "187.93"
+  },
+  {
+    "codigo": "38001A01121B250",
+    "descripcion": "ABATIBLE HF BS 70x100 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "188.93"
+  },
+  {
+    "codigo": "38001A11121B250",
+    "descripcion": "ABATIBLE HF BS 70x100 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "188.93"
+  },
+  {
+    "codigo": "38001A00121B300",
+    "descripcion": "ABATIBLE HF BS 90x60 F3091-GLS BL",
+    "precio_venta": "174.49"
+  },
+  {
+    "codigo": "38001A10121B300",
+    "descripcion": "ABATIBLE HF BS 90x60 F3091-GLS BL PREMIUM",
+    "precio_venta": "174.49"
+  },
+  {
+    "codigo": "38001A01121B300",
+    "descripcion": "ABATIBLE HF BS 90x60 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "175.49"
+  },
+  {
+    "codigo": "38001A11121B300",
+    "descripcion": "ABATIBLE HF BS 90x60 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "175.49"
+  },
+  {
+    "codigo": "38001A00121B350",
+    "descripcion": "ABATIBLE HF BS 90x70 F3091-GLS BL",
+    "precio_venta": "184.25"
+  },
+  {
+    "codigo": "38001A10121B350",
+    "descripcion": "ABATIBLE HF BS 90x70 F3091-GLS BL PREMIUM",
+    "precio_venta": "184.25"
+  },
+  {
+    "codigo": "38001A01121B350",
+    "descripcion": "ABATIBLE HF BS 90x70 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "185.25"
+  },
+  {
+    "codigo": "38001A11121B350",
+    "descripcion": "ABATIBLE HF BS 90x70 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "185.25"
+  },
+  {
+    "codigo": "38001A00121B400",
+    "descripcion": "ABATIBLE HF BS 90x80 F3091-GLS BL PREMIUM",
+    "precio_venta": "190.61"
+  },
+  {
+    "codigo": "38001A10121B400",
+    "descripcion": "ABATIBLE HF BS 90x80 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "196.97"
+  },
+  {
+    "codigo": "38001A01121B400",
+    "descripcion": "ABATIBLE HF BS 90x80 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "191.61"
+  },
+  {
+    "codigo": "38001A00121B450",
+    "descripcion": "ABATIBLE HF BS 90x90 F3091-GLS BL PREMIUM",
+    "precio_venta": "196.47"
+  },
+  {
+    "codigo": "38001A10121B450",
+    "descripcion": "ABATIBLE HF BS 90x90 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "202.83"
+  },
+  {
+    "codigo": "38001A01121B450",
+    "descripcion": "ABATIBLE HF BS 90x90 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "197.47"
+  },
+  {
+    "codigo": "38001A00121B500",
+    "descripcion": "ABATIBLE HF BS 90x100 F3091-GLS BL PREMIUM",
+    "precio_venta": "205.34"
+  },
+  {
+    "codigo": "38001A10121B500",
+    "descripcion": "ABATIBLE HF BS 90x100 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "211.70"
+  },
+  {
+    "codigo": "38001A01121B500",
+    "descripcion": "ABATIBLE HF BS 90x100 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "206.34"
+  },
+  {
+    "codigo": "38001A00122A051",
+    "descripcion": "ALTO 1 PUERTA BS 30x60 IZ F3091-GLS BL",
+    "precio_venta": "46.25"
+  },
+  {
+    "codigo": "38001A10122A051",
+    "descripcion": "ALTO 1 PUERTA BS 30x60 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "50.12"
+  },
+  {
+    "codigo": "38001A00122A052",
+    "descripcion": "ALTO 1 PUERTA BS 30x60 DER F3091-GLS BL",
+    "precio_venta": "46.25"
+  },
+  {
+    "codigo": "38001A11122A051",
+    "descripcion": "ALTO 1 PUERTA BS 30x60 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "51.12"
+  },
+  {
+    "codigo": "38001A01122A052",
+    "descripcion": "ALTO 1 PUERTA BS 30x60 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "47.25"
+  },
+  {
+    "codigo": "38001A11122A052",
+    "descripcion": "ALTO 1 PUERTA BS 30x60 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "51.12"
+  },
+  {
+    "codigo": "38001A00122A101",
+    "descripcion": "ALTO 1 PUERTA BS 40x60 IZ F3091-GLS BL",
+    "precio_venta": "50.22"
+  },
+  {
+    "codigo": "38001A10122A101",
+    "descripcion": "ALTO 1 PUERTA BS 40x60 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "54.08"
+  },
+  {
+    "codigo": "38001A00122A102",
+    "descripcion": "ALTO 1 PUERTA BS 40x60 DER F3091-GLS BL",
+    "precio_venta": "50.22"
+  },
+  {
+    "codigo": "38001A10122A102",
+    "descripcion": "ALTO 1 PUERTA BS 40x60 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "54.08"
+  },
+  {
+    "codigo": "38001A01122A101",
+    "descripcion": "ALTO 1 PUERTA BS 40x60 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "51.22"
+  },
+  {
+    "codigo": "38001A11122A101",
+    "descripcion": "ALTO 1 PUERTA BS 40x60 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "55.08"
+  },
+  {
+    "codigo": "38001A01122A102",
+    "descripcion": "ALTO 1 PUERTA BS 40x60 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "51.22"
+  },
+  {
+    "codigo": "38001A11122A102",
+    "descripcion": "ALTO 1 PUERTA BS 40x60 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "55.08"
+  },
+  {
+    "codigo": "38001A00122A151",
+    "descripcion": "ALTO 1 PUERTA BS 45x60 IZ F3091-GLS BL",
+    "precio_venta": "54.65"
+  },
+  {
+    "codigo": "38001A10122A151",
+    "descripcion": "ALTO 1 PUERTA BS 45x60 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "58.52"
+  },
+  {
+    "codigo": "38001A00122A152",
+    "descripcion": "ALTO 1 PUERTA BS 45x60 DER F3091-GLS BL",
+    "precio_venta": "54.65"
+  },
+  {
+    "codigo": "38001A10122A152",
+    "descripcion": "ALTO 1 PUERTA BS 45x60 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "58.52"
+  },
+  {
+    "codigo": "38001A01122A151",
+    "descripcion": "ALTO 1 PUERTA BS 45x60 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "55.65"
+  },
+  {
+    "codigo": "38001A11122A151",
+    "descripcion": "ALTO 1 PUERTA BS 45x60 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "59.52"
+  },
+  {
+    "codigo": "38001A01122A152",
+    "descripcion": "ALTO 1 PUERTA BS 45x60 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "55.65"
+  },
+  {
+    "codigo": "38001A11122A152",
+    "descripcion": "ALTO 1 PUERTA BS 45x60 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "59.52"
+  },
+  {
+    "codigo": "38001A00122A201",
+    "descripcion": "ALTO 1 PUERTA BS 60x60 IZ F3091-GLS BL",
+    "precio_venta": "59.49"
+  },
+  {
+    "codigo": "38001A10122A201",
+    "descripcion": "ALTO 1 PUERTA BS 60x60 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "63.36"
+  },
+  {
+    "codigo": "38001A00122A202",
+    "descripcion": "ALTO 1 PUERTA BS 60x60 DER F3091-GLS BL",
+    "precio_venta": "59.49"
+  },
+  {
+    "codigo": "38001A10122A202",
+    "descripcion": "ALTO 1 PUERTA BS 60x60 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "63.36"
+  },
+  {
+    "codigo": "38001A01122A201",
+    "descripcion": "ALTO 1 PUERTA BS 60x60 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "60.49"
+  },
+  {
+    "codigo": "38001A11122A201",
+    "descripcion": "ALTO 1 PUERTA BS 60x60 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "64.36"
+  },
+  {
+    "codigo": "38001A01122A202",
+    "descripcion": "ALTO 1 PUERTA BS 60x60 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "60.49"
+  },
+  {
+    "codigo": "38001A11122A202",
+    "descripcion": "ALTO 1 PUERTA BS 60x60 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "64.36"
+  },
+  {
+    "codigo": "38001A00122A251",
+    "descripcion": "ALTO 1 PUERTA BS 70x30 IZ F3091-GLS BL",
+    "precio_venta": "50.08"
+  },
+  {
+    "codigo": "38001A10122A251",
+    "descripcion": "ALTO 1 PUERTA BS 70x30 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "53.94"
+  },
+  {
+    "codigo": "38001A00122A252",
+    "descripcion": "ALTO 1 PUERTA BS 70x30 DER F3091-GLS BL",
+    "precio_venta": "50.08"
+  },
+  {
+    "codigo": "38001A10122A252",
+    "descripcion": "ALTO 1 PUERTA BS 70x30 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "53.94"
+  },
+  {
+    "codigo": "38001A01122A251",
+    "descripcion": "ALTO 1 PUERTA BS 70x30 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "51.08"
+  },
+  {
+    "codigo": "38001A11122A251",
+    "descripcion": "ALTO 1 PUERTA BS 70x30 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "54.94"
+  },
+  {
+    "codigo": "38001A01122A252",
+    "descripcion": "ALTO 1 PUERTA BS 70x30 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "51.08"
+  },
+  {
+    "codigo": "38001A11122A252",
+    "descripcion": "ALTO 1 PUERTA BS 70x30 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "54.94"
+  },
+  {
+    "codigo": "38001A00122A301",
+    "descripcion": "ALTO 1 PUERTA BS 70x35 IZ F3091-GLS BL",
+    "precio_venta": "52.41"
+  },
+  {
+    "codigo": "38001A10122A301",
+    "descripcion": "ALTO 1 PUERTA BS 70x35 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "56.27"
+  },
+  {
+    "codigo": "38001A00122A302",
+    "descripcion": "ALTO 1 PUERTA BS 70x35 DER F3091-GLS BL",
+    "precio_venta": "52.41"
+  },
+  {
+    "codigo": "38001A10122A302",
+    "descripcion": "ALTO 1 PUERTA BS 70x35 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "56.27"
+  },
+  {
+    "codigo": "38001A01122A301",
+    "descripcion": "ALTO 1 PUERTA BS 70x35 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "53.41"
+  },
+  {
+    "codigo": "38001A11122A301",
+    "descripcion": "ALTO 1 PUERTA BS 70x35 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "57.27"
+  },
+  {
+    "codigo": "38001A01122A302",
+    "descripcion": "ALTO 1 PUERTA BS 70x35 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "53.41"
+  },
+  {
+    "codigo": "38001A11122A302",
+    "descripcion": "ALTO 1 PUERTA BS 70x35 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "57.27"
+  },
+  {
+    "codigo": "38001A00122A351",
+    "descripcion": "ALTO 1 PUERTA BS 70x40 IZ F3091-GLS BL",
+    "precio_venta": "55.07"
+  },
+  {
+    "codigo": "38001A10122A351",
+    "descripcion": "ALTO 1 PUERTA BS 70x40 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "58.93"
+  },
+  {
+    "codigo": "38001A00122A352",
+    "descripcion": "ALTO 1 PUERTA BS 70x40 DER F3091-GLS BL",
+    "precio_venta": "55.07"
+  },
+  {
+    "codigo": "38001A10122A352",
+    "descripcion": "ALTO 1 PUERTA BS 70x40 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "58.93"
+  },
+  {
+    "codigo": "38001A01122A351",
+    "descripcion": "ALTO 1 PUERTA BS 70x40 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "56.07"
+  },
+  {
+    "codigo": "38001A11122A351",
+    "descripcion": "ALTO 1 PUERTA BS 70x40 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "59.93"
+  },
+  {
+    "codigo": "38001A01122A352",
+    "descripcion": "ALTO 1 PUERTA BS 70x40 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "56.07"
+  },
+  {
+    "codigo": "38001A11122A352",
+    "descripcion": "ALTO 1 PUERTA BS 70x40 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "59.93"
+  },
+  {
+    "codigo": "38001A00122A401",
+    "descripcion": "ALTO 1 PUERTA BS 70x45 IZ F3091-GLS BL",
+    "precio_venta": "58.01"
+  },
+  {
+    "codigo": "38001A10122A401",
+    "descripcion": "ALTO 1 PUERTA BS 70x45 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "61.87"
+  },
+  {
+    "codigo": "38001A00122A402",
+    "descripcion": "ALTO 1 PUERTA BS 70x45 DER F3091-GLS BL",
+    "precio_venta": "58.01"
+  },
+  {
+    "codigo": "38001A10122A402",
+    "descripcion": "ALTO 1 PUERTA BS 70x45 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "61.87"
+  },
+  {
+    "codigo": "38001A01122A401",
+    "descripcion": "ALTO 1 PUERTA BS 70x45 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "59.01"
+  },
+  {
+    "codigo": "38001A11122A401",
+    "descripcion": "ALTO 1 PUERTA BS 70x45 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "62.87"
+  },
+  {
+    "codigo": "38001A01122A402",
+    "descripcion": "ALTO 1 PUERTA BS 70x45 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "59.01"
+  },
+  {
+    "codigo": "38001A11122A402",
+    "descripcion": "ALTO 1 PUERTA BS 70x45 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "62.87"
+  },
+  {
+    "codigo": "38001A00122A451",
+    "descripcion": "ALTO 1 PUERTA BS 70x50 IZ F3091-GLS BL",
+    "precio_venta": "60.94"
+  },
+  {
+    "codigo": "38001A10122A451",
+    "descripcion": "ALTO 1 PUERTA BS 70x50 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "64.80"
+  },
+  {
+    "codigo": "38001A00122A452",
+    "descripcion": "ALTO 1 PUERTA BS 70x50 DER F3091-GLS BL",
+    "precio_venta": "60.94"
+  },
+  {
+    "codigo": "38001A10122A452",
+    "descripcion": "ALTO 1 PUERTA BS 70x50 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "64.80"
+  },
+  {
+    "codigo": "38001A01122A451",
+    "descripcion": "ALTO 1 PUERTA BS 70x50 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "61.94"
+  },
+  {
+    "codigo": "38001A11122A451",
+    "descripcion": "ALTO 1 PUERTA BS 70x50 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "65.80"
+  },
+  {
+    "codigo": "38001A01122A452",
+    "descripcion": "ALTO 1 PUERTA BS 70x50 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "61.94"
+  },
+  {
+    "codigo": "38001A11122A452",
+    "descripcion": "ALTO 1 PUERTA BS 70x50 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "65.80"
+  },
+  {
+    "codigo": "38001A00122A501",
+    "descripcion": "ALTO 1 PUERTA BS 70x60 IZ F3091-GLS BL",
+    "precio_venta": "65.56"
+  },
+  {
+    "codigo": "38001A10122A501",
+    "descripcion": "ALTO 1 PUERTA BS 70x60 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "69.42"
+  },
+  {
+    "codigo": "38001A00122A502",
+    "descripcion": "ALTO 1 PUERTA BS 70x60 DER F3091-GLS BL",
+    "precio_venta": "65.56"
+  },
+  {
+    "codigo": "38001A10122A502",
+    "descripcion": "ALTO 1 PUERTA BS 70x60 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "69.42"
+  },
+  {
+    "codigo": "38001A01122A501",
+    "descripcion": "ALTO 1 PUERTA BS 70x60 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "66.56"
+  },
+  {
+    "codigo": "38001A11122A501",
+    "descripcion": "ALTO 1 PUERTA BS 70x60 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "70.42"
+  },
+  {
+    "codigo": "38001A01122A502",
+    "descripcion": "ALTO 1 PUERTA BS 70x60 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "66.56"
+  },
+  {
+    "codigo": "38001A11122A502",
+    "descripcion": "ALTO 1 PUERTA BS 70x60 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "70.42"
+  },
+  {
+    "codigo": "38001A00122A551",
+    "descripcion": "ALTO 1 PUERTA BS 90x30 IZ F3091-GLS BL",
+    "precio_venta": "56.36"
+  },
+  {
+    "codigo": "38001A10122A551",
+    "descripcion": "ALTO 1 PUERTA BS 90x30 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "60.23"
+  },
+  {
+    "codigo": "38001A00122A552",
+    "descripcion": "ALTO 1 PUERTA BS 90x30 DER F3091-GLS BL",
+    "precio_venta": "56.36"
+  },
+  {
+    "codigo": "38001A10122A552",
+    "descripcion": "ALTO 1 PUERTA BS 90x30 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "60.23"
+  },
+  {
+    "codigo": "38001A01122A551",
+    "descripcion": "ALTO 1 PUERTA BS 90x30 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "57.36"
+  },
+  {
+    "codigo": "38001A11122A551",
+    "descripcion": "ALTO 1 PUERTA BS 90x30 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "61.23"
+  },
+  {
+    "codigo": "38001A01122A552",
+    "descripcion": "ALTO 1 PUERTA BS 90x30 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "57.36"
+  },
+  {
+    "codigo": "38001A11122A552",
+    "descripcion": "ALTO 1 PUERTA BS 90x30 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "61.23"
+  },
+  {
+    "codigo": "38001A00122A601",
+    "descripcion": "ALTO 1 PUERTA BS 90x35 IZ F3091-GLS BL",
+    "precio_venta": "59.19"
+  },
+  {
+    "codigo": "38001A10122A601",
+    "descripcion": "ALTO 1 PUERTA BS 90x35 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "63.06"
+  },
+  {
+    "codigo": "38001A00122A602",
+    "descripcion": "ALTO 1 PUERTA BS 90x35 DER F3091-GLS BL",
+    "precio_venta": "59.19"
+  },
+  {
+    "codigo": "38001A10122A602",
+    "descripcion": "ALTO 1 PUERTA BS 90x35 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "63.06"
+  },
+  {
+    "codigo": "38001A01122A601",
+    "descripcion": "ALTO 1 PUERTA BS 90x35 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "60.19"
+  },
+  {
+    "codigo": "38001A11122A601",
+    "descripcion": "ALTO 1 PUERTA BS 90x35 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "64.06"
+  },
+  {
+    "codigo": "38001A01122A602",
+    "descripcion": "ALTO 1 PUERTA BS 90x35 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "60.19"
+  },
+  {
+    "codigo": "38001A11122A602",
+    "descripcion": "ALTO 1 PUERTA BS 90x35 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "64.06"
+  },
+  {
+    "codigo": "38001A00122A651",
+    "descripcion": "ALTO 1 PUERTA BS 90x40 IZ F3091-GLS BL",
+    "precio_venta": "62.20"
+  },
+  {
+    "codigo": "38001A10122A651",
+    "descripcion": "ALTO 1 PUERTA BS 90x40 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "66.07"
+  },
+  {
+    "codigo": "38001A00122A652",
+    "descripcion": "ALTO 1 PUERTA BS 90x40 DER F3091-GLS BL",
+    "precio_venta": "62.20"
+  },
+  {
+    "codigo": "38001A10122A652",
+    "descripcion": "ALTO 1 PUERTA BS 90x40 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "66.07"
+  },
+  {
+    "codigo": "38001A01122A651",
+    "descripcion": "ALTO 1 PUERTA BS 90x40 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "63.20"
+  },
+  {
+    "codigo": "38001A11122A651",
+    "descripcion": "ALTO 1 PUERTA BS 90x40 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "67.07"
+  },
+  {
+    "codigo": "38001A01122A652",
+    "descripcion": "ALTO 1 PUERTA BS 90x40 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "63.20"
+  },
+  {
+    "codigo": "38001A11122A652",
+    "descripcion": "ALTO 1 PUERTA BS 90x40 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "67.07"
+  },
+  {
+    "codigo": "38001A00122A701",
+    "descripcion": "ALTO 1 PUERTA BS 90x45 IZ F3091-GLS BL",
+    "precio_venta": "65.48"
+  },
+  {
+    "codigo": "38001A10122A701",
+    "descripcion": "ALTO 1 PUERTA BS 90x45 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "69.34"
+  },
+  {
+    "codigo": "38001A00122A702",
+    "descripcion": "ALTO 1 PUERTA BS 90x45 DER F3091-GLS BL",
+    "precio_venta": "65.48"
+  },
+  {
+    "codigo": "38001A10122A702",
+    "descripcion": "ALTO 1 PUERTA BS 90x45 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "69.34"
+  },
+  {
+    "codigo": "38001A01122A701",
+    "descripcion": "ALTO 1 PUERTA BS 90x45 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "66.48"
+  },
+  {
+    "codigo": "38001A11122A701",
+    "descripcion": "ALTO 1 PUERTA BS 90x45 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "70.34"
+  },
+  {
+    "codigo": "38001A01122A702",
+    "descripcion": "ALTO 1 PUERTA BS 90x45 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "66.48"
+  },
+  {
+    "codigo": "38001A11122A702",
+    "descripcion": "ALTO 1 PUERTA BS 90x45 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "70.34"
+  },
+  {
+    "codigo": "38001A00122A751",
+    "descripcion": "ALTO 1 PUERTA BS 90x50 IZ F3091-GLS BL",
+    "precio_venta": "68.36"
+  },
+  {
+    "codigo": "38001A10122A751",
+    "descripcion": "ALTO 1 PUERTA BS 90x50 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "72.22"
+  },
+  {
+    "codigo": "38001A00122A752",
+    "descripcion": "ALTO 1 PUERTA BS 90x50 DER F3091-GLS BL",
+    "precio_venta": "68.36"
+  },
+  {
+    "codigo": "38001A10122A752",
+    "descripcion": "ALTO 1 PUERTA BS 90x50 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "72.22"
+  },
+  {
+    "codigo": "38001A01122A751",
+    "descripcion": "ALTO 1 PUERTA BS 90x50 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "69.36"
+  },
+  {
+    "codigo": "38001A11122A751",
+    "descripcion": "ALTO 1 PUERTA BS 90x50 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "73.22"
+  },
+  {
+    "codigo": "38001A01122A752",
+    "descripcion": "ALTO 1 PUERTA BS 90x50 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "69.36"
+  },
+  {
+    "codigo": "38001A11122A752",
+    "descripcion": "ALTO 1 PUERTA BS 90x50 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "73.22"
+  },
+  {
+    "codigo": "38001A00122A801",
+    "descripcion": "ALTO 1 PUERTA BS 90x60 IZ F3091-GLS BL",
+    "precio_venta": "74.66"
+  },
+  {
+    "codigo": "38001A10122A801",
+    "descripcion": "ALTO 1 PUERTA BS 90x60 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "78.52"
+  },
+  {
+    "codigo": "38001A00122A802",
+    "descripcion": "ALTO 1 PUERTA BS 90x60 DER F3091-GLS BL",
+    "precio_venta": "74.66"
+  },
+  {
+    "codigo": "38001A10122A802",
+    "descripcion": "ALTO 1 PUERTA BS 90x60 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "78.52"
+  },
+  {
+    "codigo": "38001A01122A801",
+    "descripcion": "ALTO 1 PUERTA BS 90x60 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "75.66"
+  },
+  {
+    "codigo": "38001A11122A801",
+    "descripcion": "ALTO 1 PUERTA BS 90x60 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "79.52"
+  },
+  {
+    "codigo": "38001A01122A802",
+    "descripcion": "ALTO 1 PUERTA BS 90x60 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "75.66"
+  },
+  {
+    "codigo": "38001A11122A802",
+    "descripcion": "ALTO 1 PUERTA BS 90x60 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "79.52"
+  },
+  {
+    "codigo": "38001A00122B050",
+    "descripcion": "ALTO 2 PUERTAS BS 70x70 F3091-GLS BL",
+    "precio_venta": "80.76"
+  },
+  {
+    "codigo": "38001A10122B050",
+    "descripcion": "ALTO 2 PUERTAS BS 70x70 F3091-GLS BL PREMIUM",
+    "precio_venta": "88.48"
+  },
+  {
+    "codigo": "38001A01122B050",
+    "descripcion": "ALTO 2 PUERTAS BS 70x70 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "81.76"
+  },
+  {
+    "codigo": "38001A11122B050",
+    "descripcion": "ALTO 2 PUERTAS BS 70x70 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "89.48"
+  },
+  {
+    "codigo": "38001A00122B100",
+    "descripcion": "ALTO 2 PUERTAS BS 70x80 F3091-GLS BL",
+    "precio_venta": "86.33"
+  },
+  {
+    "codigo": "38001A10122B100",
+    "descripcion": "ALTO 2 PUERTAS BS 70x80 F3091-GLS BL PREMIUM",
+    "precio_venta": "94.05"
+  },
+  {
+    "codigo": "38001A01122B100",
+    "descripcion": "ALTO 2 PUERTAS BS 70x80 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "87.33"
+  },
+  {
+    "codigo": "38001A11122B100",
+    "descripcion": "ALTO 2 PUERTAS BS 70x80 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "95.05"
+  },
+  {
+    "codigo": "38001A00122B150",
+    "descripcion": "ALTO 2 PUERTAS BS 70x90 F3091-GLS BL",
+    "precio_venta": "91.30"
+  },
+  {
+    "codigo": "38001A10122B150",
+    "descripcion": "ALTO 2 PUERTAS BS 70x90 F3091-GLS BL PREMIUM",
+    "precio_venta": "99.02"
+  },
+  {
+    "codigo": "38001A01122B150",
+    "descripcion": "ALTO 2 PUERTAS BS 70x90 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "92.30"
+  },
+  {
+    "codigo": "38001A11122B150",
+    "descripcion": "ALTO 2 PUERTAS BS 70x90 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "100.02"
+  },
+  {
+    "codigo": "38001A00122B200",
+    "descripcion": "ALTO 2 PUERTAS BS 70x100 F3091-GLS BL",
+    "precio_venta": "95.52"
+  },
+  {
+    "codigo": "38001A10122B200",
+    "descripcion": "ALTO 2 PUERTAS BS 70x100 F3091-GLS BL PREMIUM",
+    "precio_venta": "103.24"
+  },
+  {
+    "codigo": "38001A01122B200",
+    "descripcion": "ALTO 2 PUERTAS BS 70x100 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "96.52"
+  },
+  {
+    "codigo": "38001A11122B200",
+    "descripcion": "ALTO 2 PUERTAS BS 70x100 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "104.24"
+  },
+  {
+    "codigo": "38001A00122B250",
+    "descripcion": "ALTO 2 PUERTAS BS 90x70 F3091-GLS BL",
+    "precio_venta": "90.94"
+  },
+  {
+    "codigo": "38001A10122B250",
+    "descripcion": "ALTO 2 PUERTAS BS 90x70 F3091-GLS BL PREMIUM",
+    "precio_venta": "98.67"
+  },
+  {
+    "codigo": "38001A01122B250",
+    "descripcion": "ALTO 2 PUERTAS BS 90x70 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "91.94"
+  },
+  {
+    "codigo": "38001A11122B250",
+    "descripcion": "ALTO 2 PUERTAS BS 90x70 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "99.67"
+  },
+  {
+    "codigo": "38001A00122B300",
+    "descripcion": "ALTO 2 PUERTAS BS 90x80 F3091-GLS BL",
+    "precio_venta": "97.19"
+  },
+  {
+    "codigo": "38001A10122B300",
+    "descripcion": "ALTO 2 PUERTAS BS 90x80 F3091-GLS BL PREMIUM",
+    "precio_venta": "104.91"
+  },
+  {
+    "codigo": "38001A01122B300",
+    "descripcion": "ALTO 2 PUERTAS BS 90x80 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "98.19"
+  },
+  {
+    "codigo": "38001A11122B300",
+    "descripcion": "ALTO 2 PUERTAS BS 90x80 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "105.91"
+  },
+  {
+    "codigo": "38001A00122B350",
+    "descripcion": "ALTO 2 PUERTAS BS 90x90 F3091-GLS BL",
+    "precio_venta": "102.94"
+  },
+  {
+    "codigo": "38001A10122B350",
+    "descripcion": "ALTO 2 PUERTAS BS 90x90 F3091-GLS BL PREMIUM",
+    "precio_venta": "110.66"
+  },
+  {
+    "codigo": "38001A01122B350",
+    "descripcion": "ALTO 2 PUERTAS BS 90x90 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "103.94"
+  },
+  {
+    "codigo": "38001A11122B350",
+    "descripcion": "ALTO 2 PUERTAS BS 90x90 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "111.66"
+  },
+  {
+    "codigo": "38001A00122B400",
+    "descripcion": "ALTO 2 PUERTAS BS 90x100 F3091-GLS BL",
+    "precio_venta": "107.98"
+  },
+  {
+    "codigo": "38001A10122B400",
+    "descripcion": "ALTO 2 PUERTAS BS 90x100 F3091-GLS BL PREMIUM",
+    "precio_venta": "115.71"
+  },
+  {
+    "codigo": "38001A01122B400",
+    "descripcion": "ALTO 2 PUERTAS BS 90x100 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "108.98"
+  },
+  {
+    "codigo": "38001A11122B400",
+    "descripcion": "ALTO 2 PUERTAS BS 90x100 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "116.71"
+  },
+  {
+    "codigo": "38001A00123A051",
+    "descripcion": "PLATERO 1 PUERTA BS 70x60 IZ F3091-GLS BL",
+    "precio_venta": "79.82"
+  },
+  {
+    "codigo": "38001A10123A051",
+    "descripcion": "PLATERO 1 PUERTA BS 70x60 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "83.68"
+  },
+  {
+    "codigo": "38001A00123A052",
+    "descripcion": "PLATERO 1 PUERTA BS 70x60 DER F3091-GLS BL",
+    "precio_venta": "79.82"
+  },
+  {
+    "codigo": "38001A10123A052",
+    "descripcion": "PLATERO 1 PUERTA BS 70x60 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "83.68"
+  },
+  {
+    "codigo": "38001A01123A051",
+    "descripcion": "PLATERO 1 PUERTA BS 70x60 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "80.82"
+  },
+  {
+    "codigo": "38001A11123A051",
+    "descripcion": "PLATERO 1 PUERTA BS 70x60 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "84.68"
+  },
+  {
+    "codigo": "38001A01123A052",
+    "descripcion": "PLATERO 1 PUERTA BS 70x60 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "80.82"
+  },
+  {
+    "codigo": "38001A11123A052",
+    "descripcion": "PLATERO 1 PUERTA BS 70x60 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "84.68"
+  },
+  {
+    "codigo": "38001A00123A101",
+    "descripcion": "PLATERO 1 PUERTA BS 90x60 IZ F3091-GLS BL",
+    "precio_venta": "90.69"
+  },
+  {
+    "codigo": "38001A10123A101",
+    "descripcion": "PLATERO 1 PUERTA BS 90x60 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "94.55"
+  },
+  {
+    "codigo": "38001A00123A102",
+    "descripcion": "PLATERO 1 PUERTA BS 90x60 DER F3091-GLS BL",
+    "precio_venta": "90.69"
+  },
+  {
+    "codigo": "38001A10123A102",
+    "descripcion": "PLATERO 1 PUERTA BS 90x60 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "94.55"
+  },
+  {
+    "codigo": "38001A01123A101",
+    "descripcion": "PLATERO 1 PUERTA BS 90x60 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "91.69"
+  },
+  {
+    "codigo": "38001A11123A101",
+    "descripcion": "PLATERO 1 PUERTA BS 90x60 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "95.55"
+  },
+  {
+    "codigo": "38001A01123A102",
+    "descripcion": "PLATERO 1 PUERTA BS 90x60 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "91.69"
+  },
+  {
+    "codigo": "38001A11123A102",
+    "descripcion": "PLATERO 1 PUERTA BS 90x60 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "95.55"
+  },
+  {
+    "codigo": "38001A00123B050",
+    "descripcion": "PLATERO 2 PUERTAS BS 70x80 F3091-GLS BL",
+    "precio_venta": "98.82"
+  },
+  {
+    "codigo": "38001A10123B050",
+    "descripcion": "PLATERO 2 PUERTAS BS 70x80 F3091-GLS BL PREMIUM",
+    "precio_venta": "106.55"
+  },
+  {
+    "codigo": "38001A01123B050",
+    "descripcion": "PLATERO 2 PUERTAS BS 70x80 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "99.82"
+  },
+  {
+    "codigo": "38001A11123B050",
+    "descripcion": "PLATERO 2 PUERTAS BS 70x80 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "107.55"
+  },
+  {
+    "codigo": "38001A00123B100",
+    "descripcion": "PLATERO 2 PUERTAS BS 70x90 F3091-GLS BL",
+    "precio_venta": "102.95"
+  },
+  {
+    "codigo": "38001A10123B100",
+    "descripcion": "PLATERO 2 PUERTAS BS 70x90 F3091-GLS BL PREMIUM",
+    "precio_venta": "110.67"
+  },
+  {
+    "codigo": "38001A01123B100",
+    "descripcion": "PLATERO 2 PUERTAS BS 70x90 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "103.95"
+  },
+  {
+    "codigo": "38001A11123B100",
+    "descripcion": "PLATERO 2 PUERTAS BS 70x90 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "111.67"
+  },
+  {
+    "codigo": "38001A00123B150",
+    "descripcion": "PLATERO 2 PUERTAS BS 90x80 F3091-GLS BL",
+    "precio_venta": "112.88"
+  },
+  {
+    "codigo": "38001A10123B150",
+    "descripcion": "PLATERO 2 PUERTAS BS 90x80 F3091-GLS BL PREMIUM",
+    "precio_venta": "120.60"
+  },
+  {
+    "codigo": "38001A01123B150",
+    "descripcion": "PLATERO 2 PUERTAS BS 90x80 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "113.88"
+  },
+  {
+    "codigo": "38001A11123B150",
+    "descripcion": "PLATERO 2 PUERTAS BS 90x80 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "121.60"
+  },
+  {
+    "codigo": "38001A00123B200",
+    "descripcion": "PLATERO 2 PUERTAS BS 90x90 F3091-GLS BL",
+    "precio_venta": "118.49"
+  },
+  {
+    "codigo": "38001A10123B200",
+    "descripcion": "PLATERO 2 PUERTAS BS 90x90 F3091-GLS BL PREMIUM",
+    "precio_venta": "126.22"
+  },
+  {
+    "codigo": "38001A01123B200",
+    "descripcion": "PLATERO 2 PUERTAS BS 90x90 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "119.49"
+  },
+  {
+    "codigo": "38001A11123B200",
+    "descripcion": "PLATERO 2 PUERTAS BS 90x90 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "127.22"
+  },
+  {
+    "codigo": "38001A00124A051",
+    "descripcion": "ALTO TERMINAL BS 70x30 IZ F3091-GLS BL",
+    "precio_venta": "64.35"
+  },
+  {
+    "codigo": "38001A10124A051",
+    "descripcion": "ALTO TERMINAL BS 70x30 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "64.35"
+  },
+  {
+    "codigo": "38001A00124A052",
+    "descripcion": "ALTO TERMINAL BS 70x30 DER F3091-GLS BL",
+    "precio_venta": "64.35"
+  },
+  {
+    "codigo": "38001A10124A052",
+    "descripcion": "ALTO TERMINAL BS 70x30 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "64.35"
+  },
+  {
+    "codigo": "38001A01124A051",
+    "descripcion": "ALTO TERMINAL BS 70x30 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "65.35"
+  },
+  {
+    "codigo": "38001A11124A051",
+    "descripcion": "ALTO TERMINAL BS 70x30 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "65.35"
+  },
+  {
+    "codigo": "38001A01124A052",
+    "descripcion": "ALTO TERMINAL BS 70x30 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "65.35"
+  },
+  {
+    "codigo": "38001A11124A052",
+    "descripcion": "ALTO TERMINAL BS 70x30 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "65.35"
+  },
+  {
+    "codigo": "38001A00124A101",
+    "descripcion": "ALTO TERMINAL BS 90x30 IZ F3091-GLS BL",
+    "precio_venta": "72.33"
+  },
+  {
+    "codigo": "38001A10124A101",
+    "descripcion": "ALTO TERMINAL BS 90x30 IZ F3091-GLS BL PREMIUM",
+    "precio_venta": "72.33"
+  },
+  {
+    "codigo": "38001A00124A102",
+    "descripcion": "ALTO TERMINAL BS 90x30 DER F3091-GLS BL",
+    "precio_venta": "72.33"
+  },
+  {
+    "codigo": "38001A10124A102",
+    "descripcion": "ALTO TERMINAL BS 90x30 DER F3091-GLS BL PREMIUM",
+    "precio_venta": "72.33"
+  },
+  {
+    "codigo": "38001A01124A101",
+    "descripcion": "ALTO TERMINAL BS 90x30 IZ F3091-GLS BL C/TIRADOR",
+    "precio_venta": "73.33"
+  },
+  {
+    "codigo": "38001A11124A101",
+    "descripcion": "ALTO TERMINAL BS 90x30 IZ F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "73.33"
+  },
+  {
+    "codigo": "38001A01124A102",
+    "descripcion": "ALTO TERMINAL BS 90x30 DER F3091-GLS BL C/TIRADOR",
+    "precio_venta": "73.33"
+  },
+  {
+    "codigo": "38001A11124A102",
+    "descripcion": "ALTO TERMINAL BS 90x30 DER F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "73.33"
+  },
+  {
+    "codigo": "38001A00201C050",
+    "descripcion": "FREGADERO 2 CACEROLEROS (H-40) BS 80x60 F3091-GLS BL",
+    "precio_venta": "139.90"
+  },
+  {
+    "codigo": "38001A10201C050",
+    "descripcion": "FREGADERO 2 CACEROLEROS (H-40) BS 80x60 F3091-GLS BL PREMIUM",
+    "precio_venta": "170.88"
+  },
+  {
+    "codigo": "38001A01201C050",
+    "descripcion": "FREGADERO 2 CACEROLEROS (H-40) BS 80x60 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "140.90"
+  },
+  {
+    "codigo": "38001A11201C050",
+    "descripcion": "FREGADERO 2 CACEROLEROS (H-40) BS 80x60 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "171.88"
+  },
+  {
+    "codigo": "38001A00201C100",
+    "descripcion": "FREGADERO 2 CACEROLEROS (H-40) BS 80x70 F3091-GLS BL",
+    "precio_venta": "148.82"
+  },
+  {
+    "codigo": "38001A10201C100",
+    "descripcion": "FREGADERO 2 CACEROLEROS (H-40) BS 80x70 F3091-GLS BL PREMIUM",
+    "precio_venta": "179.80"
+  },
+  {
+    "codigo": "38001A01201C100",
+    "descripcion": "FREGADERO 2 CACEROLEROS (H-40) BS 80x70 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "149.82"
+  },
+  {
+    "codigo": "38001A11201C100",
+    "descripcion": "FREGADERO 2 CACEROLEROS (H-40) BS 80x70 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "180.80"
+  },
+  {
+    "codigo": "38001A00201C150",
+    "descripcion": "FREGADERO 2 CACEROLEROS (H-40) BS 80x80 F3091-GLS BL",
+    "precio_venta": "153.62"
+  },
+  {
+    "codigo": "38001A10201C150",
+    "descripcion": "FREGADERO 2 CACEROLEROS (H-40) BS 80x80 F3091-GLS BL PREMIUM",
+    "precio_venta": "184.60"
+  },
+  {
+    "codigo": "38001A01201C150",
+    "descripcion": "FREGADERO 2 CACEROLEROS (H-40) BS 80x80 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "154.62"
+  },
+  {
+    "codigo": "38001A11201C150",
+    "descripcion": "FREGADERO 2 CACEROLEROS (H-40) BS 80x80 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "185.60"
+  },
+  {
+    "codigo": "38001A00201C200",
+    "descripcion": "FREGADERO 2 CACEROLEROS (H-40) BS 80x90 F3091-GLS BL",
+    "precio_venta": "158.17"
+  },
+  {
+    "codigo": "38001A10201C200",
+    "descripcion": "FREGADERO 2 CACEROLEROS (H-40) BS 80x90 F3091-GLS BL PREMIUM",
+    "precio_venta": "189.15"
+  },
+  {
+    "codigo": "38001A01201C200",
+    "descripcion": "FREGADERO 2 CACEROLEROS (H-40) BS 80x90 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "159.17"
+  },
+  {
+    "codigo": "38001A11201C200",
+    "descripcion": "FREGADERO 2 CACEROLEROS (H-40) BS 80x90 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "190.15"
+  },
+  {
+    "codigo": "38001A00201C250",
+    "descripcion": "FREGADERO 2 CACEROLEROS (H-40) BS 80x100 F3091-GLS BL",
+    "precio_venta": "193.79"
+  },
+  {
+    "codigo": "38001A10201C250",
+    "descripcion": "FREGADERO 2 CACEROLEROS (H-40) BS 80x100 F3091-GLS BL PREMIUM",
+    "precio_venta": "200.15"
+  },
+  {
+    "codigo": "38001A01201C250",
+    "descripcion": "FREGADERO 2 CACEROLEROS (H-40) BS 80x100 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "194.79"
+  },
+  {
+    "codigo": "38001A11201C250",
+    "descripcion": "FREGADERO 2 CACEROLEROS (H-40) BS 80x100 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "201.15"
+  },
+  {
+    "codigo": "38001A00202D050",
+    "descripcion": "BAJO 1 CAJ\u00d3N 2 CACEROLEROS 16+32+32 BS 80x35 F3091-GLS BL",
+    "precio_venta": "180.72"
+  },
+  {
+    "codigo": "38001A10202D050",
+    "descripcion": "BAJO 1 CAJ\u00d3N 2 CACEROLEROS 16+32+32 BS 80x35 F3091-GLS BL PREMIUM",
+    "precio_venta": "217.96"
+  },
+  {
+    "codigo": "38001A01202D050",
+    "descripcion": "BAJO 1 CAJ\u00d3N 2 CACEROLEROS 16+32+32 BS 80x35 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "181.72"
+  },
+  {
+    "codigo": "38001A11202D050",
+    "descripcion": "BAJO 1 CAJ\u00d3N 2 CACEROLEROS 16+32+32 BS 80x35 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "218.96"
+  },
+  {
+    "codigo": "38001A00202D100",
+    "descripcion": "BAJO 1 CAJ\u00d3N 2 CACEROLEROS 16+32+32 BS 80x40 F3091-GLS BL",
+    "precio_venta": "183.34"
+  },
+  {
+    "codigo": "38001A10202D100",
+    "descripcion": "BAJO 1 CAJ\u00d3N 2 CACEROLEROS 16+32+32 BS 80x40 F3091-GLS BL PREMIUM",
+    "precio_venta": "220.57"
+  },
+  {
+    "codigo": "38001A01202D100",
+    "descripcion": "BAJO 1 CAJ\u00d3N 2 CACEROLEROS 16+32+32 BS 80x40 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "184.34"
+  },
+  {
+    "codigo": "38001A11202D100",
+    "descripcion": "BAJO 1 CAJ\u00d3N 2 CACEROLEROS 16+32+32 BS 80x40 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "221.57"
+  },
+  {
+    "codigo": "38001A00202D150",
+    "descripcion": "BAJO 1 CAJ\u00d3N 2 CACEROLEROS 16+32+32 BS 80x45 F3091-GLS BL",
+    "precio_venta": "192.95"
+  },
+  {
+    "codigo": "38001A10202D150",
+    "descripcion": "BAJO 1 CAJ\u00d3N 2 CACEROLEROS 16+32+32 BS 80x45 F3091-GLS BL PREMIUM",
+    "precio_venta": "230.18"
+  },
+  {
+    "codigo": "38001A00109F050",
+    "descripcion": "1 CAJON 2 CACEROLEROS BS 70x35 F3091-GL BL",
+    "precio_venta": "131.02"
+  },
+  {
+    "codigo": "38001A01202D150",
+    "descripcion": "BAJO 1 CAJ\u00d3N 2 CACEROLEROS 16+32+32 BS 80x45 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "193.95"
+  },
+  {
+    "codigo": "38001A11202D150",
+    "descripcion": "BAJO 1 CAJ\u00d3N 2 CACEROLEROS 16+32+32 BS 80x45 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "231.18"
+  },
+  {
+    "codigo": "38001A00202D200",
+    "descripcion": "BAJO 1 CAJ\u00d3N 2 CACEROLEROS 16+32+32 BS 80x50 F3091-GLS BL",
+    "precio_venta": "196.42"
+  },
+  {
+    "codigo": "38001A10202D200",
+    "descripcion": "BAJO 1 CAJ\u00d3N 2 CACEROLEROS 16+32+32 BS 80x50 F3091-GLS BL PREMIUM",
+    "precio_venta": "233.65"
+  },
+  {
+    "codigo": "38001A01202D200",
+    "descripcion": "BAJO 1 CAJ\u00d3N 2 CACEROLEROS 16+32+32 BS 80x50 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "197.42"
+  },
+  {
+    "codigo": "38001A11202D200",
+    "descripcion": "BAJO 1 CAJ\u00d3N 2 CACEROLEROS 16+32+32 BS 80x50 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "234.65"
+  },
+  {
+    "codigo": "38001A00202D250",
+    "descripcion": "BAJO 1 CAJ\u00d3N 2 CACEROLEROS 16+32+32 BS 80x60 F3091-GLS BL",
+    "precio_venta": "201.98"
+  },
+  {
+    "codigo": "38001A10202D250",
+    "descripcion": "BAJO 1 CAJ\u00d3N 2 CACEROLEROS 16+32+32 BS 80x60 F3091-GLS BL PREMIUM",
+    "precio_venta": "239.21"
+  },
+  {
+    "codigo": "38001A01202D250",
+    "descripcion": "BAJO 1 CAJ\u00d3N 2 CACEROLEROS 16+32+32 BS 80x60 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "202.98"
+  },
+  {
+    "codigo": "38001A11202D250",
+    "descripcion": "BAJO 1 CAJ\u00d3N 2 CACEROLEROS 16+32+32 BS 80x60 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "240.21"
+  },
+  {
+    "codigo": "38001A00202D300",
+    "descripcion": "BAJO 1 CAJ\u00d3N 2 CACEROLEROS 16+32+32 BS 80x70 F3091-GLS BL",
+    "precio_venta": "219.99"
+  },
+  {
+    "codigo": "38001A10202D300",
+    "descripcion": "BAJO 1 CAJ\u00d3N 2 CACEROLEROS 16+32+32 BS 80x70 F3091-GLS BL PREMIUM",
+    "precio_venta": "257.22"
+  },
+  {
+    "codigo": "38001A01202D300",
+    "descripcion": "BAJO 1 CAJ\u00d3N 2 CACEROLEROS 16+32+32 BS 80x70 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "220.99"
+  },
+  {
+    "codigo": "38001A11202D300",
+    "descripcion": "BAJO 1 CAJ\u00d3N 2 CACEROLEROS 16+32+32 BS 80x70 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "258.22"
+  },
+  {
+    "codigo": "38001A00202D350",
+    "descripcion": "BAJO 1 CAJ\u00d3N 2 CACEROLEROS 16+32+32 BS 80x80 F3091-GLS BL",
+    "precio_venta": "223.52"
+  },
+  {
+    "codigo": "38001A10202D350",
+    "descripcion": "BAJO 1 CAJ\u00d3N 2 CACEROLEROS 16+32+32 BS 80x80 F3091-GLS BL PREMIUM",
+    "precio_venta": "260.75"
+  },
+  {
+    "codigo": "38001A01202D350",
+    "descripcion": "BAJO 1 CAJ\u00d3N 2 CACEROLEROS 16+32+32 BS 80x80 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "224.52"
+  },
+  {
+    "codigo": "38001A11202D350",
+    "descripcion": "BAJO 1 CAJ\u00d3N 2 CACEROLEROS 16+32+32 BS 80x80 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "261.75"
+  },
+  {
+    "codigo": "38001A00202D400",
+    "descripcion": "BAJO 1 CAJ\u00d3N 2 CACEROLEROS 16+32+32 BS 80x90 F3091-GLS BL",
+    "precio_venta": "229.08"
+  },
+  {
+    "codigo": "38001A10202D400",
+    "descripcion": "BAJO 1 CAJ\u00d3N 2 CACEROLEROS 16+32+32 BS 80x90 F3091-GLS BL PREMIUM",
+    "precio_venta": "266.31"
+  },
+  {
+    "codigo": "38001A01202D400",
+    "descripcion": "BAJO 1 CAJ\u00d3N 2 CACEROLEROS 16+32+32 BS 80x90 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "230.08"
+  },
+  {
+    "codigo": "38001A11202D400",
+    "descripcion": "BAJO 1 CAJ\u00d3N 2 CACEROLEROS 16+32+32 BS 80x90 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "267.31"
+  },
+  {
+    "codigo": "38001A00202D450",
+    "descripcion": "BAJO 1 CAJ\u00d3N 2 CACEROLEROS 16+32+32 BS 80x100 F3091-GLS BL",
+    "precio_venta": "242.22"
+  },
+  {
+    "codigo": "38001A10202D450",
+    "descripcion": "BAJO 1 CAJ\u00d3N 2 CACEROLEROS 16+32+32 BS 80x100 F3091-GLS BL PREMIUM",
+    "precio_venta": "279.45"
+  },
+  {
+    "codigo": "38001A01202D450",
+    "descripcion": "BAJO 1 CAJ\u00d3N 2 CACEROLEROS 16+32+32 BS 80x100 F3091-GLS BL",
+    "precio_venta": "243.22"
+  },
+  {
+    "codigo": "38001A11202D450",
+    "descripcion": "BAJO 1 CAJ\u00d3N 2 CACEROLEROS 16+32+32 BS 80x100 F3091-GLS BL PREMIUM",
+    "precio_venta": "280.45"
+  },
+  {
+    "codigo": "38001A00202E050",
+    "descripcion": "BAJO 2 CACEROLEROS 40+40 BS 80x35 F3091-GLS BL",
+    "precio_venta": "121.49"
+  },
+  {
+    "codigo": "38001A10202E050",
+    "descripcion": "BAJO 2 CACEROLEROS 40+40 BS 80x35 F3091-GLS BL PREMIUM",
+    "precio_venta": "148.09"
+  },
+  {
+    "codigo": "38001A01202E050",
+    "descripcion": "BAJO 2 CACEROLEROS 40+40 BS 80x35 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "122.49"
+  },
+  {
+    "codigo": "38001A11202E050",
+    "descripcion": "BAJO 2 CACEROLEROS 40+40 BS 80x35 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "149.09"
+  },
+  {
+    "codigo": "38001A00202E100",
+    "descripcion": "BAJO 2 CACEROLEROS 40+40 BS 80x40 F3091-GLS BL",
+    "precio_venta": "124.19"
+  },
+  {
+    "codigo": "38001A10202E100",
+    "descripcion": "BAJO 2 CACEROLEROS 40+40 BS 80x40 F3091-GLS BL PREMIUM",
+    "precio_venta": "150.79"
+  },
+  {
+    "codigo": "38001A01202E100",
+    "descripcion": "BAJO 2 CACEROLEROS 40+40 BS 80x40 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "125.19"
+  },
+  {
+    "codigo": "38001A11202E100",
+    "descripcion": "BAJO 2 CACEROLEROS 40+40 BS 80x40 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "151.79"
+  },
+  {
+    "codigo": "38001A00202E150",
+    "descripcion": "BAJO 2 CACEROLEROS 40+40 BS 80x45 F3091-GLS BL",
+    "precio_venta": "131.07"
+  },
+  {
+    "codigo": "38001A10202E150",
+    "descripcion": "BAJO 2 CACEROLEROS 40+40 BS 80x45 F3091-GLS BL PREMIUM",
+    "precio_venta": "157.67"
+  },
+  {
+    "codigo": "38001A01202E150",
+    "descripcion": "BAJO 2 CACEROLEROS 40+40 BS 80x45 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "132.07"
+  },
+  {
+    "codigo": "38001A11202E150",
+    "descripcion": "BAJO 2 CACEROLEROS 40+40 BS 80x45 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "158.67"
+  },
+  {
+    "codigo": "38001A00202E200",
+    "descripcion": "BAJO 2 CACEROLEROS 40+40 BS 80x50 F3091-GLS BL",
+    "precio_venta": "134.21"
+  },
+  {
+    "codigo": "38001A10202E200",
+    "descripcion": "BAJO 2 CACEROLEROS 40+40 BS 80x50 F3091-GLS BL PREMIUM",
+    "precio_venta": "160.81"
+  },
+  {
+    "codigo": "38001A01202E200",
+    "descripcion": "BAJO 2 CACEROLEROS 40+40 BS 80x50 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "135.21"
+  },
+  {
+    "codigo": "38001A11202E200",
+    "descripcion": "BAJO 2 CACEROLEROS 40+40 BS 80x50 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "161.81"
+  },
+  {
+    "codigo": "38001A00202E250",
+    "descripcion": "BAJO 2 CACEROLEROS 40+40 BS 80x60 F3091-GLS BL",
+    "precio_venta": "139.18"
+  },
+  {
+    "codigo": "38001A10202E250",
+    "descripcion": "BAJO 2 CACEROLEROS 40+40 BS 80x60 F3091-GLS BL PREMIUM",
+    "precio_venta": "165.78"
+  },
+  {
+    "codigo": "38001A01202E250",
+    "descripcion": "BAJO 2 CACEROLEROS 40+40 BS 80x60 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "140.18"
+  },
+  {
+    "codigo": "38001A11202E250",
+    "descripcion": "BAJO 2 CACEROLEROS 40+40 BS 80x60 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "166.78"
+  },
+  {
+    "codigo": "38001A00202E300",
+    "descripcion": "BAJO 2 CACEROLEROS 40+40 BS 80x70 F3091-GLS BL",
+    "precio_venta": "149.09"
+  },
+  {
+    "codigo": "38001A10202E300",
+    "descripcion": "BAJO 2 CACEROLEROS 40+40 BS 80x70 F3091-GLS BL PREMIUM",
+    "precio_venta": "175.69"
+  },
+  {
+    "codigo": "38001A01202E300",
+    "descripcion": "BAJO 2 CACEROLEROS 40+40 BS 80x70 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "150.09"
+  },
+  {
+    "codigo": "38001A11202E300",
+    "descripcion": "BAJO 2 CACEROLEROS 40+40 BS 80x70 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "176.69"
+  },
+  {
+    "codigo": "38001A00202E350",
+    "descripcion": "BAJO 2 CACEROLEROS 40+40 BS 80x80 F3091-GLS BL",
+    "precio_venta": "155.05"
+  },
+  {
+    "codigo": "38001A10202E350",
+    "descripcion": "BAJO 2 CACEROLEROS 40+40 BS 80x80 F3091-GLS BL PREMIUM",
+    "precio_venta": "181.65"
+  },
+  {
+    "codigo": "38001A01202E350",
+    "descripcion": "BAJO 2 CACEROLEROS 40+40 BS 80x80 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "156.05"
+  },
+  {
+    "codigo": "38001A11202E350",
+    "descripcion": "BAJO 2 CACEROLEROS 40+40 BS 80x80 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "182.65"
+  },
+  {
+    "codigo": "38001A00202E400",
+    "descripcion": "BAJO 2 CACEROLEROS 40+40 BS 80x90 F3091-GLS BL",
+    "precio_venta": "160.32"
+  },
+  {
+    "codigo": "38001A10202E400",
+    "descripcion": "BAJO 2 CACEROLEROS 40+40 BS 80x90 F3091-GLS BL PREMIUM",
+    "precio_venta": "186.92"
+  },
+  {
+    "codigo": "38001A01202E400",
+    "descripcion": "BAJO 2 CACEROLEROS 40+40 BS 80x90 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "161.32"
+  },
+  {
+    "codigo": "38001A11202E400",
+    "descripcion": "BAJO 2 CACEROLEROS 40+40 BS 80x90 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "187.92"
+  },
+  {
+    "codigo": "38001A00202E450",
+    "descripcion": "BAJO 2 CACEROLEROS 40+40 BS 80x100 F3091-GLS BL",
+    "precio_venta": "173.79"
+  },
+  {
+    "codigo": "38001A10202E450",
+    "descripcion": "BAJO 2 CACEROLEROS 40+40 BS 80x100 F3091-GLS BL PREMIUM",
+    "precio_venta": "200.38"
+  },
+  {
+    "codigo": "38001A01202E450",
+    "descripcion": "BAJO 2 CACEROLEROS 40+40 BS 80x100 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "174.79"
+  },
+  {
+    "codigo": "38001A11202E450",
+    "descripcion": "BAJO 2 CACEROLEROS 40+40 BS 80x100 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "201.38"
+  },
+  {
+    "codigo": "38001A00206A050",
+    "descripcion": "PLACA 1 CAJ\u00d3N 2 CACEROLEROS BS 80x60 F3091-GLS BL",
+    "precio_venta": "211.63"
+  },
+  {
+    "codigo": "38001A10206A050",
+    "descripcion": "PLACA 1 CAJ\u00d3N 2 CACEROLEROS BS 80x60 F3091-GLS BL PREMIUM",
+    "precio_venta": "217.99"
+  },
+  {
+    "codigo": "38001A01206A050",
+    "descripcion": "PLACA 1 CAJ\u00d3N 2 CACEROLEROS BS 80x60 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "212.63"
+  },
+  {
+    "codigo": "38001A11206A050",
+    "descripcion": "PLACA 1 CAJ\u00d3N 2 CACEROLEROS BS 80x60 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "218.99"
+  },
+  {
+    "codigo": "38001A00206A100",
+    "descripcion": "PLACA 1 CAJ\u00d3N 2 CACEROLEROS BS 80x70 F3091-GLS BL",
+    "precio_venta": "191.42"
+  },
+  {
+    "codigo": "38001A10206A100",
+    "descripcion": "PLACA 1 CAJ\u00d3N 2 CACEROLEROS BS 80x70 F3091-GLS BL PREMIUM",
+    "precio_venta": "228.66"
+  },
+  {
+    "codigo": "38001A01206A100",
+    "descripcion": "PLACA 1 CAJ\u00d3N 2 CACEROLEROS BS 80x70 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "192.42"
+  },
+  {
+    "codigo": "38001A11206A100",
+    "descripcion": "PLACA 1 CAJ\u00d3N 2 CACEROLEROS BS 80x70 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "229.66"
+  },
+  {
+    "codigo": "38001A00206A150",
+    "descripcion": "PLACA 1 CAJ\u00d3N 2 CACEROLEROS BS 80x80 F3091-GLS BL",
+    "precio_venta": "197.00"
+  },
+  {
+    "codigo": "38001A10206A150",
+    "descripcion": "PLACA 1 CAJ\u00d3N 2 CACEROLEROS BS 80x80 F3091-GLS BL PREMIUM",
+    "precio_venta": "234.23"
+  },
+  {
+    "codigo": "38001A01206A150",
+    "descripcion": "PLACA 1 CAJ\u00d3N 2 CACEROLEROS BS 80x80 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "198.00"
+  },
+  {
+    "codigo": "38001A11206A150",
+    "descripcion": "PLACA 1 CAJ\u00d3N 2 CACEROLEROS BS 80x80 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "235.23"
+  },
+  {
+    "codigo": "38001A00206A200",
+    "descripcion": "PLACA 1 CAJ\u00d3N 2 CACEROLEROS BS 80x90 F3091-GLS BL",
+    "precio_venta": "202.23"
+  },
+  {
+    "codigo": "38001A10206A200",
+    "descripcion": "PLACA 1 CAJ\u00d3N 2 CACEROLEROS BS 80x90 F3091-GLS BL PREMIUM",
+    "precio_venta": "239.46"
+  },
+  {
+    "codigo": "38001A01206A200",
+    "descripcion": "PLACA 1 CAJ\u00d3N 2 CACEROLEROS BS 80x90 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "203.23"
+  },
+  {
+    "codigo": "38001A11206A200",
+    "descripcion": "PLACA 1 CAJ\u00d3N 2 CACEROLEROS BS 80x90 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "240.46"
+  },
+  {
+    "codigo": "38001A00206A250",
+    "descripcion": "PLACA 1 CAJ\u00d3N 2 CACEROLEROS BS 80x100 F3091-GLS BL",
+    "precio_venta": "213.98"
+  },
+  {
+    "codigo": "38001A10206A250",
+    "descripcion": "PLACA 1 CAJ\u00d3N 2 CACEROLEROS BS 80x100 F3091-GLS BL PREMIUM",
+    "precio_venta": "251.21"
+  },
+  {
+    "codigo": "38001A01206A250",
+    "descripcion": "PLACA 1 CAJ\u00d3N 2 CACEROLEROS BS 80x100 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "214.98"
+  },
+  {
+    "codigo": "38001A11206A250",
+    "descripcion": "PLACA 1 CAJ\u00d3N 2 CACEROLEROS BS 80x100 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "252.21"
+  },
+  {
+    "codigo": "38001A00206B050",
+    "descripcion": "PLACA 2 CACEROLEROS BS 80x60 F3091-GLS BL",
+    "precio_venta": "134.65"
+  },
+  {
+    "codigo": "38001A10206B050",
+    "descripcion": "PLACA 2 CACEROLEROS BS 80x60 F3091-GLS BL PREMIUM",
+    "precio_venta": "161.25"
+  },
+  {
+    "codigo": "38001A01206B050",
+    "descripcion": "PLACA 2 CACEROLEROS BS 80x60 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "135.65"
+  },
+  {
+    "codigo": "38001A11206B050",
+    "descripcion": "PLACA 2 CACEROLEROS BS 80x60 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "162.25"
+  },
+  {
+    "codigo": "38001A00206B100",
+    "descripcion": "PLACA 2 CACEROLEROS BS 80x70 F3091-GLS BL",
+    "precio_venta": "143.57"
+  },
+  {
+    "codigo": "38001A10206B100",
+    "descripcion": "PLACA 2 CACEROLEROS BS 80x70 F3091-GLS BL PREMIUM",
+    "precio_venta": "170.17"
+  },
+  {
+    "codigo": "38001A01206B100",
+    "descripcion": "PLACA 2 CACEROLEROS BS 80x70 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "144.57"
+  },
+  {
+    "codigo": "38001A11206B100",
+    "descripcion": "PLACA 2 CACEROLEROS BS 80x70 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "171.17"
+  },
+  {
+    "codigo": "38001A00206B150",
+    "descripcion": "PLACA 2 CACEROLEROS BS 80x80 F3091-GLS BL",
+    "precio_venta": "148.37"
+  },
+  {
+    "codigo": "38001A10206B150",
+    "descripcion": "PLACA 2 CACEROLEROS BS 80x80 F3091-GLS BL PREMIUM",
+    "precio_venta": "174.97"
+  },
+  {
+    "codigo": "38001A01206B150",
+    "descripcion": "PLACA 2 CACEROLEROS BS 80x80 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "149.37"
+  },
+  {
+    "codigo": "38001A11206B150",
+    "descripcion": "PLACA 2 CACEROLEROS BS 80x80 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "175.97"
+  },
+  {
+    "codigo": "38001A00206B200",
+    "descripcion": "PLACA 2 CACEROLEROS BS 80x90 F3091-GLS BL",
+    "precio_venta": "152.92"
+  },
+  {
+    "codigo": "38001A10206B200",
+    "descripcion": "PLACA 2 CACEROLEROS BS 80x90 F3091-GLS BL PREMIUM",
+    "precio_venta": "179.52"
+  },
+  {
+    "codigo": "38001A01206B200",
+    "descripcion": "PLACA 2 CACEROLEROS BS 80x90 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "153.92"
+  },
+  {
+    "codigo": "38001A11206B200",
+    "descripcion": "PLACA 2 CACEROLEROS BS 80x90 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "180.52"
+  },
+  {
+    "codigo": "38001A00206B250",
+    "descripcion": "PLACA 2 CACEROLEROS BS 80x100 F3091-GLS BL",
+    "precio_venta": "165.26"
+  },
+  {
+    "codigo": "38001A10206B250",
+    "descripcion": "PLACA 2 CACEROLEROS BS 80x100 F3091-GLS BL PREMIUM",
+    "precio_venta": "191.86"
+  },
+  {
+    "codigo": "38001A01206B250",
+    "descripcion": "PLACA 2 CACEROLEROS BS 80x100 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "166.26"
+  },
+  {
+    "codigo": "38001A11206B250",
+    "descripcion": "PLACA 2 CACEROLEROS BS 80x100 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "192.86"
+  },
+  {
+    "codigo": "38001A00110A050",
+    "descripcion": "PLACA 1 CAJ\u00d3N 2 CACEROLEROS BS 70x60 F3091-GLS BL",
+    "precio_venta": "170.93"
+  },
+  {
+    "codigo": "38001A10110A050",
+    "descripcion": "PLACA 1 CAJ\u00d3N 2 CACEROLEROS BS 70x60 F3091-GLS BL PREMIUM",
+    "precio_venta": "208.17"
+  },
+  {
+    "codigo": "38001A01110A050",
+    "descripcion": "PLACA 1 CAJ\u00d3N 2 CACEROLEROS BS 70x60 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "171.93"
+  },
+  {
+    "codigo": "38001A11110A050",
+    "descripcion": "PLACA 1 CAJ\u00d3N 2 CACEROLEROS BS 70x60 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "209.17"
+  },
+  {
+    "codigo": "38001A00110A100",
+    "descripcion": "PLACA 1 CAJ\u00d3N 2 CACEROLEROS BS 70x70 F3091-GLS BL",
+    "precio_venta": "187.49"
+  },
+  {
+    "codigo": "38001A10110A100",
+    "descripcion": "PLACA 1 CAJ\u00d3N 2 CACEROLEROS BS 70x70 F3091-GLS BL PREMIUM",
+    "precio_venta": "224.73"
+  },
+  {
+    "codigo": "38001A01110A100",
+    "descripcion": "PLACA 1 CAJ\u00d3N 2 CACEROLEROS BS 70x70 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "188.49"
+  },
+  {
+    "codigo": "38001A11110A100",
+    "descripcion": "PLACA 1 CAJ\u00d3N 2 CACEROLEROS BS 70x70 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "225.73"
+  },
+  {
+    "codigo": "38001A00110A150",
+    "descripcion": "PLACA 1 CAJ\u00d3N 2 CACEROLEROS BS 70x80 F3091-GLS BL",
+    "precio_venta": "192.61"
+  },
+  {
+    "codigo": "38001A10110A150",
+    "descripcion": "PLACA 1 CAJ\u00d3N 2 CACEROLEROS BS 70x80 F3091-GLS BL PREMIUM",
+    "precio_venta": "229.85"
+  },
+  {
+    "codigo": "38001A01110A150",
+    "descripcion": "PLACA 1 CAJ\u00d3N 2 CACEROLEROS BS 70x80 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "193.61"
+  },
+  {
+    "codigo": "38001A11110A150",
+    "descripcion": "PLACA 1 CAJ\u00d3N 2 CACEROLEROS BS 70x80 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "230.85"
+  },
+  {
+    "codigo": "38001A00110A200",
+    "descripcion": "PLACA 1 CAJ\u00d3N 2 CACEROLEROS BS 70x90 F3091-GLS BL",
+    "precio_venta": "197.40"
+  },
+  {
+    "codigo": "38001A10110A200",
+    "descripcion": "PLACA 1 CAJ\u00d3N 2 CACEROLEROS BS 70x90 F3091-GLS BL PREMIUM",
+    "precio_venta": "234.63"
+  },
+  {
+    "codigo": "38001A01110A200",
+    "descripcion": "PLACA 1 CAJ\u00d3N 2 CACEROLEROS BS 70x90 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "198.40"
+  },
+  {
+    "codigo": "38001A11110A200",
+    "descripcion": "PLACA 1 CAJ\u00d3N 2 CACEROLEROS BS 70x90 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "235.63"
+  },
+  {
+    "codigo": "38001A00110A250",
+    "descripcion": "PLACA 1 CAJ\u00d3N 2 CACEROLEROS BS 70x100 F3091-GLS BL",
+    "precio_venta": "209.35"
+  },
+  {
+    "codigo": "38001A10110A250",
+    "descripcion": "PLACA 1 CAJ\u00d3N 2 CACEROLEROS BS 70x100 F3091-GLS BL PREMIUM",
+    "precio_venta": "246.58"
+  },
+  {
+    "codigo": "38001A01110A250",
+    "descripcion": "PLACA 1 CAJ\u00d3N 2 CACEROLEROS BS 70x100 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "210.35"
+  },
+  {
+    "codigo": "38001A11110A250",
+    "descripcion": "PLACA 1 CAJ\u00d3N 2 CACEROLEROS BS 70x100 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "247.58"
+  },
+  {
+    "codigo": "38001A00110B050",
+    "descripcion": "PLACA 2 CACEROLEROS BS 70x60 F3091-GLS BL",
+    "precio_venta": "131.18"
+  },
+  {
+    "codigo": "38001A10110B050",
+    "descripcion": "PLACA 2 CACEROLEROS BS 70x60 F3091-GLS BL PREMIUM",
+    "precio_venta": "157.78"
+  },
+  {
+    "codigo": "38001A01110B050",
+    "descripcion": "PLACA 2 CACEROLEROS BS 70x60 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "132.18"
+  },
+  {
+    "codigo": "38001A11110B050",
+    "descripcion": "PLACA 2 CACEROLEROS BS 70x60 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "158.78"
+  },
+  {
+    "codigo": "38001A00110B100",
+    "descripcion": "PLACA 2 CACEROLEROS BS 70x70 F3091-GLS BL",
+    "precio_venta": "139.64"
+  },
+  {
+    "codigo": "38001A10110B100",
+    "descripcion": "PLACA 2 CACEROLEROS BS 70x70 F3091-GLS BL PREMIUM",
+    "precio_venta": "166.24"
+  },
+  {
+    "codigo": "38001A01110B100",
+    "descripcion": "PLACA 2 CACEROLEROS BS 70x70 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "140.64"
+  },
+  {
+    "codigo": "38001A11110B100",
+    "descripcion": "PLACA 2 CACEROLEROS BS 70x70 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "167.24"
+  },
+  {
+    "codigo": "38001A00110B150",
+    "descripcion": "PLACA 2 CACEROLEROS BS 70x80 F3091-GLS BL",
+    "precio_venta": "143.98"
+  },
+  {
+    "codigo": "38001A10110B150",
+    "descripcion": "PLACA 2 CACEROLEROS BS 70x80 F3091-GLS BL PREMIUM",
+    "precio_venta": "170.58"
+  },
+  {
+    "codigo": "38001A01110B150",
+    "descripcion": "PLACA 2 CACEROLEROS BS 70x80 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "144.98"
+  },
+  {
+    "codigo": "38001A11110B150",
+    "descripcion": "PLACA 2 CACEROLEROS BS 70x80 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "171.58"
+  },
+  {
+    "codigo": "38001A00110B200",
+    "descripcion": "PLACA 2 CACEROLEROS BS 70x90 F3091-GLS BL",
+    "precio_venta": "148.08"
+  },
+  {
+    "codigo": "38001A10110B200",
+    "descripcion": "PLACA 2 CACEROLEROS BS 70x90 F3091-GLS BL PREMIUM",
+    "precio_venta": "174.68"
+  },
+  {
+    "codigo": "38001A01110B200",
+    "descripcion": "PLACA 2 CACEROLEROS BS 70x90 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "149.08"
+  },
+  {
+    "codigo": "38001A11110B200",
+    "descripcion": "PLACA 2 CACEROLEROS BS 70x90 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "175.68"
+  },
+  {
+    "codigo": "38001A00110B250",
+    "descripcion": "PLACA 2 CACEROLEROS BS 70x100 F3091-GLS BL",
+    "precio_venta": "163.96"
+  },
+  {
+    "codigo": "38001A10110B250",
+    "descripcion": "PLACA 2 CACEROLEROS BS 70x100 F3091-GLS BL PREMIUM",
+    "precio_venta": "190.56"
+  },
+  {
+    "codigo": "38001A01110B250",
+    "descripcion": "PLACA 2 CACEROLEROS BS 70x100 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "164.96"
+  },
+  {
+    "codigo": "38001A11110B250",
+    "descripcion": "PLACA 2 CACEROLEROS BS 70x100 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "191.56"
+  },
+  {
+    "codigo": "38001A00109D050",
+    "descripcion": "2 CAJONES 1 CACEROLERO 17,5+17,5+35 BS 70x35 F3091-GLS BL",
+    "precio_venta": "150.94"
+  },
+  {
+    "codigo": "38001A10109D050",
+    "descripcion": "2 CAJONES 1 CACEROLERO 17,5+17,5+35 BS 70x35 F3091-GLS BL PREMIUM",
+    "precio_venta": "186.05"
+  },
+  {
+    "codigo": "38001A01109D050",
+    "descripcion": "2 CAJONES 1 CACEROLERO 17,5+17,5+35 BS 70x35 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "151.94"
+  },
+  {
+    "codigo": "38001A11109D050",
+    "descripcion": "2 CAJONES 1 CACEROLERO 17,5+17,5+35 BS 70x35 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "187.05"
+  },
+  {
+    "codigo": "38001A00109D100",
+    "descripcion": "2 CAJONES 1 CACEROLERO 17,5+17,5+35 BS 70x40 F3091-GLS BL",
+    "precio_venta": "153.33"
+  },
+  {
+    "codigo": "38001A10109D100",
+    "descripcion": "2 CAJONES 1 CACEROLERO 17,5+17,5+35 BS 70x40 F3091-GLS BL PREMIUM",
+    "precio_venta": "188.44"
+  },
+  {
+    "codigo": "38001A01109D100",
+    "descripcion": "2 CAJONES 1 CACEROLERO 17,5+17,5+35 BS 70x40 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "154.33"
+  },
+  {
+    "codigo": "38001A11109D100",
+    "descripcion": "2 CAJONES 1 CACEROLERO 17,5+17,5+35 BS 70x40 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "189.44"
+  },
+  {
+    "codigo": "38001A00109D150",
+    "descripcion": "2 CAJONES 1 CACEROLERO 17,5+17,5+35 BS 70x45 F3091-GLS BL",
+    "precio_venta": "162.71"
+  },
+  {
+    "codigo": "38001A10109D150",
+    "descripcion": "2 CAJONES 1 CACEROLERO 17,5+17,5+35 BS 70x45 F3091-GLS BL PREMIUM",
+    "precio_venta": "197.82"
+  },
+  {
+    "codigo": "38001A01109D150",
+    "descripcion": "2 CAJONES 1 CACEROLERO 17,5+17,5+35 BS 70x45 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "163.71"
+  },
+  {
+    "codigo": "38001A11109D150",
+    "descripcion": "2 CAJONES 1 CACEROLERO 17,5+17,5+35 BS 70x45 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "198.82"
+  },
+  {
+    "codigo": "38001A00109D200",
+    "descripcion": "2 CAJONES 1 CACEROLERO 17,5+17,5+35 BS 70x50 F3091-GLS BL",
+    "precio_venta": "165.94"
+  },
+  {
+    "codigo": "38001A10109D200",
+    "descripcion": "2 CAJONES 1 CACEROLERO 17,5+17,5+35 BS 70x50 F3091-GLS BL PREMIUM",
+    "precio_venta": "201.05"
+  },
+  {
+    "codigo": "38001A01109D200",
+    "descripcion": "2 CAJONES 1 CACEROLERO 17,5+17,5+35 BS 70x50 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "166.94"
+  },
+  {
+    "codigo": "38001A11109D200",
+    "descripcion": "2 CAJONES 1 CACEROLERO 17,5+17,5+35 BS 70x50 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "202.05"
+  },
+  {
+    "codigo": "38001A00109D250",
+    "descripcion": "2 CAJONES 1 CACEROLERO 17,5+17,5+35 BS 70x60 F3091-GLS BL",
+    "precio_venta": "171.07"
+  },
+  {
+    "codigo": "38001A10109D250",
+    "descripcion": "2 CAJONES 1 CACEROLERO 17,5+17,5+35 BS 70x60 F3091-GLS BL PREMIUM",
+    "precio_venta": "206.18"
+  },
+  {
+    "codigo": "38001A01109D250",
+    "descripcion": "2 CAJONES 1 CACEROLERO 17,5+17,5+35 BS 70x60 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "172.07"
+  },
+  {
+    "codigo": "38001A11109D250",
+    "descripcion": "2 CAJONES 1 CACEROLERO 17,5+17,5+35 BS 70x60 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "207.18"
+  },
+  {
+    "codigo": "38001A00109D300",
+    "descripcion": "2 CAJONES 1 CACEROLERO 17,5+17,5+35 BS 70x70 F3091-GLS BL",
+    "precio_venta": "188.61"
+  },
+  {
+    "codigo": "38001A10109D300",
+    "descripcion": "2 CAJONES 1 CACEROLERO 17,5+17,5+35 BS 70x70 F3091-GLS BL PREMIUM",
+    "precio_venta": "223.72"
+  },
+  {
+    "codigo": "38001A01109D300",
+    "descripcion": "2 CAJONES 1 CACEROLERO 17,5+17,5+35 BS 70x70 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "189.61"
+  },
+  {
+    "codigo": "38001A11109D300",
+    "descripcion": "2 CAJONES 1 CACEROLERO 17,5+17,5+35 BS 70x70 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "224.72"
+  },
+  {
+    "codigo": "38001A00109D350",
+    "descripcion": "2 CAJONES 1 CACEROLERO 17,5+17,5+35 BS 70x80 F3091-GLS BL",
+    "precio_venta": "194.87"
+  },
+  {
+    "codigo": "38001A10109D350",
+    "descripcion": "2 CAJONES 1 CACEROLERO 17,5+17,5+35 BS 70x80 F3091-GLS BL PREMIUM",
+    "precio_venta": "229.98"
+  },
+  {
+    "codigo": "38001A01109D350",
+    "descripcion": "2 CAJONES 1 CACEROLERO 17,5+17,5+35 BS 70x80 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "195.87"
+  },
+  {
+    "codigo": "38001A11109D350",
+    "descripcion": "2 CAJONES 1 CACEROLERO 17,5+17,5+35 BS 70x80 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "230.98"
+  },
+  {
+    "codigo": "38001A00109D400",
+    "descripcion": "2 CAJONES 1 CACEROLERO 17,5+17,5+35 BS 70x90 F3091-GLS BL",
+    "precio_venta": "200.38"
+  },
+  {
+    "codigo": "38001A10109D400",
+    "descripcion": "2 CAJONES 1 CACEROLERO 17,5+17,5+35 BS 70x90 F3091-GLS BL PREMIUM",
+    "precio_venta": "235.49"
+  },
+  {
+    "codigo": "38001A01109D400",
+    "descripcion": "2 CAJONES 1 CACEROLERO 17,5+17,5+35 BS 70x90 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "201.38"
+  },
+  {
+    "codigo": "38001A11109D400",
+    "descripcion": "2 CAJONES 1 CACEROLERO 17,5+17,5+35 BS 70x90 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "236.49"
+  },
+  {
+    "codigo": "38001A00109D450",
+    "descripcion": "2 CAJONES 1 CACEROLERO 17,5+17,5+35 BS 70x100 F3091-GLS BL",
+    "precio_venta": "212.79"
+  },
+  {
+    "codigo": "38001A10109D450",
+    "descripcion": "2 CAJONES 1 CACEROLERO 17,5+17,5+35 BS 70x100 F3091-GLS BL PREMIUM",
+    "precio_venta": "247.90"
+  },
+  {
+    "codigo": "38001A01109D450",
+    "descripcion": "2 CAJONES 1 CACEROLERO 17,5+17,5+35 BS 70x100 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "213.79"
+  },
+  {
+    "codigo": "38001A11109D450",
+    "descripcion": "2 CAJONES 1 CACEROLERO 17,5+17,5+35 BS 70x100 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "248.90"
+  },
+  {
+    "codigo": "38001A00109E050",
+    "descripcion": "2 CACEROLEROS 35+35 BS 70x35 F3091-GLS BL",
+    "precio_venta": "114.61"
+  },
+  {
+    "codigo": "38001A10109E050",
+    "descripcion": "2 CACEROLEROS 35+35 BS 70x35 F3091-GLS BL PREMIUM",
+    "precio_venta": "145.63"
+  },
+  {
+    "codigo": "38001A01109E050",
+    "descripcion": "2 CACEROLEROS 35+35 BS 70x35 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "115.61"
+  },
+  {
+    "codigo": "38001A11109E050",
+    "descripcion": "2 CACEROLEROS 35+35 BS 70x35 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "146.63"
+  },
+  {
+    "codigo": "38001A00109E100",
+    "descripcion": "2 CACEROLEROS 35+35 BS 70x40 F3091-GLS BL",
+    "precio_venta": "117.06"
+  },
+  {
+    "codigo": "38001A10109E100",
+    "descripcion": "2 CACEROLEROS 35+35 BS 70x40 F3091-GLS BL PREMIUM",
+    "precio_venta": "148.08"
+  },
+  {
+    "codigo": "38001A01109E100",
+    "descripcion": "2 CACEROLEROS 35+35 BS 70x40 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "118.06"
+  },
+  {
+    "codigo": "38001A11109E100",
+    "descripcion": "2 CACEROLEROS 35+35 BS 70x40 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "149.08"
+  },
+  {
+    "codigo": "38001A00109E150",
+    "descripcion": "2 CACEROLEROS 35+35 BS 70x45 F3091-GLS BL",
+    "precio_venta": "123.70"
+  },
+  {
+    "codigo": "38001A10109E150",
+    "descripcion": "2 CACEROLEROS 35+35 BS 70x45 F3091-GLS BL PREMIUM",
+    "precio_venta": "154.72"
+  },
+  {
+    "codigo": "38001A01109E150",
+    "descripcion": "2 CACEROLEROS 35+35 BS 70x45 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "124.70"
+  },
+  {
+    "codigo": "38001A11109E150",
+    "descripcion": "2 CACEROLEROS 35+35 BS 70x45 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "155.72"
+  },
+  {
+    "codigo": "38001A00109E200",
+    "descripcion": "2 CACEROLEROS 35+35 BS 70x50 F3091-GLS BL",
+    "precio_venta": "126.57"
+  },
+  {
+    "codigo": "38001A10109E200",
+    "descripcion": "2 CACEROLEROS 35+35 BS 70x50 F3091-GLS BL PREMIUM",
+    "precio_venta": "157.59"
+  },
+  {
+    "codigo": "38001A01109E200",
+    "descripcion": "2 CACEROLEROS 35+35 BS 70x50 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "127.57"
+  },
+  {
+    "codigo": "38001A11109E200",
+    "descripcion": "2 CACEROLEROS 35+35 BS 70x50 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "158.59"
+  },
+  {
+    "codigo": "38001A00109E250",
+    "descripcion": "2 CACEROLEROS 35+35 BS 70x60 F3091-GLS BL",
+    "precio_venta": "131.07"
+  },
+  {
+    "codigo": "38001A10109E250",
+    "descripcion": "2 CACEROLEROS 35+35 BS 70x60 F3091-GLS BL PREMIUM",
+    "precio_venta": "162.09"
+  },
+  {
+    "codigo": "38001A01109E250",
+    "descripcion": "2 CACEROLEROS 35+35 BS 70x60 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "132.07"
+  },
+  {
+    "codigo": "38001A11109E250",
+    "descripcion": "2 CACEROLEROS 35+35 BS 70x60 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "163.09"
+  },
+  {
+    "codigo": "38001A00109E300",
+    "descripcion": "2 CACEROLEROS 35+35 BS 70x70 F3091-GLS BL",
+    "precio_venta": "140.47"
+  },
+  {
+    "codigo": "38001A10109E300",
+    "descripcion": "2 CACEROLEROS 35+35 BS 70x70 F3091-GLS BL PREMIUM",
+    "precio_venta": "171.50"
+  },
+  {
+    "codigo": "38001A01109E300",
+    "descripcion": "2 CACEROLEROS 35+35 BS 70x70 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "141.47"
+  },
+  {
+    "codigo": "38001A11109E300",
+    "descripcion": "2 CACEROLEROS 35+35 BS 70x70 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "172.50"
+  },
+  {
+    "codigo": "38001A00109E350",
+    "descripcion": "2 CACEROLEROS 35+35 BS 70x80 F3091-GLS BL",
+    "precio_venta": "145.92"
+  },
+  {
+    "codigo": "38001A10109E350",
+    "descripcion": "2 CACEROLEROS 35+35 BS 70x80 F3091-GLS BL PREMIUM",
+    "precio_venta": "176.94"
+  },
+  {
+    "codigo": "38001A01109E350",
+    "descripcion": "2 CACEROLEROS 35+35 BS 70x80 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "146.92"
+  },
+  {
+    "codigo": "38001A11109E350",
+    "descripcion": "2 CACEROLEROS 35+35 BS 70x80 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "177.94"
+  },
+  {
+    "codigo": "38001A00109E400",
+    "descripcion": "2 CACEROLEROS 35+35 BS 70x90 F3091-GLS BL",
+    "precio_venta": "150.71"
+  },
+  {
+    "codigo": "38001A10109E400",
+    "descripcion": "2 CACEROLEROS 35+35 BS 70x90 F3091-GLS BL PREMIUM",
+    "precio_venta": "181.73"
+  },
+  {
+    "codigo": "38001A01109E400",
+    "descripcion": "2 CACEROLEROS 35+35 BS 70x90 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "151.71"
+  },
+  {
+    "codigo": "38001A11109E400",
+    "descripcion": "2 CACEROLEROS 35+35 BS 70x90 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "182.73"
+  },
+  {
+    "codigo": "38001A00109E450",
+    "descripcion": "2 CACEROLEROS 35+35 BS 70x100 F3091-GLS BL",
+    "precio_venta": "167.66"
+  },
+  {
+    "codigo": "38001A10109E450",
+    "descripcion": "2 CACEROLEROS 35+35 BS 70x100 F3091-GLS BL PREMIUM",
+    "precio_venta": "198.68"
+  },
+  {
+    "codigo": "38001A01109E450",
+    "descripcion": "2 CACEROLEROS 35+35 BS 70x100 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "168.66"
+  },
+  {
+    "codigo": "38001A11109E450",
+    "descripcion": "2 CACEROLEROS 35+35 BS 70x100 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "199.68"
+  },
+  {
+    "codigo": "38001A10109F050",
+    "descripcion": "1 CAJON 2 CACEROLEROS BS 70x35 F3091-GL BL PREMIUM",
+    "precio_venta": "172.67"
+  },
+  {
+    "codigo": "38001A01109F050",
+    "descripcion": "1 CAJON 2 CACEROLEROS BS 70x35 F3091-GL BL C/TIRADOR",
+    "precio_venta": "132.02"
+  },
+  {
+    "codigo": "38001A11109F050",
+    "descripcion": "1 CAJON 2 CACEROLEROS BS 70x35 F3091-GL BL PREMIUM C/TIRADOR",
+    "precio_venta": "173.67"
+  },
+  {
+    "codigo": "38001A00109F100",
+    "descripcion": "1 CAJON 2 CACEROLEROS BS 70x40 F3091-GL BL",
+    "precio_venta": "130.88"
+  },
+  {
+    "codigo": "38001A10109F100",
+    "descripcion": "1 CAJON 2 CACEROLEROS BS 70x40 F3091-GL BL PREMIUM",
+    "precio_venta": "172.53"
+  },
+  {
+    "codigo": "38001A01109F100",
+    "descripcion": "1 CAJON 2 CACEROLEROS BS 70x40 F3091-GL BL C/TIRADOR",
+    "precio_venta": "131.88"
+  },
+  {
+    "codigo": "38001A11109F100",
+    "descripcion": "1 CAJON 2 CACEROLEROS BS 70x40 F3091-GL BL PREMIUM C/TIRADOR",
+    "precio_venta": "173.53"
+  },
+  {
+    "codigo": "38001A00109F150",
+    "descripcion": "1 CAJON 2 CACEROLEROS BS 70x45 F3091-GL BL",
+    "precio_venta": "137.54"
+  },
+  {
+    "codigo": "38001A10109F150",
+    "descripcion": "1 CAJON 2 CACEROLEROS BS 70x45 F3091-GL BL PREMIUM",
+    "precio_venta": "179.20"
+  },
+  {
+    "codigo": "38001A01109F150",
+    "descripcion": "1 CAJON 2 CACEROLEROS BS 70x45 F3091-GL BL C/TIRADOR",
+    "precio_venta": "138.54"
+  },
+  {
+    "codigo": "38001A11109F150",
+    "descripcion": "1 CAJON 2 CACEROLEROS BS 70x45 F3091-GL BL PREMIUM C/TIRADOR",
+    "precio_venta": "180.20"
+  },
+  {
+    "codigo": "38001A00109F200",
+    "descripcion": "1 CAJON 2 CACEROLEROS BS 70x50 F3091-GL BL",
+    "precio_venta": "137.83"
+  },
+  {
+    "codigo": "38001A10109F200",
+    "descripcion": "1 CAJON 2 CACEROLEROS BS 70x50 F3091-GL BL PREMIUM",
+    "precio_venta": "179.49"
+  },
+  {
+    "codigo": "38001A01109F200",
+    "descripcion": "1 CAJON 2 CACEROLEROS BS 70x50 F3091-GL BL C/TIRADOR",
+    "precio_venta": "138.83"
+  },
+  {
+    "codigo": "38001A11109F200",
+    "descripcion": "1 CAJON 2 CACEROLEROS BS 70x50 F3091-GL BL PREMIUM C/TIRADOR",
+    "precio_venta": "180.49"
+  },
+  {
+    "codigo": "38001A00109F250",
+    "descripcion": "1 CAJON 2 CACEROLEROS BS 70x60 F3091-GL BL",
+    "precio_venta": "138.30"
+  },
+  {
+    "codigo": "38001A10109F250",
+    "descripcion": "1 CAJON 2 CACEROLEROS BS 70x60 F3091-GL BL PREMIUM",
+    "precio_venta": "179.96"
+  },
+  {
+    "codigo": "38001A01109F250",
+    "descripcion": "1 CAJON 2 CACEROLEROS BS 70x60 F3091-GL BL C/TIRADOR",
+    "precio_venta": "139.30"
+  },
+  {
+    "codigo": "38001A11109F250",
+    "descripcion": "1 CAJON 2 CACEROLEROS BS 70x60 F3091-GL BL PREMIUM C/TIRADOR",
+    "precio_venta": "180.96"
+  },
+  {
+    "codigo": "38001A00109F300",
+    "descripcion": "1 CAJON 2 CACEROLEROS BS 70x70 F3091-GL BL",
+    "precio_venta": "150.29"
+  },
+  {
+    "codigo": "38001A10109F300",
+    "descripcion": "1 CAJON 2 CACEROLEROS BS 70x70 F3091-GL BL PREMIUM",
+    "precio_venta": "191.95"
+  },
+  {
+    "codigo": "38001A01109F300",
+    "descripcion": "1 CAJON 2 CACEROLEROS BS 70x70 F3091-GL BL C/TIRADOR",
+    "precio_venta": "151.29"
+  },
+  {
+    "codigo": "38001A11109F300",
+    "descripcion": "1 CAJON 2 CACEROLEROS BS 70x70 F3091-GL BL PREMIUM C/TIRADOR",
+    "precio_venta": "192.95"
+  },
+  {
+    "codigo": "38001A00109F350",
+    "descripcion": "1 CAJON 2 CACEROLEROS BS 70x80 F3091-GL BL",
+    "precio_venta": "150.96"
+  },
+  {
+    "codigo": "38001A10109F350",
+    "descripcion": "1 CAJON 2 CACEROLEROS BS 70x80 F3091-GL BL PREMIUM",
+    "precio_venta": "192.61"
+  },
+  {
+    "codigo": "38001A01109F350",
+    "descripcion": "1 CAJON 2 CACEROLEROS BS 70x80 F3091-GL BL C/TIRADOR",
+    "precio_venta": "151.96"
+  },
+  {
+    "codigo": "38001A11109F350",
+    "descripcion": "1 CAJON 2 CACEROLEROS BS 70x80 F3091-GL BL PREMIUM C/TIRADOR",
+    "precio_venta": "193.61"
+  },
+  {
+    "codigo": "38001A00109F400",
+    "descripcion": "1 CAJON 2 CACEROLEROS BS 70x90 F3091-GL BL",
+    "precio_venta": "151.53"
+  },
+  {
+    "codigo": "38001A10109F400",
+    "descripcion": "1 CAJON 2 CACEROLEROS BS 70x90 F3091-GL BL PREMIUM",
+    "precio_venta": "193.18"
+  },
+  {
+    "codigo": "38001A01109F400",
+    "descripcion": "1 CAJON 2 CACEROLEROS BS 70x90 F3091-GL BL C/TIRADOR",
+    "precio_venta": "152.53"
+  },
+  {
+    "codigo": "38001A11109F400",
+    "descripcion": "1 CAJON 2 CACEROLEROS BS 70x90 F3091-GL BL PREMIUM C/TIRADOR",
+    "precio_venta": "194.18"
+  },
+  {
+    "codigo": "38001A00109F450",
+    "descripcion": "1 CAJON 2 CACEROLEROS BS 70x100 F3091-GL BL",
+    "precio_venta": "158.52"
+  },
+  {
+    "codigo": "38001A10109F450",
+    "descripcion": "1 CAJON 2 CACEROLEROS BS 70x100 F3091-GL BL PREMIUM",
+    "precio_venta": "200.18"
+  },
+  {
+    "codigo": "38001A01109F450",
+    "descripcion": "1 CAJON 2 CACEROLEROS BS 70x100 F3091-GL BL C/TIRADOR",
+    "precio_venta": "159.52"
+  },
+  {
+    "codigo": "38001A11109F450",
+    "descripcion": "1 CAJON 2 CACEROLEROS BS 70x100 F3091-GL BL PREMIUM C/TIRADOR",
+    "precio_venta": "201.18"
+  },
+  {
+    "codigo": "38001A00116C050",
+    "descripcion": "BAJO FREGADERO 2 CACEROLEROS (H:35) BS 70x60 F3091-GLS BL",
+    "precio_venta": "136.43"
+  },
+  {
+    "codigo": "38001A10116C050",
+    "descripcion": "BAJO FREGADERO 2 CACEROLEROS (H:35) BS 70x60 F3091-GLS BL PREMIUM",
+    "precio_venta": "167.41"
+  },
+  {
+    "codigo": "38001A01116C050",
+    "descripcion": "BAJO FREGADERO 2 CACEROLEROS (H:35) BS 70x60 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "137.43"
+  },
+  {
+    "codigo": "38001A11116C050",
+    "descripcion": "BAJO FREGADERO 2 CACEROLEROS (H:35) BS 70x60 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "168.41"
+  },
+  {
+    "codigo": "38001A00116C100",
+    "descripcion": "BAJO FREGADERO 2 CACEROLEROS (H:35) BS 70x70 F3091-GLS BL",
+    "precio_venta": "144.89"
+  },
+  {
+    "codigo": "38001A10116C100",
+    "descripcion": "BAJO FREGADERO 2 CACEROLEROS (H:35) BS 70x70 F3091-GLS BL PREMIUM",
+    "precio_venta": "175.87"
+  },
+  {
+    "codigo": "38001A01116C100",
+    "descripcion": "BAJO FREGADERO 2 CACEROLEROS (H:35) BS 70x70 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "145.89"
+  },
+  {
+    "codigo": "38001A11116C100",
+    "descripcion": "BAJO FREGADERO 2 CACEROLEROS (H:35) BS 70x70 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "176.87"
+  },
+  {
+    "codigo": "38001A00116C150",
+    "descripcion": "BAJO FREGADERO 2 CACEROLEROS (H:35) BS 70x80 F3091-GLS BL",
+    "precio_venta": "149.23"
+  },
+  {
+    "codigo": "38001A10116C150",
+    "descripcion": "BAJO FREGADERO 2 CACEROLEROS (H:35) BS 70x80 F3091-GLS BL PREMIUM",
+    "precio_venta": "180.21"
+  },
+  {
+    "codigo": "38001A01116C150",
+    "descripcion": "BAJO FREGADERO 2 CACEROLEROS (H:35) BS 70x80 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "150.23"
+  },
+  {
+    "codigo": "38001A11116C150",
+    "descripcion": "BAJO FREGADERO 2 CACEROLEROS (H:35) BS 70x80 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "181.21"
+  },
+  {
+    "codigo": "38001A00116C200",
+    "descripcion": "BAJO FREGADERO 2 CACEROLEROS (H:35) BS 70x90 F3091-GLS BL",
+    "precio_venta": "153.33"
+  },
+  {
+    "codigo": "38001A10116C200",
+    "descripcion": "BAJO FREGADERO 2 CACEROLEROS (H:35) BS 70x90 F3091-GLS BL PREMIUM",
+    "precio_venta": "184.31"
+  },
+  {
+    "codigo": "38001A01116C200",
+    "descripcion": "BAJO FREGADERO 2 CACEROLEROS (H:35) BS 70x90 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "154.33"
+  },
+  {
+    "codigo": "38001A11116C200",
+    "descripcion": "BAJO FREGADERO 2 CACEROLEROS (H:35) BS 70x90 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "185.31"
+  },
+  {
+    "codigo": "38001A00116C250",
+    "descripcion": "BAJO FREGADERO 2 CACEROLEROS (H:35) BS 70x100 F3091-GLS BL",
+    "precio_venta": "157.53"
+  },
+  {
+    "codigo": "38001A10116C250",
+    "descripcion": "BAJO FREGADERO 2 CACEROLEROS (H:35) BS 70x100 F3091-GLS BL PREMIUM",
+    "precio_venta": "188.50"
+  },
+  {
+    "codigo": "38001A01116C250",
+    "descripcion": "BAJO FREGADERO 2 CACEROLEROS (H:35) BS 70x100 F3091-GLS BL C/TIRADOR",
+    "precio_venta": "158.53"
+  },
+  {
+    "codigo": "38001A11116C250",
+    "descripcion": "BAJO FREGADERO 2 CACEROLEROS (H:35) BS 70x100 F3091-GLS BL PREMIUM C/TIRADOR",
+    "precio_venta": "189.50"
+  }
+]

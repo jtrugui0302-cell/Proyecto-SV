@@ -60,15 +60,6 @@ export function SidebarCarrito({
                     <div className="font-extrabold text-gray-800 text-sm group-hover:text-[#00aec7] transition-colors line-clamp-1">{item.titulo}</div>
                     <div className="text-[10px] leading-relaxed text-gray-400 mt-1 line-clamp-2">{item.detalles}</div>
 
-                    {/* Desglose de Costados (Jerarquía Visual) */}
-                    {item.costadoCantidad && item.costadoCantidad > 0 && (
-                      <div className="mt-3 ml-1 pl-3 border-l-2 border-[#00aec7] bg-slate-50/70 py-1.5 rounded-r-lg">
-                        <div className="text-[10px] font-bold text-[#00aec7] uppercase tracking-wide">Remates Laterales</div>
-                        <div className="text-[10px] text-gray-600">
-                          {item.costadoCantidad}x Tipo {item.costadoTipo}
-                        </div>
-                      </div>
-                    )}
 
                     <div className="mt-4 flex items-center gap-3">
                       <div className="flex items-center bg-slate-50 rounded-lg p-1 border border-slate-100">

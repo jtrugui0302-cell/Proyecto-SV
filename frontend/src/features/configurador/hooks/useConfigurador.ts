@@ -12,9 +12,9 @@ const CONFIGURACION_INICIAL: ConfiguracionProducto = {
   categoria: '',
   subcategoria: '',
   medida: '',
+  ancho: '',
+  alto: '',
   direccionPuerta: -1,
-  costadoTipo: 'ESTANDAR',
-  costadoCantidad: 0,
 };
 
 interface UseConfiguradoResult {
@@ -58,6 +58,15 @@ export function useConfigurador(): UseConfiguradoResult {
         nextConfig.categoria = '';
         nextConfig.subcategoria = '';
         nextConfig.medida = '';
+        nextConfig.ancho = '';
+        nextConfig.alto = '';
+      }
+
+      // Si cambia la categoría o subcategoría, también reseteamos las medidas
+      if (field === 'categoria' || field === 'subcategoria') {
+        nextConfig.medida = '';
+        nextConfig.ancho = '';
+        nextConfig.alto = '';
       }
 
       return nextConfig;

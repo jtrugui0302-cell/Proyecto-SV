@@ -16,7 +16,7 @@ export const traduccionTirador = (valor: number | string): string => {
 };
 
 export const traduccionAltura = (valor: number | string): string => {
-  const map: Record<string, string> = { '0': 'Altos', '1': 'Bajos de 70', '2': 'Bajos de 80' };
+  const map: Record<string, string> = { '0': 'Altos', '1': 'Bajos de 70', '2': 'Bajos de 80', '3': 'Otros / Varios' };
   return map[String(valor)] || '-';
 };
 

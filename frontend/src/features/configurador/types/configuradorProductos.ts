@@ -11,12 +11,6 @@
  * Define la estructura de datos para un producto configurable en el Proyecto SV.
  * Cada propiedad corresponde a una parte del código de 15 dígitos.
  */
-export interface CostadoOpcion {
-  codigo: string;
-  nombre: string;
-  precioExtra: number;
-}
-
 export interface ConfiguracionProducto {
   // Dígitos 3-5: Modelo de puerta (3 caracteres, ej: "001")
   modeloPuerta: string;
@@ -30,8 +24,8 @@ export interface ConfiguracionProducto {
   // Dígito 8: Tirador (0 = Sin tirador, 1 = Con tirador)
   tirador: -1 | 0 | 1;
   
-  // Dígito 9: Altura (0 = Sin altura, 1 = 70cm, 2 = 80cm)
-  altura: -1 | 0 | 1 | 2;
+  // Dígito 9: Altura / Tipo (0 = Sin altura, 1 = 70cm, 2 = 80cm, 3 = Otros/Varios)
+  altura: -1 | 0 | 1 | 2 | 3;
   
   // Dígitos 10-11: Categoría (2 caracteres, ej: "10", "99")
   categoria: string;
@@ -42,12 +36,12 @@ export interface ConfiguracionProducto {
   // Dígitos 13-14: Medida (2 caracteres, vienen pre-asignados de la DB)
   medida: string;
   
+  // Propiedades virtuales para separar ancho y alto en UI
+  ancho?: string;
+  alto?: string;
+  
   // Dígito 15: Dirección puerta (0 = Sin dirección, 1 = Izquierda, 2 = Derecha)
   direccionPuerta: -1 | 0 | 1 | 2;
-
-  // Opciones adicionales (no afectan al código de 15 dígitos pero sí al precio/carrito)
-  costadoTipo: string;     // Código de la opción de costado
-  costadoCantidad: number; // 0, 1 o 2
 }
 
 /**
@@ -61,7 +55,7 @@ export interface ConfiguracionProducto {
  * - Posición 6:       Código de módulo (1 carácter alfanumérico)
  * - Posición 7:       Acabado (0 = Base, 1 = Premium)
  * - Posición 8:       Tirador (0 = Sin tirador, 1 = Con tirador)
- * - Posición 9:       Altura (0 = Sin altura, 1 = 70cm, 2 = 80cm)
+ * - Posición 9:       Altura (0 = Sin altura, 1 = 70cm, 2 = 80cm, 3 = Otros/Varios)
  * - Posiciones 10-11: Categoría (2 dígitos)
  * - Posición 12:      Subcategoría (1 carácter alfanumérico)
  * - Posiciones 13-14: Medida (2 dígitos)
@@ -75,8 +69,17 @@ export interface ConfiguracionProducto {
  * 
  * Genera los primeros 14 dígitos del código (todo excepto la mano).
  */
-export function generarPrefijoSV(config: Partial<ConfiguracionProducto>): string | null {
+export function generarPrefijoSV(config: Partial<ConfiguracionProducto>, grupoModelo?: string): string | null {
   try {
+    if (config.altura === 3) {
+      const prefijo = "36";
+      const grupo = grupoModelo || "3002";
+      const tipo = config.categoria === 'R' ? 'R' : config.categoria === 'C' ? 'C' : '';
+      const medidas = config.medida || '';
+      const full = prefijo + grupo + tipo + medidas;
+      return full.length >= 14 ? full.slice(0, 14) : full;
+    }
+
     const prefijo = "38";
     
     // Validaciones básicas de presencia
@@ -113,11 +116,22 @@ export function generarPrefijoSV(config: Partial<ConfiguracionProducto>): string
   }
 }
 
-export function generarCodigoSV(config: ConfiguracionProducto): string {
-
+export function generarCodigoSV(config: ConfiguracionProducto, grupoModelo?: string): string {
   const errorLongitud = () => {
     throw new Error("El código de producto generado no tiene la longitud válida");
   };
+
+  if (config.altura === 3) {
+    const prefijo = "36";
+    const grupo = grupoModelo || "3002";
+    const tipo = config.categoria === 'R' ? 'R' : config.categoria === 'C' ? 'C' : '';
+    const medidas = config.medida || '';
+    const codigoCompleto = prefijo + grupo + tipo + medidas;
+    if (codigoCompleto.length !== 15) {
+      errorLongitud();
+    }
+    return codigoCompleto;
+  }
 
   const validarLongitudExacta = (valor: string, longitud: number) => {
     if (typeof valor !== "string" || valor.length !== longitud) errorLongitud();
@@ -135,7 +149,7 @@ export function generarCodigoSV(config: ConfiguracionProducto): string {
   validarLongitudExacta(config.codigoModulo, 1);
   validarSeleccion(config.acabado, [0, 1] as const);
   validarSeleccion(config.tirador, [0, 1] as const);
-  validarSeleccion(config.altura, [0, 1, 2] as const);
+  validarSeleccion(config.altura, [0, 1, 2, 3] as const);
   validarLongitudExacta(config.categoria, 2);
   validarLongitudExacta(config.subcategoria, 1);
   validarLongitudExacta(config.medida, 2);
@@ -183,6 +197,4 @@ export const ejemploProducto: ConfiguracionProducto = {
   subcategoria: "X",
   medida: "80",
   direccionPuerta: 1,  // Izquierda
-  costadoTipo: 'ESTANDAR',
-  costadoCantidad: 0,
 };

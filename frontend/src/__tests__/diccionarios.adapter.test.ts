@@ -44,7 +44,6 @@ describe('Adapters de Diccionarios', () => {
       ];
       const result = articulosCategorizacionAdapter(input);
       expect(result[0].nombre_categoria).toBe('BAJOS');
-      expect(result[0].id).toBe(10);
     });
   });
 

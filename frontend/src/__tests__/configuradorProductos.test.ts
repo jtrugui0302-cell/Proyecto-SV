@@ -11,8 +11,6 @@ describe('Generador de Códigos SV', () => {
     subcategoria: 'B',
     medida: '60',
     direccionPuerta: 1, // Izquierda -> 1
-    costadoTipo: 'ESTANDAR',
-    costadoCantidad: 0,
   };
 
   it('debe generar el código correctamente cuando todos los campos son válidos', () => {
@@ -31,16 +29,16 @@ describe('Generador de Códigos SV', () => {
       ...configValida,
       modeloPuerta: '', // Falta el modelo
     };
-    
+
     expect(() => generarCodigoSV(configIncompleta)).toThrow('El código de producto generado no tiene la longitud válida');
   });
 
   it('debe lanzar error si un índice numérico no ha sido seleccionado (-1)', () => {
     const configIncompleta: ConfiguracionProducto = {
       ...configValida,
-      acabado: -1, 
+      acabado: -1,
     };
-    
+
     expect(() => generarCodigoSV(configIncompleta)).toThrow('El código de producto generado no tiene la longitud válida');
   });
 });

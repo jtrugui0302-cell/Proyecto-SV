@@ -5,8 +5,7 @@ import {
   moduloAdapter, 
   modeloMaterialAdapter, 
   articulosCategorizacionAdapter,
-  medidasAdapter,
-  costadosAdapter
+  medidasAdapter
 } from '../../../adapters/diccionarios.adapter';
 
 // Definimos los tipos de datos basándonos en lo que envía el backend
@@ -23,20 +22,19 @@ export interface ModeloMaterial {
 }
 
 export interface ArticuloCategorizacion {
-  id: number;
-  nombre_categoria: string;
   cod_categoria: string;
-  nombre_subcategoria: string;
   cod_subcategoria: string;
-  url: string;
+  nombre_categoria: string;
+  nombre_subcategoria: string;
   altura: number;
+  url_imagen: string;
 }
 
 export interface Medida {
-  id: number;
-  codigos_categoria: string[];
+  cod_categoria: string;
   cod_subcategoria: string;
-  medidas_disponibles: string[];
+  codigo_medida: string;
+  valor_medida: string;
 }
 
 
@@ -46,14 +44,12 @@ export function useDiccionarios() {
   const { data: rawModelos, error: errorModelos, isLoading: loadingModelos } = useSWR<any[]>(`${API_BASE_URL}/modelos`, fetcher);
   const { data: rawCategorias, error: errorCategorias, isLoading: loadingCategorias } = useSWR<any[]>(`${API_BASE_URL}/categorias`, fetcher);
   const { data: rawMedidas, error: errorMedidas, isLoading: loadingMedidas } = useSWR<any[]>(`${API_BASE_URL}/medidas`, fetcher);
-  const { data: rawCostados } = useSWR<any[]>(`${API_BASE_URL}/costados`, fetcher);
 
   // Adaptamos los datos solo cuando SWR recibe información nueva (useMemo)
   const modulos = useMemo(() => moduloAdapter(rawModulos), [rawModulos]);
   const modelos = useMemo(() => modeloMaterialAdapter(rawModelos), [rawModelos]);
   const categoriasData = useMemo(() => articulosCategorizacionAdapter(rawCategorias), [rawCategorias]);
   const medidasData = useMemo(() => medidasAdapter(rawMedidas), [rawMedidas]);
-  const costados = useMemo(() => costadosAdapter(rawCostados), [rawCostados]);
 
   // Consolidamos estados
   const isLoading = loadingModulos || loadingModelos || loadingCategorias || loadingMedidas;
@@ -64,7 +60,6 @@ export function useDiccionarios() {
     modelos,
     categoriasData,
     medidasData,
-    costados,
     isLoading,
     isError,
   };

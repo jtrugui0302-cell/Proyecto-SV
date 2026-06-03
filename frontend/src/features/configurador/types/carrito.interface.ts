@@ -6,7 +6,4 @@ export interface ItemCarrito {
   precioUnitario: number;
   precioTotal: number;
   descuentoAplicado?: number;
-  // Opciones adicionales
-  costadoTipo?: string;
-  costadoCantidad?: number;
 }
